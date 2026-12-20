@@ -2,6 +2,7 @@ import { useMemo, useState } from 'react';
 import { ArrowUpRight, CheckCircle2, Clock, Flame, Search, ShieldCheck, SlidersHorizontal, Tag } from 'lucide-react';
 import type { AiOffersPayload, AiPlanOffer, OfferHistoryPayload } from '../types/data';
 import { formatInr, formatRelativeTime, formatShortDate, offerTypeLabel, trustLabel } from '../utils/format';
+import { AiPlatformBadge } from './BrandIcons';
 
 interface AiOffersTabProps {
   aiOffers: AiOffersPayload;
@@ -105,7 +106,7 @@ export const AiOffersTab = ({ aiOffers, offerHistory }: AiOffersTabProps) => {
               type="search"
               value={query}
               onChange={(e) => setQuery(e.target.value)}
-              placeholder="Search ChatGPT, Claude, Cursor, Jio..."
+              placeholder="Search plans, offers..."
               aria-label="Search AI subscriptions"
             />
           </div>
@@ -237,15 +238,18 @@ export const AiOffersTab = ({ aiOffers, offerHistory }: AiOffersTabProps) => {
               className={`offer-card ${plan.hasActiveOffer ? 'offer-card-active' : ''}`}
             >
               <div className="offer-card-head">
-                <div>
-                  <div className="card-eyebrow">
-                    <span>{plan.company}</span>
-                    <span className="dot-sep">&bull;</span>
-                    <span>{plan.category === 'coding_ai' ? 'Coding AI' : 'General AI'}</span>
+                <div className="offer-brand-row">
+                  <AiPlatformBadge company={plan.company} product={plan.product} />
+                  <div>
+                    <div className="card-eyebrow">
+                      <span>{plan.company}</span>
+                      <span className="dot-sep">&bull;</span>
+                      <span>{plan.category === 'coding_ai' ? 'Coding AI' : 'General AI'}</span>
+                    </div>
+                    <h3 className="card-title">
+                      {plan.product} <span className="card-plan-name">{plan.plan}</span>
+                    </h3>
                   </div>
-                  <h3 className="card-title">
-                    {plan.product} <span className="card-plan-name">{plan.plan}</span>
-                  </h3>
                 </div>
 
                 <span

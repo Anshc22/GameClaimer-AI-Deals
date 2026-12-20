@@ -7,6 +7,7 @@ interface SetupDrawerProps {
   onClose: () => void;
   settings: LocalSettings;
   onSaveSettings: (next: LocalSettings) => void;
+  onCheckSyncServer: () => Promise<boolean>;
   status: MonitorStatusPayload;
   games: GamesFeedPayload;
   aiOffers: AiOffersPayload;
@@ -18,6 +19,7 @@ export const SetupDrawer = ({
   onClose,
   settings,
   onSaveSettings,
+  onCheckSyncServer,
   status,
   games,
   aiOffers,
@@ -25,8 +27,18 @@ export const SetupDrawer = ({
 }: SetupDrawerProps) => {
   const [draft, setDraft] = useState<LocalSettings>(settings);
   const [savedNotice, setSavedNotice] = useState<boolean>(false);
+  const [checkingSync, setCheckingSync] = useState<boolean>(false);
 
   if (!open) return null;
+
+  const handleTestSync = async () => {
+    setCheckingSync(true);
+    try {
+      await onCheckSyncServer();
+    } finally {
+      setCheckingSync(false);
+    }
+  };
 
   const handleSave = (e: React.FormEvent) => {
     e.preventDefault();
@@ -74,9 +86,19 @@ export const SetupDrawer = ({
                 <span className="health-name">
                   <Server size={15} /> Local Sync Server
                 </span>
-                <span className={`badge ${syncServerOnline ? 'badge-emerald' : 'badge-slate'}`}>
-                  {syncServerOnline ? 'Online (127.0.0.1:4179)' : 'Start via npm run sync-server'}
-                </span>
+                <div className="health-actions">
+                  <span className={`badge ${syncServerOnline ? 'badge-emerald' : 'badge-slate'}`}>
+                    {syncServerOnline ? 'Online (127.0.0.1:4179)' : 'Offline'}
+                  </span>
+                  <button
+                    type="button"
+                    className="btn-secondary-xs"
+                    disabled={checkingSync}
+                    onClick={() => void handleTestSync()}
+                  >
+                    {checkingSync ? 'Checking...' : 'Test Sync'}
+                  </button>
+                </div>
               </div>
             </div>
           </div>

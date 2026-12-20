@@ -385,6 +385,54 @@ select {
   box-shadow: 0 1px 2px rgba(15, 27, 45, 0.08);
 }
 
+.filter-pill-icon {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+}
+
+/* === Brand / Platform Badges === */
+.offer-brand-row {
+  display: flex;
+  align-items: flex-start;
+  gap: 11px;
+}
+
+.platform-badge {
+  width: 34px;
+  height: 34px;
+  border-radius: 9px;
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  color: #ffffff;
+  box-shadow: 0 2px 6px rgba(15, 27, 45, 0.14);
+}
+
+.platform-openai {
+  background: #10a37f;
+}
+
+.platform-claude {
+  background: #d97757;
+}
+
+.platform-meta {
+  background: #0866ff;
+}
+
+.platform-cursor {
+  background: #111827;
+}
+
+.platform-github {
+  background: #24292f;
+}
+
+.platform-windsurf {
+  background: #0d9488;
+}
+
 /* === AI Price Filter Bar === */
 .price-filter-bar {
   display: flex;
@@ -767,12 +815,16 @@ select {
   position: absolute;
   top: 10px;
   left: 10px;
-  padding: 3px 8px;
+  padding: 4px 8px;
   border-radius: 6px;
   font-family: var(--font-mono);
   font-size: 0.72rem;
   font-weight: 700;
   color: #ffffff;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.25);
 }
 
 .store-steam {
@@ -784,13 +836,59 @@ select {
 }
 
 .store-inline {
-  display: inline-block;
-  padding: 2px 7px;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 3px 7px;
   border-radius: 5px;
   font-family: var(--font-mono);
   font-size: 0.72rem;
   font-weight: 700;
   color: #ffffff;
+}
+
+.table-row-actions {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.btn-icon-danger {
+  border: 1px solid #fecaca;
+  background: #fef2f2;
+  color: #b91c1c;
+  width: 28px;
+  height: 28px;
+  border-radius: 6px;
+  display: grid;
+  place-items: center;
+  cursor: pointer;
+}
+
+.btn-icon-danger:hover {
+  background: #fee2e2;
+}
+
+.health-actions {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.btn-secondary-xs {
+  border: 1px solid var(--border-strong);
+  background: var(--bg-surface);
+  color: var(--ink-primary);
+  padding: 4px 8px;
+  border-radius: 6px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.btn-secondary-xs:hover:not(:disabled) {
+  background: var(--bg-subtle);
 }
 
 .cat-chip {
@@ -1196,6 +1294,7 @@ select {
   align-items: center;
   justify-content: space-between;
   gap: 10px;
+  flex-wrap: wrap;
   padding: 9px 11px;
   border-radius: 8px;
   background: #f7f9fc;
@@ -1323,6 +1422,25 @@ select {
   }
   .telemetry-cell:last-child {
     grid-column: span 2;
+  }
+  .primary-tabs {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 4px;
+    overflow-x: visible;
+  }
+  .tab-btn {
+    justify-content: center;
+    padding: 9px 6px;
+    font-size: 0.74rem;
+    gap: 4px;
+  }
+  .tab-btn svg {
+    display: none;
+  }
+  .tab-count {
+    padding: 1px 5px;
+    font-size: 0.7rem;
   }
   .ledger-grid,
   .games-grid {

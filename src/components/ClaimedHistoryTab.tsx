@@ -1,14 +1,20 @@
 import { useMemo, useState } from 'react';
-import { ArrowUpRight, Download, Plus, Search } from 'lucide-react';
+import { ArrowUpRight, Download, Plus, Search, Trash2 } from 'lucide-react';
 import type { ClaimedGameRecord, ClaimedHistoryPayload, GameCategory, GameStore } from '../types/data';
 import { categoryLabel, formatInr, formatShortDate } from '../utils/format';
+import { GogIcon, SteamIcon, StoreIcon } from './BrandIcons';
 
 interface ClaimedHistoryTabProps {
   claimedHistory: ClaimedHistoryPayload;
   onAddManualClaim: (record: Omit<ClaimedGameRecord, 'id' | 'claimedAt' | 'status'>) => Promise<void>;
+  onRemoveClaim: (id: string) => Promise<void>;
 }
 
-export const ClaimedHistoryTab = ({ claimedHistory, onAddManualClaim }: ClaimedHistoryTabProps) => {
+export const ClaimedHistoryTab = ({
+  claimedHistory,
+  onAddManualClaim,
+  onRemoveClaim,
+}: ClaimedHistoryTabProps) => {
   const [storeFilter, setStoreFilter] = useState<'all' | GameStore>('all');
   const [categoryFilter, setCategoryFilter] = useState<'all' | GameCategory>('all');
   const [query, setQuery] = useState<string>('');
@@ -205,17 +211,17 @@ export const ClaimedHistoryTab = ({ claimedHistory, onAddManualClaim }: ClaimedH
           </button>
           <button
             type="button"
-            className={`filter-pill ${storeFilter === 'steam' ? 'filter-pill-active' : ''}`}
+            className={`filter-pill filter-pill-icon ${storeFilter === 'steam' ? 'filter-pill-active' : ''}`}
             onClick={() => setStoreFilter('steam')}
           >
-            Steam
+            <SteamIcon size={13} /> Steam
           </button>
           <button
             type="button"
-            className={`filter-pill ${storeFilter === 'gog' ? 'filter-pill-active' : ''}`}
+            className={`filter-pill filter-pill-icon ${storeFilter === 'gog' ? 'filter-pill-active' : ''}`}
             onClick={() => setStoreFilter('gog')}
           >
-            GOG
+            <GogIcon size={13} /> GOG
           </button>
         </div>
 
@@ -277,7 +283,7 @@ export const ClaimedHistoryTab = ({ claimedHistory, onAddManualClaim }: ClaimedH
                 <th>Type</th>
                 <th>Value</th>
                 <th>Note</th>
-                <th>Link</th>
+                <th>Actions</th>
               </tr>
             </thead>
             <tbody>
@@ -286,7 +292,8 @@ export const ClaimedHistoryTab = ({ claimedHistory, onAddManualClaim }: ClaimedH
                   <td className="mono">{formatShortDate(item.claimedAt)}</td>
                   <td>
                     <span className={`store-inline ${item.store === 'steam' ? 'store-steam' : 'store-gog'}`}>
-                      {item.store.toUpperCase()}
+                      <StoreIcon store={item.store} size={12} />
+                      <span>{item.store.toUpperCase()}</span>
                     </span>
                   </td>
                   <td>
@@ -296,13 +303,22 @@ export const ClaimedHistoryTab = ({ claimedHistory, onAddManualClaim }: ClaimedH
                   <td className="mono">{item.worthInr > 0 ? formatInr(item.worthInr) : 'Free'}</td>
                   <td>{item.note}</td>
                   <td>
-                    {item.storeUrl ? (
-                      <a href={item.storeUrl} target="_blank" rel="noreferrer" className="link-inline">
-                        Store <ArrowUpRight size={13} />
-                      </a>
-                    ) : (
-                      '—'
-                    )}
+                    <div className="table-row-actions">
+                      {item.storeUrl && (
+                        <a href={item.storeUrl} target="_blank" rel="noreferrer" className="link-inline">
+                          Store <ArrowUpRight size={13} />
+                        </a>
+                      )}
+                      <button
+                        type="button"
+                        className="btn-icon-danger"
+                        title="Remove from vault"
+                        aria-label={`Remove ${item.title}`}
+                        onClick={() => void onRemoveClaim(item.id)}
+                      >
+                        <Trash2 size={14} />
+                      </button>
+                    </div>
                   </td>
                 </tr>
               ))}

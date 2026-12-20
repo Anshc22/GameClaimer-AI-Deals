@@ -25,7 +25,9 @@ export const App = () => {
     lastError,
     refresh,
     markGameClaimed,
+    unmarkGameClaimed,
     addManualClaim,
+    checkSyncServer,
     saveSettings,
   } = useDashboardData();
 
@@ -59,9 +61,19 @@ export const App = () => {
         ) : (
           <>
             {activeTab === 'ai_offers' && <AiOffersTab aiOffers={aiOffers} offerHistory={offerHistory} />}
-            {activeTab === 'free_games' && <FreeGamesTab games={games} onMarkClaimed={markGameClaimed} />}
+            {activeTab === 'free_games' && (
+              <FreeGamesTab
+                games={games}
+                onMarkClaimed={markGameClaimed}
+                onUnmarkClaimed={unmarkGameClaimed}
+              />
+            )}
             {activeTab === 'claimed_history' && (
-              <ClaimedHistoryTab claimedHistory={claimedHistory} onAddManualClaim={addManualClaim} />
+              <ClaimedHistoryTab
+                claimedHistory={claimedHistory}
+                onAddManualClaim={addManualClaim}
+                onRemoveClaim={unmarkGameClaimed}
+              />
             )}
           </>
         )}
@@ -77,6 +89,7 @@ export const App = () => {
         onClose={() => setSetupOpen(false)}
         settings={settings}
         onSaveSettings={saveSettings}
+        onCheckSyncServer={checkSyncServer}
         status={status}
         games={games}
         aiOffers={aiOffers}

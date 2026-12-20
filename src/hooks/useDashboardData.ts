@@ -112,7 +112,9 @@ export interface DashboardState {
   lastError: string | null;
   refresh: () => Promise<void>;
   markGameClaimed: (item: GameDealItem) => Promise<void>;
+  unmarkGameClaimed: (id: string) => Promise<void>;
   addManualClaim: (record: Omit<ClaimedGameRecord, 'id' | 'claimedAt' | 'status'>) => Promise<void>;
+  checkSyncServer: () => Promise<boolean>;
   saveSettings: (next: LocalSettings) => void;
 }
 
@@ -291,6 +293,28 @@ export const useDashboardData = (): DashboardState => {
     window.localStorage.setItem(LOCAL_SETTINGS_KEY, JSON.stringify(next));
   }, []);
 
+  const unmarkGameClaimed = useCallback(
+    async (id: string) => {
+      const existing = readLocalJson<ClaimedGameRecord[]>(LOCAL_CLAIMS_KEY, []);
+      const nextLocal = existing.filter((item) => item.id !== id);
+      window.localStorage.setItem(LOCAL_CLAIMS_KEY, JSON.stringify(nextLocal));
+      await loadAll(true);
+    },
+    [loadAll],
+  );
+
+  const checkSyncServer = useCallback(async (): Promise<boolean> => {
+    try {
+      const res = await fetch(`${settings.syncServerUrl.replace(/\/$/, '')}/api/health`);
+      const ok = res.ok;
+      setSyncServerOnline(ok);
+      return ok;
+    } catch {
+      setSyncServerOnline(false);
+      return false;
+    }
+  }, [settings.syncServerUrl]);
+
   return {
     games,
     aiOffers,
@@ -304,7 +328,9 @@ export const useDashboardData = (): DashboardState => {
     lastError,
     refresh: () => loadAll(true),
     markGameClaimed,
+    unmarkGameClaimed,
     addManualClaim,
+    checkSyncServer,
     saveSettings,
   };
 };
