@@ -38,8 +38,9 @@
 - Local `.env` and `windows-scheduler/claimer-brave-profile/` are gitignored to keep credentials and Brave cookies out of version control.
 
 ### Automation
-- `.github/workflows/monitor.yml` runs every 4 hours on GitHub Actions (24/7 even when laptop is off) and commits refreshed `public/data/*.json`.
+- Live GitHub repo: `https://github.com/Anshc22/GameClaimer-AI-Deals`; live GitHub Pages dashboard: `https://anshc22.github.io/GameClaimer-AI-Deals/`.
+- `.github/workflows/monitor.yml` runs every 4 hours on GitHub Actions (24/7 even when laptop is off) and commits refreshed `public/data/*.json`; `DASHBOARD_URL` secret is configured.
 - `windows-scheduler/install-scheduled-task.ps1` registers `LootAndAIDeals-AutoClaimer` on Windows Task Scheduler every 4 hours using a dedicated Brave profile.
 
 ### Open items
-- User one-time setup still pending: populate `.env` (Gmail App Password, CallMeBot key, optional Steam64 ID), load `extension/` in Brave, log into Steam & GOG once, and optionally push to GitHub for 24/7 Actions + GitHub Pages hosting.
+- User one-time setup still pending: add alert secrets (`SMTP_USER`, `SMTP_PASS`, `ALERT_EMAIL_TO`, `CALLMEBOT_PHONE`, `CALLMEBOT_APIKEY`, optional `STEAM_ID`) to GitHub Secrets / local `.env`, load `extension/` in Brave, and sign into Steam & GOG once.

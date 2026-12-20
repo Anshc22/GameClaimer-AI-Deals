@@ -4,7 +4,7 @@ const SESSION_ALERT_COOLDOWN_MS = 24 * 60 * 60 * 1000;
 const MAX_STEAM_CLAIMS_PER_RUN = 20;
 
 const DEFAULT_CONFIG = {
-  dashboardUrl: 'http://localhost:5178',
+  dashboardUrl: 'https://anshc22.github.io/GameClaimer-AI-Deals',
   syncServerUrl: 'http://127.0.0.1:4179',
   syncToken: 'local-dev-token',
   maxFeaturedDemosPerDay: 8,

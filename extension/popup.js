@@ -16,7 +16,7 @@ const syncTokenInput = document.getElementById('syncTokenInput');
 const demoCapInput = document.getElementById('demoCapInput');
 
 let currentConfig = {
-  dashboardUrl: 'http://localhost:5178',
+  dashboardUrl: 'https://anshc22.github.io/GameClaimer-AI-Deals',
   syncServerUrl: 'http://127.0.0.1:4179',
   syncToken: 'local-dev-token',
   maxFeaturedDemosPerDay: 8,
