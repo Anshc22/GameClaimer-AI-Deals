@@ -233,26 +233,28 @@ export const useDashboardData = (): DashboardState => {
       const nextLocal = [record, ...filtered];
       window.localStorage.setItem(LOCAL_CLAIMS_KEY, JSON.stringify(nextLocal));
 
-      // Attempt to push to local sync server if online
-      try {
-        const res = await fetch(`${settings.syncServerUrl.replace(/\/$/, '')}/api/claims`, {
-          method: 'POST',
-          headers: {
-            'Content-Type': 'application/json',
-            'x-sync-token': settings.syncToken,
-          },
-          body: JSON.stringify({ claims: [record] }),
-        });
-        if (res.ok) {
-          setSyncServerOnline(true);
+      // Push to local sync server only when online
+      if (syncServerOnline) {
+        try {
+          const res = await fetch(`${settings.syncServerUrl.replace(/\/$/, '')}/api/claims`, {
+            method: 'POST',
+            headers: {
+              'Content-Type': 'application/json',
+              'x-sync-token': settings.syncToken,
+            },
+            body: JSON.stringify({ claims: [record] }),
+          });
+          if (!res.ok) {
+            setSyncServerOnline(false);
+          }
+        } catch {
+          setSyncServerOnline(false);
         }
-      } catch {
-        // Local browser storage already saved it
       }
 
       await loadAll(true);
     },
-    [loadAll, settings.syncServerUrl, settings.syncToken],
+    [loadAll, settings.syncServerUrl, settings.syncToken, syncServerOnline],
   );
 
   const markGameClaimed = useCallback(

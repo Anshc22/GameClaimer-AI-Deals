@@ -1,5 +1,15 @@
 import type { ClaimStatus, GameCategory, OfferType, TrustLevel } from '../types/data';
 
+export const decodeHtmlEntities = (input: string): string =>
+  input
+    .replace(/&amp;/gi, '&')
+    .replace(/&quot;/gi, '"')
+    .replace(/&#39;|&apos;/gi, "'")
+    .replace(/&lt;/gi, '<')
+    .replace(/&gt;/gi, '>')
+    .replace(/&trade;/gi, '™')
+    .replace(/&reg;/gi, '®');
+
 export const formatInr = (amount: number | null | undefined): string => {
   if (amount === null || amount === undefined || !Number.isFinite(amount)) return '—';
   return `₹${Math.round(amount).toLocaleString('en-IN')}`;

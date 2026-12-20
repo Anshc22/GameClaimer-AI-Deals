@@ -91,7 +91,7 @@ async function fetchSteamSpecials100Off() {
     const items = [];
 
     for (const raw of rawItems) {
-      const name = String(raw.name || '').trim();
+      const name = stripHtml(String(raw.name || '')).trim();
       const logo = raw.logo || '';
       const appMatch = logo.match(/\/(?:apps|bundles)\/(\d+)\//i);
       const appId = appMatch ? Number(appMatch[1]) : null;
@@ -186,7 +186,7 @@ async function fetchSteamFeaturedPaidDemos() {
 
     for (const raw of rawItems) {
       if (items.length >= MAX_FEATURED_DEMOS + 4) break;
-      const name = String(raw.name || '').trim();
+      const name = stripHtml(String(raw.name || '')).trim();
       const logo = raw.logo || '';
       const appMatch = logo.match(/\/apps\/(\d+)\//i);
       const demoAppId = appMatch ? Number(appMatch[1]) : null;

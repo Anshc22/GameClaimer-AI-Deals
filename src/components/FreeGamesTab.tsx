@@ -4,6 +4,7 @@ import type { GameCategory, GameDealItem, GameStore, GamesFeedPayload } from '..
 import {
   categoryLabel,
   claimStatusLabel,
+  decodeHtmlEntities,
   formatCountdown,
   formatInr,
   formatRelativeTime,
@@ -291,7 +292,7 @@ export const FreeGamesTab = ({ games, onMarkClaimed, onUnmarkClaimed }: FreeGame
                 </div>
 
                 <div className="game-card-body">
-                  <h3 className="game-title">{item.title}</h3>
+                  <h3 className="game-title">{decodeHtmlEntities(item.title)}</h3>
                   <div className="game-meta-row mono">
                     <span>
                       {item.worthInr > 0
