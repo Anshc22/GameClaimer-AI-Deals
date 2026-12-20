@@ -1,0 +1,292 @@
+import { useMemo, useState } from 'react';
+import { ArrowUpRight, Check, CheckCircle2, Clock, Gamepad2, Search } from 'lucide-react';
+import type { GameCategory, GameDealItem, GameStore, GamesFeedPayload } from '../types/data';
+import {
+  categoryLabel,
+  claimStatusLabel,
+  formatCountdown,
+  formatInr,
+  formatRelativeTime,
+} from '../utils/format';
+
+interface FreeGamesTabProps {
+  games: GamesFeedPayload;
+  onMarkClaimed: (item: GameDealItem) => Promise<void>;
+}
+
+interface GameThumbnailProps {
+  item: GameDealItem;
+  eager: boolean;
+}
+
+const GameThumbnail = ({ item, eager }: GameThumbnailProps) => {
+  const fallbackSteamThumb = item.steamAppId
+    ? `https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/${item.steamAppId}/header.jpg`
+    : null;
+
+  const [src, setSrc] = useState<string | null>(item.thumbnail || fallbackSteamThumb);
+  const [failed, setFailed] = useState<boolean>(false);
+
+  const handleError = () => {
+    if (fallbackSteamThumb && src !== fallbackSteamThumb) {
+      setSrc(fallbackSteamThumb);
+      return;
+    }
+    setFailed(true);
+  };
+
+  if (!src || failed) {
+    return (
+      <div className="game-thumb-placeholder">
+        <Gamepad2 size={28} />
+        <span>{item.store.toUpperCase()}</span>
+      </div>
+    );
+  }
+
+  return (
+    <img
+      src={src}
+      alt={item.title}
+      className="game-thumb"
+      loading={eager ? 'eager' : 'lazy'}
+      decoding="async"
+      referrerPolicy="no-referrer"
+      onError={handleError}
+    />
+  );
+};
+
+type StoreFilter = 'all' | GameStore;
+type CategoryFilter = 'all' | GameCategory;
+
+export const FreeGamesTab = ({ games, onMarkClaimed }: FreeGamesTabProps) => {
+  const [storeFilter, setStoreFilter] = useState<StoreFilter>('all');
+  const [categoryFilter, setCategoryFilter] = useState<CategoryFilter>('all');
+  const [query, setQuery] = useState<string>('');
+  const [claimingId, setClaimingId] = useState<string | null>(null);
+
+  const filteredItems = useMemo(() => {
+    const q = query.trim().toLowerCase();
+    const statusRank: Record<GameDealItem['claimStatus'], number> = {
+      queued_for_laptop: 0,
+      manual_only: 1,
+      login_required: 2,
+      base_game_required: 3,
+      demo_cap_reached: 4,
+      claimed: 5,
+    };
+    const catRank: Record<GameDealItem['category'], number> = {
+      full_game: 0,
+      dlc: 1,
+      wishlist_demo: 2,
+      featured_demo: 3,
+    };
+    return games.items
+      .filter((item) => {
+        if (storeFilter !== 'all' && item.store !== storeFilter) return false;
+        if (categoryFilter !== 'all' && item.category !== categoryFilter) return false;
+        if (!q) return true;
+        return `${item.title} ${item.store} ${item.source} ${item.statusNote}`.toLowerCase().includes(q);
+      })
+      .sort((a, b) => {
+        const sDiff = statusRank[a.claimStatus] - statusRank[b.claimStatus];
+        if (sDiff !== 0) return sDiff;
+        return catRank[a.category] - catRank[b.category];
+      });
+  }, [games.items, storeFilter, categoryFilter, query]);
+
+  const handleMarkClaimed = async (item: GameDealItem) => {
+    setClaimingId(item.id);
+    try {
+      await onMarkClaimed(item);
+    } finally {
+      setClaimingId(null);
+    }
+  };
+
+  return (
+    <section className="panel-stack" aria-label="Active Steam and GOG free games">
+      <div className="section-toolbar">
+        <div>
+          <h2 className="section-heading">Free Games, DLC &amp; Paid-Game Demos Now</h2>
+          <p className="section-subcopy">
+            Steam + GOG only &middot; Free Weekends excluded &middot; Featured demo cap:{' '}
+            <span className="mono">{games.config.maxFeaturedDemosPerDay}/day</span> (Wishlist demos uncapped)
+            &middot; Updated <span className="mono">{formatRelativeTime(games.checkedAt)}</span>
+          </p>
+        </div>
+
+        <div className="toolbar-controls">
+          <div className="search-field">
+            <Search size={15} />
+            <input
+              type="search"
+              value={query}
+              onChange={(e) => setQuery(e.target.value)}
+              placeholder="Search game, DLC, or demo..."
+              aria-label="Search free games"
+            />
+          </div>
+
+          <div className="pill-group" role="group" aria-label="Filter by store">
+            <button
+              type="button"
+              className={`filter-pill ${storeFilter === 'all' ? 'filter-pill-active' : ''}`}
+              onClick={() => setStoreFilter('all')}
+            >
+              Both Stores
+            </button>
+            <button
+              type="button"
+              className={`filter-pill ${storeFilter === 'steam' ? 'filter-pill-active' : ''}`}
+              onClick={() => setStoreFilter('steam')}
+            >
+              Steam
+            </button>
+            <button
+              type="button"
+              className={`filter-pill ${storeFilter === 'gog' ? 'filter-pill-active' : ''}`}
+              onClick={() => setStoreFilter('gog')}
+            >
+              GOG
+            </button>
+          </div>
+
+          <div className="pill-group" role="group" aria-label="Filter by category">
+            <button
+              type="button"
+              className={`filter-pill ${categoryFilter === 'all' ? 'filter-pill-active' : ''}`}
+              onClick={() => setCategoryFilter('all')}
+            >
+              All ({games.summary.totalActive})
+            </button>
+            <button
+              type="button"
+              className={`filter-pill ${categoryFilter === 'full_game' ? 'filter-pill-active' : ''}`}
+              onClick={() => setCategoryFilter('full_game')}
+            >
+              Full Games ({games.summary.fullGames})
+            </button>
+            <button
+              type="button"
+              className={`filter-pill ${categoryFilter === 'dlc' ? 'filter-pill-active' : ''}`}
+              onClick={() => setCategoryFilter('dlc')}
+            >
+              Free DLC ({games.summary.dlcs})
+            </button>
+            <button
+              type="button"
+              className={`filter-pill ${categoryFilter === 'wishlist_demo' ? 'filter-pill-active' : ''}`}
+              onClick={() => setCategoryFilter('wishlist_demo')}
+            >
+              Wishlist Demos ({games.summary.wishlistDemos})
+            </button>
+            <button
+              type="button"
+              className={`filter-pill ${categoryFilter === 'featured_demo' ? 'filter-pill-active' : ''}`}
+              onClick={() => setCategoryFilter('featured_demo')}
+            >
+              Paid Demos ({games.summary.featuredDemos})
+            </button>
+          </div>
+        </div>
+      </div>
+
+      {filteredItems.length === 0 ? (
+        <div className="empty-card">
+          <Gamepad2 size={24} />
+          <h3>No active items match this filter</h3>
+          <p>
+            Steam and GOG giveaways drop sporadically. Your cloud monitor checks every 2–4 hours and sends WhatsApp +
+            Email alerts the moment one goes live.
+          </p>
+          {(storeFilter !== 'all' || categoryFilter !== 'all' || query) && (
+            <button
+              type="button"
+              className="btn-secondary"
+              onClick={() => {
+                setStoreFilter('all');
+                setCategoryFilter('all');
+                setQuery('');
+              }}
+            >
+              Reset filters
+            </button>
+          )}
+        </div>
+      ) : (
+        <div className="games-grid">
+          {filteredItems.map((item, idx) => {
+            const isClaimed = item.claimStatus === 'claimed';
+            return (
+              <article key={item.id} className={`game-card ${isClaimed ? 'game-card-claimed' : ''}`}>
+                <div className="game-thumb-wrap">
+                  <GameThumbnail item={item} eager={idx < 9} />
+                  <span className={`store-chip ${item.store === 'steam' ? 'store-steam' : 'store-gog'}`}>
+                    {item.store.toUpperCase()}
+                  </span>
+                  <span className="cat-chip">{categoryLabel(item.category)}</span>
+                </div>
+
+                <div className="game-card-body">
+                  <h3 className="game-title">{item.title}</h3>
+                  <div className="game-meta-row mono">
+                    <span>
+                      {item.worthInr > 0
+                        ? `Worth ${formatInr(item.worthInr)}`
+                        : item.worthOriginal || 'Free to keep'}
+                    </span>
+                    <span className="dot-sep">&bull;</span>
+                    <span>
+                      <Clock size={12} /> {formatCountdown(item.expiresAt)}
+                    </span>
+                  </div>
+
+                  <div className="status-row">
+                    <span
+                      className={`badge ${
+                        isClaimed
+                          ? 'badge-emerald'
+                          : item.claimStatus === 'queued_for_laptop'
+                            ? 'badge-cobalt'
+                            : 'badge-amber'
+                      }`}
+                    >
+                      {isClaimed && <CheckCircle2 size={13} />}
+                      {claimStatusLabel(item.claimStatus)}
+                    </span>
+                    <span className="status-note">{item.statusNote}</span>
+                  </div>
+
+                  <div className="game-actions">
+                    <a
+                      href={item.storeUrl}
+                      target="_blank"
+                      rel="noreferrer"
+                      className="btn-primary-sm"
+                    >
+                      Open Store <ArrowUpRight size={14} />
+                    </a>
+
+                    {!isClaimed && (
+                      <button
+                        type="button"
+                        className="btn-secondary-sm"
+                        disabled={claimingId === item.id}
+                        onClick={() => void handleMarkClaimed(item)}
+                      >
+                        <Check size={14} />
+                        {claimingId === item.id ? 'Saving...' : 'Mark Claimed'}
+                      </button>
+                    )}
+                  </div>
+                </div>
+              </article>
+            );
+          })}
+        </div>
+      )}
+    </section>
+  );
+};

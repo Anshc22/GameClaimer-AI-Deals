@@ -1,0 +1,20 @@
+{
+  "updatedAt": "2026-12-20T16:23:22.435Z",
+  "entries": [
+    {
+      "id": "github-copilot-pro-1797783803708",
+      "planId": "github-copilot-pro",
+      "product": "GitHub Copilot",
+      "plan": "Pro",
+      "regularPriceInr": 860,
+      "offerPriceInr": null,
+      "savingsPercent": 30,
+      "offerType": "price_cut",
+      "trustLevel": "verified_official",
+      "headline": "30% off Copilot Fusion usage until Dec 31.",
+      "sourceName": "GitHub Official",
+      "sourceUrl": "https://github.com/features/copilot/plans",
+      "detectedAt": "2026-12-20T16:23:22.435Z"
+    }
+  ]
+}

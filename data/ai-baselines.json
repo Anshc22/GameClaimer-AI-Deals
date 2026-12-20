@@ -1,0 +1,188 @@
+{
+  "region": "India",
+  "currency": "INR",
+  "fxUsdToInr": 86,
+  "updatedAt": "2026-12-20T00:00:00+05:30",
+  "plans": [
+    {
+      "id": "openai-chatgpt-go",
+      "company": "OpenAI",
+      "product": "ChatGPT",
+      "plan": "Go (India)",
+      "category": "general_ai",
+      "regularPriceInr": 399,
+      "billingCycle": "monthly",
+      "pricingUrl": "https://chatgpt.com/pricing",
+      "blogUrl": "https://openai.com/news/rss.xml",
+      "matchKeywords": ["chatgpt go", "chatgpt india", "upi", "jio", "airtel", "openai go"]
+    },
+    {
+      "id": "openai-chatgpt-plus",
+      "company": "OpenAI",
+      "product": "ChatGPT",
+      "plan": "Plus",
+      "category": "general_ai",
+      "regularPriceInr": 1999,
+      "regularPriceUsd": 20,
+      "billingCycle": "monthly",
+      "pricingUrl": "https://chatgpt.com/pricing",
+      "blogUrl": "https://openai.com/news/rss.xml",
+      "matchKeywords": ["chatgpt plus", "openai plus", "student", "free month", "promo"]
+    },
+    {
+      "id": "openai-chatgpt-pro",
+      "company": "OpenAI",
+      "product": "ChatGPT",
+      "plan": "Pro",
+      "category": "general_ai",
+      "regularPriceInr": 19900,
+      "regularPriceUsd": 200,
+      "billingCycle": "monthly",
+      "pricingUrl": "https://chatgpt.com/pricing",
+      "blogUrl": "https://openai.com/news/rss.xml",
+      "matchKeywords": ["chatgpt pro", "openai pro"]
+    },
+    {
+      "id": "openai-codex",
+      "company": "OpenAI",
+      "product": "OpenAI Codex",
+      "plan": "Codex (via ChatGPT Plus / Pro)",
+      "category": "coding_ai",
+      "regularPriceInr": 1999,
+      "regularPriceUsd": 20,
+      "billingCycle": "monthly",
+      "pricingUrl": "https://openai.com/codex/",
+      "blogUrl": "https://openai.com/news/rss.xml",
+      "matchKeywords": ["openai codex", "codex cli", "codex promo", "codex free"]
+    },
+    {
+      "id": "anthropic-claude-pro",
+      "company": "Anthropic",
+      "product": "Claude",
+      "plan": "Pro (incl. Claude Code)",
+      "category": "coding_ai",
+      "regularPriceInr": 1999,
+      "regularPriceUsd": 20,
+      "billingCycle": "monthly",
+      "pricingUrl": "https://claude.com/pricing",
+      "blogUrl": "https://www.anthropic.com/news",
+      "matchKeywords": ["claude pro", "claude code", "anthropic promo", "claude discount", "claude india"]
+    },
+    {
+      "id": "anthropic-claude-max",
+      "company": "Anthropic",
+      "product": "Claude",
+      "plan": "Max (5x / 20x + Claude Code)",
+      "category": "coding_ai",
+      "regularPriceInr": 8999,
+      "regularPriceUsd": 100,
+      "billingCycle": "monthly",
+      "pricingUrl": "https://claude.com/pricing",
+      "blogUrl": "https://www.anthropic.com/news",
+      "matchKeywords": ["claude max", "claude code max", "anthropic max"]
+    },
+    {
+      "id": "meta-one-core",
+      "company": "Meta",
+      "product": "Meta AI",
+      "plan": "Meta One Core (India)",
+      "category": "general_ai",
+      "regularPriceInr": 549,
+      "billingCycle": "monthly",
+      "pricingUrl": "https://www.meta.ai/",
+      "blogUrl": "https://about.fb.com/news/feed/",
+      "matchKeywords": ["meta one", "meta ai", "whatsapp plus", "meta subscription india"]
+    },
+    {
+      "id": "meta-one-premium",
+      "company": "Meta",
+      "product": "Meta AI",
+      "plan": "Meta One Premium / Muse",
+      "category": "general_ai",
+      "regularPriceInr": 1950,
+      "billingCycle": "monthly",
+      "pricingUrl": "https://www.meta.ai/",
+      "blogUrl": "https://about.fb.com/news/feed/",
+      "matchKeywords": ["meta one premium", "meta muse", "meta ai premium"]
+    },
+    {
+      "id": "cursor-pro",
+      "company": "Anysphere",
+      "product": "Cursor",
+      "plan": "Pro",
+      "category": "coding_ai",
+      "regularPriceInr": 1720,
+      "regularPriceUsd": 20,
+      "billingCycle": "monthly",
+      "pricingUrl": "https://cursor.com/pricing",
+      "blogUrl": "https://cursor.com/blog",
+      "matchKeywords": ["cursor pro", "cursor student", "cursor discount", "cursor free year", "cursor promo"]
+    },
+    {
+      "id": "cursor-pro-plus",
+      "company": "Anysphere",
+      "product": "Cursor",
+      "plan": "Pro+",
+      "category": "coding_ai",
+      "regularPriceInr": 5160,
+      "regularPriceUsd": 60,
+      "billingCycle": "monthly",
+      "pricingUrl": "https://cursor.com/pricing",
+      "blogUrl": "https://cursor.com/blog",
+      "matchKeywords": ["cursor pro+", "cursor ultra", "cursor promo"]
+    },
+    {
+      "id": "github-copilot-pro",
+      "company": "GitHub",
+      "product": "GitHub Copilot",
+      "plan": "Pro",
+      "category": "coding_ai",
+      "regularPriceInr": 860,
+      "regularPriceUsd": 10,
+      "billingCycle": "monthly",
+      "pricingUrl": "https://github.com/features/copilot/plans",
+      "blogUrl": "https://github.blog/feed/",
+      "matchKeywords": ["github copilot", "copilot pro", "student developer pack", "copilot discount"]
+    },
+    {
+      "id": "windsurf-pro",
+      "company": "Codeium",
+      "product": "Windsurf",
+      "plan": "Pro",
+      "category": "coding_ai",
+      "regularPriceInr": 1290,
+      "regularPriceUsd": 15,
+      "billingCycle": "monthly",
+      "pricingUrl": "https://windsurf.com/pricing",
+      "blogUrl": "https://windsurf.com/blog",
+      "matchKeywords": ["windsurf pro", "windsurf promo", "windsurf discount", "windsurf free"]
+    }
+  ],
+  "communityFeeds": [
+    {
+      "name": "DesiDime Hot Deals RSS",
+      "url": "https://www.desidime.com/rss/deals.xml",
+      "region": "India"
+    },
+    {
+      "name": "Reddit r/IndiaTech",
+      "url": "https://www.reddit.com/r/IndiaTech/search.rss?q=ChatGPT+OR+Claude+OR+Cursor+OR+Meta+AI+offer+OR+free+OR+discount&restrict_sr=1&sort=new",
+      "region": "India"
+    },
+    {
+      "name": "Reddit r/ChatGPT",
+      "url": "https://www.reddit.com/r/ChatGPT/search.rss?q=discount+OR+promo+OR+offer+OR+India+OR+free+month&restrict_sr=1&sort=new",
+      "region": "Global / India"
+    },
+    {
+      "name": "Reddit r/ClaudeAI",
+      "url": "https://www.reddit.com/r/ClaudeAI/search.rss?q=discount+OR+promo+OR+offer+OR+India+OR+free&restrict_sr=1&sort=new",
+      "region": "Global / India"
+    },
+    {
+      "name": "Reddit r/cursor",
+      "url": "https://www.reddit.com/r/cursor/search.rss?q=discount+OR+promo+OR+student+OR+free+OR+offer&restrict_sr=1&sort=new",
+      "region": "Global / India"
+    }
+  ]
+}

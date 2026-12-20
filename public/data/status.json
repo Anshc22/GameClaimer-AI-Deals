@@ -1,0 +1,26 @@
+{
+  "lastMonitorRunAt": "2026-12-20T16:23:32.168Z",
+  "lastClaimerSyncAt": null,
+  "gamesSummary": {
+    "totalActive": 42,
+    "fullGames": 4,
+    "dlcs": 26,
+    "wishlistDemos": 0,
+    "featuredDemos": 12,
+    "claimedCount": 0
+  },
+  "aiSummary": {
+    "totalPlans": 12,
+    "activeOffers": 1,
+    "verifiedOfficial": 1,
+    "communityReported": 0,
+    "officialPagesReachable": 10
+  },
+  "claimedTotal": 0,
+  "totalSavedInr": 0,
+  "alertsConfigured": {
+    "email": false,
+    "whatsappCallMeBot": false
+  },
+  "lastNotifySent": 0
+}

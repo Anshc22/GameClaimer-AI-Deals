@@ -1,0 +1,36 @@
+{
+  "manifest_version": 3,
+  "name": "Loot & AI Deals — Steam & GOG Auto-Claimer",
+  "version": "1.0.0",
+  "description": "Personal zero-password auto-claimer for Steam & GOG free games, eligible DLCs, and paid-game demos + India AI offer badge.",
+  "icons": {
+    "16": "icons/icon-16.png",
+    "32": "icons/icon-32.png",
+    "48": "icons/icon-48.png",
+    "128": "icons/icon-128.png"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Loot & AI Deals Auto-Claimer",
+    "default_icon": {
+      "16": "icons/icon-16.png",
+      "32": "icons/icon-32.png"
+    }
+  },
+  "background": {
+    "service_worker": "background.js",
+    "type": "module"
+  },
+  "permissions": ["alarms", "cookies", "notifications", "storage"],
+  "host_permissions": [
+    "https://store.steampowered.com/*",
+    "https://www.gog.com/*",
+    "https://www.gamerpower.com/*",
+    "http://127.0.0.1:4179/*",
+    "http://localhost:5178/*",
+    "https://*.vercel.app/*",
+    "https://*.pages.dev/*",
+    "https://*.github.io/*",
+    "https://raw.githubusercontent.com/*"
+  ]
+}

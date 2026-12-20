@@ -1,0 +1,10 @@
+node_modules/
+dist/
+.env
+.env.local
+*.log
+.DS_Store
+Thumbs.db
+data/sent-alerts.json
+data/local-sync-token.txt
+windows-scheduler/claimer-brave-profile/

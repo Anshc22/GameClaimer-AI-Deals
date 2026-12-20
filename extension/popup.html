@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Loot &amp; AI Deals</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <header class="pop-header">
+      <div>
+        <h1>Loot &amp; AI Deals</h1>
+        <p>Steam &amp; GOG Auto-Claimer</p>
+      </div>
+      <button id="openDashboardBtn" class="btn-ghost" type="button">Dashboard &rarr;</button>
+    </header>
+
+    <main class="pop-body">
+      <section class="status-grid">
+        <div class="status-card">
+          <span class="label">Steam Session</span>
+          <strong id="steamStatus" class="val">Checking...</strong>
+        </div>
+        <div class="status-card">
+          <span class="label">GOG Session</span>
+          <strong id="gogStatus" class="val">Checking...</strong>
+        </div>
+        <div class="status-card">
+          <span class="label">India AI Offers</span>
+          <strong id="aiOffersCount" class="val">—</strong>
+        </div>
+        <div class="status-card">
+          <span class="label">Demos Today</span>
+          <strong id="demoCapCount" class="val">0 / 8</strong>
+        </div>
+      </section>
+
+      <div class="action-row">
+        <button id="runNowBtn" class="btn-primary" type="button">Run Auto-Claim Now</button>
+        <button id="toggleSettingsBtn" class="btn-outline" type="button">Settings</button>
+      </div>
+
+      <p id="lastRunLabel" class="meta-line">Last check: Never</p>
+
+      <section id="settingsPanel" class="settings-box hidden">
+        <label>
+          <span>Dashboard URL</span>
+          <input id="dashboardUrlInput" type="url" placeholder="http://localhost:5178" />
+        </label>
+        <label>
+          <span>Local Sync Server URL</span>
+          <input id="syncServerUrlInput" type="url" placeholder="http://127.0.0.1:4179" />
+        </label>
+        <label>
+          <span>Sync Token</span>
+          <input id="syncTokenInput" type="text" />
+        </label>
+        <label>
+          <span>Max Featured Demos / Day</span>
+          <input id="demoCapInput" type="number" min="0" max="25" />
+        </label>
+        <button id="saveSettingsBtn" class="btn-primary" type="button">Save Settings</button>
+      </section>
+
+      <section class="recent-section">
+        <h2>Recent Claim Log</h2>
+        <ul id="recentList" class="recent-list">
+          <li class="empty">No items logged yet. Click &ldquo;Run Auto-Claim Now&rdquo;.</li>
+        </ul>
+      </section>
+    </main>
+
+    <script src="popup.js" type="module"></script>
+  </body>
+</html>
