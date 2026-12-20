@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-20T16:23:32.164Z",
+  "checkedAt": "2026-12-20T16:43:48.224Z",
   "config": {
     "stores": [
       "steam",
@@ -64,7 +64,7 @@
       "requiresBaseGame": true,
       "claimStatus": "manual_only",
       "statusNote": "Third-party key site — click Open Store to redeem",
-      "detectedAt": "2026-12-20T16:23:23.055Z"
+      "detectedAt": "2026-12-20T16:43:46.069Z"
     },
     {
       "id": "steam-gp-3891",
@@ -83,7 +83,7 @@
       "requiresBaseGame": true,
       "claimStatus": "manual_only",
       "statusNote": "Third-party key site — click Open Store to redeem",
-      "detectedAt": "2026-12-20T16:23:23.055Z"
+      "detectedAt": "2026-12-20T16:43:46.069Z"
     },
     {
       "id": "steam-gp-3868",
@@ -102,7 +102,7 @@
       "requiresBaseGame": true,
       "claimStatus": "manual_only",
       "statusNote": "Third-party key site — click Open Store to redeem",
-      "detectedAt": "2026-12-20T16:23:23.055Z"
+      "detectedAt": "2026-12-20T16:43:46.069Z"
     },
     {
       "id": "steam-gp-3803",
@@ -121,7 +121,7 @@
       "requiresBaseGame": true,
       "claimStatus": "manual_only",
       "statusNote": "Third-party key site — click Open Store to redeem",
-      "detectedAt": "2026-12-20T16:23:23.055Z"
+      "detectedAt": "2026-12-20T16:43:46.069Z"
     },
     {
       "id": "steam-gp-3802",
@@ -140,7 +140,7 @@
       "requiresBaseGame": false,
       "claimStatus": "manual_only",
       "statusNote": "Third-party key site — click Open Store to redeem",
-      "detectedAt": "2026-12-20T16:23:23.055Z"
+      "detectedAt": "2026-12-20T16:43:46.069Z"
     },
     {
       "id": "steam-gp-3785",
@@ -159,7 +159,7 @@
       "requiresBaseGame": true,
       "claimStatus": "manual_only",
       "statusNote": "Third-party key site — click Open Store to redeem",
-      "detectedAt": "2026-12-20T16:23:23.055Z"
+      "detectedAt": "2026-12-20T16:43:46.069Z"
     },
     {
       "id": "steam-gp-3719",
@@ -178,7 +178,7 @@
       "requiresBaseGame": true,
       "claimStatus": "manual_only",
       "statusNote": "Third-party key site — click Open Store to redeem",
-      "detectedAt": "2026-12-20T16:23:23.055Z"
+      "detectedAt": "2026-12-20T16:43:46.069Z"
     },
     {
       "id": "steam-gp-3718",
@@ -197,7 +197,7 @@
       "requiresBaseGame": true,
       "claimStatus": "manual_only",
       "statusNote": "Third-party key site — click Open Store to redeem",
-      "detectedAt": "2026-12-20T16:23:23.055Z"
+      "detectedAt": "2026-12-20T16:43:46.070Z"
     },
     {
       "id": "steam-gp-3716",
@@ -216,7 +216,7 @@
       "requiresBaseGame": false,
       "claimStatus": "manual_only",
       "statusNote": "Third-party key site — click Open Store to redeem",
-      "detectedAt": "2026-12-20T16:23:23.055Z"
+      "detectedAt": "2026-12-20T16:43:46.070Z"
     },
     {
       "id": "steam-gp-3632",
@@ -235,7 +235,7 @@
       "requiresBaseGame": true,
       "claimStatus": "manual_only",
       "statusNote": "Third-party key site — click Open Store to redeem",
-      "detectedAt": "2026-12-20T16:23:23.055Z"
+      "detectedAt": "2026-12-20T16:43:46.070Z"
     },
     {
       "id": "steam-gp-3568",
@@ -254,7 +254,7 @@
       "requiresBaseGame": true,
       "claimStatus": "manual_only",
       "statusNote": "Third-party key site — click Open Store to redeem",
-      "detectedAt": "2026-12-20T16:23:23.055Z"
+      "detectedAt": "2026-12-20T16:43:46.070Z"
     },
     {
       "id": "steam-gp-3488",
@@ -273,7 +273,7 @@
       "requiresBaseGame": true,
       "claimStatus": "manual_only",
       "statusNote": "Third-party key site — click Open Store to redeem",
-      "detectedAt": "2026-12-20T16:23:23.055Z"
+      "detectedAt": "2026-12-20T16:43:46.070Z"
     },
     {
       "id": "steam-gp-3486",
@@ -292,7 +292,7 @@
       "requiresBaseGame": false,
       "claimStatus": "manual_only",
       "statusNote": "Third-party key site — click Open Store to redeem",
-      "detectedAt": "2026-12-20T16:23:23.055Z"
+      "detectedAt": "2026-12-20T16:43:46.070Z"
     },
     {
       "id": "steam-gp-3482",
@@ -311,7 +311,7 @@
       "requiresBaseGame": true,
       "claimStatus": "manual_only",
       "statusNote": "Third-party key site — click Open Store to redeem",
-      "detectedAt": "2026-12-20T16:23:23.055Z"
+      "detectedAt": "2026-12-20T16:43:46.070Z"
     },
     {
       "id": "steam-gp-3293",
@@ -330,7 +330,7 @@
       "requiresBaseGame": true,
       "claimStatus": "manual_only",
       "statusNote": "Third-party key site — click Open Store to redeem",
-      "detectedAt": "2026-12-20T16:23:23.055Z"
+      "detectedAt": "2026-12-20T16:43:46.070Z"
     },
     {
       "id": "steam-gp-2856",
@@ -349,7 +349,7 @@
       "requiresBaseGame": true,
       "claimStatus": "manual_only",
       "statusNote": "Third-party key site — click Open Store to redeem",
-      "detectedAt": "2026-12-20T16:23:23.055Z"
+      "detectedAt": "2026-12-20T16:43:46.070Z"
     },
     {
       "id": "steam-gp-3086",
@@ -368,7 +368,7 @@
       "requiresBaseGame": true,
       "claimStatus": "manual_only",
       "statusNote": "Third-party key site — click Open Store to redeem",
-      "detectedAt": "2026-12-20T16:23:23.055Z"
+      "detectedAt": "2026-12-20T16:43:46.070Z"
     },
     {
       "id": "steam-gp-2835",
@@ -387,7 +387,7 @@
       "requiresBaseGame": true,
       "claimStatus": "manual_only",
       "statusNote": "Third-party key site — click Open Store to redeem",
-      "detectedAt": "2026-12-20T16:23:23.055Z"
+      "detectedAt": "2026-12-20T16:43:46.070Z"
     },
     {
       "id": "steam-gp-2817",
@@ -406,7 +406,7 @@
       "requiresBaseGame": false,
       "claimStatus": "manual_only",
       "statusNote": "Third-party key site — click Open Store to redeem",
-      "detectedAt": "2026-12-20T16:23:23.055Z"
+      "detectedAt": "2026-12-20T16:43:46.070Z"
     },
     {
       "id": "steam-gp-2485",
@@ -425,7 +425,7 @@
       "requiresBaseGame": true,
       "claimStatus": "manual_only",
       "statusNote": "Third-party key site — click Open Store to redeem",
-      "detectedAt": "2026-12-20T16:23:23.055Z"
+      "detectedAt": "2026-12-20T16:43:46.070Z"
     },
     {
       "id": "steam-gp-2341",
@@ -444,7 +444,7 @@
       "requiresBaseGame": true,
       "claimStatus": "manual_only",
       "statusNote": "Third-party key site — click Open Store to redeem",
-      "detectedAt": "2026-12-20T16:23:23.055Z"
+      "detectedAt": "2026-12-20T16:43:46.070Z"
     },
     {
       "id": "steam-gp-1498",
@@ -463,7 +463,7 @@
       "requiresBaseGame": true,
       "claimStatus": "manual_only",
       "statusNote": "Third-party key site — click Open Store to redeem",
-      "detectedAt": "2026-12-20T16:23:23.055Z"
+      "detectedAt": "2026-12-20T16:43:46.070Z"
     },
     {
       "id": "steam-gp-1231",
@@ -482,7 +482,7 @@
       "requiresBaseGame": true,
       "claimStatus": "manual_only",
       "statusNote": "Third-party key site — click Open Store to redeem",
-      "detectedAt": "2026-12-20T16:23:23.055Z"
+      "detectedAt": "2026-12-20T16:43:46.070Z"
     },
     {
       "id": "steam-gp-988",
@@ -501,7 +501,7 @@
       "requiresBaseGame": true,
       "claimStatus": "manual_only",
       "statusNote": "Third-party key site — click Open Store to redeem",
-      "detectedAt": "2026-12-20T16:23:23.055Z"
+      "detectedAt": "2026-12-20T16:43:46.070Z"
     },
     {
       "id": "steam-gp-457",
@@ -520,7 +520,7 @@
       "requiresBaseGame": true,
       "claimStatus": "manual_only",
       "statusNote": "Third-party key site — click Open Store to redeem",
-      "detectedAt": "2026-12-20T16:23:23.055Z"
+      "detectedAt": "2026-12-20T16:43:46.070Z"
     },
     {
       "id": "steam-gp-27",
@@ -539,7 +539,7 @@
       "requiresBaseGame": true,
       "claimStatus": "manual_only",
       "statusNote": "Third-party key site — click Open Store to redeem",
-      "detectedAt": "2026-12-20T16:23:23.055Z"
+      "detectedAt": "2026-12-20T16:43:46.070Z"
     },
     {
       "id": "steam-gp-40",
@@ -558,7 +558,7 @@
       "requiresBaseGame": true,
       "claimStatus": "manual_only",
       "statusNote": "Third-party key site — click Open Store to redeem",
-      "detectedAt": "2026-12-20T16:23:23.055Z"
+      "detectedAt": "2026-12-20T16:43:46.070Z"
     },
     {
       "id": "steam-gp-152",
@@ -577,7 +577,7 @@
       "requiresBaseGame": true,
       "claimStatus": "manual_only",
       "statusNote": "Third-party key site — click Open Store to redeem",
-      "detectedAt": "2026-12-20T16:23:23.055Z"
+      "detectedAt": "2026-12-20T16:43:46.070Z"
     },
     {
       "id": "steam-gp-42",
@@ -596,7 +596,7 @@
       "requiresBaseGame": true,
       "claimStatus": "manual_only",
       "statusNote": "Third-party key site — click Open Store to redeem",
-      "detectedAt": "2026-12-20T16:23:23.055Z"
+      "detectedAt": "2026-12-20T16:43:46.070Z"
     },
     {
       "id": "gog-gp-3894",
@@ -615,7 +615,26 @@
       "requiresBaseGame": true,
       "claimStatus": "manual_only",
       "statusNote": "Third-party key site — click Open Store to redeem",
-      "detectedAt": "2026-12-20T16:23:23.153Z"
+      "detectedAt": "2026-12-20T16:43:46.029Z"
+    },
+    {
+      "id": "steam-demo-5870640",
+      "store": "steam",
+      "title": "Finance Life: Stock Market &amp; Investing Simulator Demo",
+      "category": "featured_demo",
+      "storeUrl": "https://store.steampowered.com/app/5870640/",
+      "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5870640/75f8e768e22f65ba28020da834acd13d348835f0/header.jpg?t=1797783442",
+      "worthOriginal": "Paid / Upcoming Game Demo",
+      "worthInr": 0,
+      "expiresAt": null,
+      "source": "Steam Demo (Finance Life: Stock Market & Investing Simulator)",
+      "steamAppId": 5870640,
+      "steamSubId": null,
+      "gogSlug": null,
+      "requiresBaseGame": false,
+      "claimStatus": "queued_for_laptop",
+      "statusNote": "Paid-game demo queued (within daily cap)",
+      "detectedAt": "2026-12-20T16:43:46.030Z"
     },
     {
       "id": "steam-demo-5864640",
@@ -634,7 +653,7 @@
       "requiresBaseGame": false,
       "claimStatus": "queued_for_laptop",
       "statusNote": "Paid-game demo queued (within daily cap)",
-      "detectedAt": "2026-12-20T16:23:23.961Z"
+      "detectedAt": "2026-12-20T16:43:46.257Z"
     },
     {
       "id": "steam-demo-5830390",
@@ -653,7 +672,7 @@
       "requiresBaseGame": false,
       "claimStatus": "queued_for_laptop",
       "statusNote": "Paid-game demo queued (within daily cap)",
-      "detectedAt": "2026-12-20T16:23:24.576Z"
+      "detectedAt": "2026-12-20T16:43:46.438Z"
     },
     {
       "id": "steam-demo-5855090",
@@ -672,7 +691,7 @@
       "requiresBaseGame": false,
       "claimStatus": "queued_for_laptop",
       "statusNote": "Paid-game demo queued (within daily cap)",
-      "detectedAt": "2026-12-20T16:23:25.230Z"
+      "detectedAt": "2026-12-20T16:43:46.637Z"
     },
     {
       "id": "steam-demo-5852670",
@@ -691,7 +710,7 @@
       "requiresBaseGame": false,
       "claimStatus": "queued_for_laptop",
       "statusNote": "Paid-game demo queued (within daily cap)",
-      "detectedAt": "2026-12-20T16:23:26.765Z"
+      "detectedAt": "2026-12-20T16:43:47.000Z"
     },
     {
       "id": "steam-demo-5856230",
@@ -710,7 +729,7 @@
       "requiresBaseGame": false,
       "claimStatus": "queued_for_laptop",
       "statusNote": "Paid-game demo queued (within daily cap)",
-      "detectedAt": "2026-12-20T16:23:27.380Z"
+      "detectedAt": "2026-12-20T16:43:47.194Z"
     },
     {
       "id": "steam-demo-5735010",
@@ -729,7 +748,7 @@
       "requiresBaseGame": false,
       "claimStatus": "queued_for_laptop",
       "statusNote": "Paid-game demo queued (within daily cap)",
-      "detectedAt": "2026-12-20T16:23:28.033Z"
+      "detectedAt": "2026-12-20T16:43:47.350Z"
     },
     {
       "id": "steam-demo-5792640",
@@ -748,7 +767,7 @@
       "requiresBaseGame": false,
       "claimStatus": "queued_for_laptop",
       "statusNote": "Paid-game demo queued (within daily cap)",
-      "detectedAt": "2026-12-20T16:23:28.848Z"
+      "detectedAt": "2026-12-20T16:43:47.508Z"
     },
     {
       "id": "steam-demo-5821860",
@@ -765,9 +784,9 @@
       "steamSubId": null,
       "gogSlug": null,
       "requiresBaseGame": false,
-      "claimStatus": "queued_for_laptop",
-      "statusNote": "Paid-game demo queued (within daily cap)",
-      "detectedAt": "2026-12-20T16:23:29.668Z"
+      "claimStatus": "demo_cap_reached",
+      "statusNote": "Daily featured demo cap (8/day) reached; queued for next cycle.",
+      "detectedAt": "2026-12-20T16:43:47.682Z"
     },
     {
       "id": "steam-demo-5778730",
@@ -786,7 +805,7 @@
       "requiresBaseGame": false,
       "claimStatus": "demo_cap_reached",
       "statusNote": "Daily featured demo cap (8/day) reached; queued for next cycle.",
-      "detectedAt": "2026-12-20T16:23:30.393Z"
+      "detectedAt": "2026-12-20T16:43:47.877Z"
     },
     {
       "id": "steam-demo-5811060",
@@ -805,7 +824,7 @@
       "requiresBaseGame": false,
       "claimStatus": "demo_cap_reached",
       "statusNote": "Daily featured demo cap (8/day) reached; queued for next cycle.",
-      "detectedAt": "2026-12-20T16:23:30.997Z"
+      "detectedAt": "2026-12-20T16:43:48.039Z"
     },
     {
       "id": "steam-demo-5715450",
@@ -824,26 +843,7 @@
       "requiresBaseGame": false,
       "claimStatus": "demo_cap_reached",
       "statusNote": "Daily featured demo cap (8/day) reached; queued for next cycle.",
-      "detectedAt": "2026-12-20T16:23:31.588Z"
-    },
-    {
-      "id": "steam-demo-5813590",
-      "store": "steam",
-      "title": "Company Policy Demo",
-      "category": "featured_demo",
-      "storeUrl": "https://store.steampowered.com/app/5813590/",
-      "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5813590/c4b8dcadad1a6623dfa1a05ad88c99fd40d3f8fa/header.jpg?t=1797762704",
-      "worthOriginal": "Paid / Upcoming Game Demo",
-      "worthInr": 0,
-      "expiresAt": null,
-      "source": "Steam Demo (Company Policy)",
-      "steamAppId": 5813590,
-      "steamSubId": null,
-      "gogSlug": null,
-      "requiresBaseGame": false,
-      "claimStatus": "demo_cap_reached",
-      "statusNote": "Daily featured demo cap (8/day) reached; queued for next cycle.",
-      "detectedAt": "2026-12-20T16:23:32.163Z"
+      "detectedAt": "2026-12-20T16:43:48.223Z"
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-20T16:23:22.435Z",
+  "checkedAt": "2026-12-20T16:43:45.626Z",
   "region": "India",
   "currency": "INR",
   "summary": {
@@ -18,7 +18,7 @@
     {
       "name": "Reddit r/IndiaTech",
       "ok": false,
-      "note": "HTTP 404"
+      "note": "HTTP 429"
     },
     {
       "name": "Reddit r/ClaudeAI",
@@ -26,12 +26,12 @@
       "note": "HTTP 429"
     },
     {
-      "name": "Reddit r/cursor",
+      "name": "Reddit r/ChatGPT",
       "ok": false,
       "note": "HTTP 429"
     },
     {
-      "name": "Reddit r/ChatGPT",
+      "name": "Reddit r/cursor",
       "ok": false,
       "note": "HTTP 429"
     }
@@ -61,7 +61,7 @@
       "officialCheckNote": "Live checked",
       "communitySignalsCount": 0,
       "communityDeals": [],
-      "checkedAt": "2026-12-20T16:23:22.435Z"
+      "checkedAt": "2026-12-20T16:43:45.626Z"
     },
     {
       "id": "openai-chatgpt-plus",
@@ -87,7 +87,7 @@
       "officialCheckNote": "Live checked",
       "communitySignalsCount": 0,
       "communityDeals": [],
-      "checkedAt": "2026-12-20T16:23:22.435Z"
+      "checkedAt": "2026-12-20T16:43:45.626Z"
     },
     {
       "id": "openai-chatgpt-pro",
@@ -113,7 +113,7 @@
       "officialCheckNote": "Live checked",
       "communitySignalsCount": 0,
       "communityDeals": [],
-      "checkedAt": "2026-12-20T16:23:22.435Z"
+      "checkedAt": "2026-12-20T16:43:45.626Z"
     },
     {
       "id": "openai-codex",
@@ -139,7 +139,7 @@
       "officialCheckNote": "Live checked",
       "communitySignalsCount": 0,
       "communityDeals": [],
-      "checkedAt": "2026-12-20T16:23:22.435Z"
+      "checkedAt": "2026-12-20T16:43:45.626Z"
     },
     {
       "id": "anthropic-claude-pro",
@@ -165,7 +165,7 @@
       "officialCheckNote": "Live checked",
       "communitySignalsCount": 0,
       "communityDeals": [],
-      "checkedAt": "2026-12-20T16:23:22.435Z"
+      "checkedAt": "2026-12-20T16:43:45.626Z"
     },
     {
       "id": "anthropic-claude-max",
@@ -191,7 +191,7 @@
       "officialCheckNote": "Live checked",
       "communitySignalsCount": 0,
       "communityDeals": [],
-      "checkedAt": "2026-12-20T16:23:22.435Z"
+      "checkedAt": "2026-12-20T16:43:45.626Z"
     },
     {
       "id": "meta-one-core",
@@ -217,7 +217,7 @@
       "officialCheckNote": "HTTP 403 (anti-bot or region wall)",
       "communitySignalsCount": 0,
       "communityDeals": [],
-      "checkedAt": "2026-12-20T16:23:22.435Z"
+      "checkedAt": "2026-12-20T16:43:45.626Z"
     },
     {
       "id": "meta-one-premium",
@@ -243,7 +243,7 @@
       "officialCheckNote": "HTTP 403 (anti-bot or region wall)",
       "communitySignalsCount": 0,
       "communityDeals": [],
-      "checkedAt": "2026-12-20T16:23:22.435Z"
+      "checkedAt": "2026-12-20T16:43:45.626Z"
     },
     {
       "id": "cursor-pro",
@@ -269,7 +269,7 @@
       "officialCheckNote": "Live checked",
       "communitySignalsCount": 0,
       "communityDeals": [],
-      "checkedAt": "2026-12-20T16:23:22.435Z"
+      "checkedAt": "2026-12-20T16:43:45.626Z"
     },
     {
       "id": "cursor-pro-plus",
@@ -295,7 +295,7 @@
       "officialCheckNote": "Live checked",
       "communitySignalsCount": 0,
       "communityDeals": [],
-      "checkedAt": "2026-12-20T16:23:22.435Z"
+      "checkedAt": "2026-12-20T16:43:45.626Z"
     },
     {
       "id": "github-copilot-pro",
@@ -321,7 +321,7 @@
       "officialCheckNote": "Live checked",
       "communitySignalsCount": 0,
       "communityDeals": [],
-      "checkedAt": "2026-12-20T16:23:22.435Z"
+      "checkedAt": "2026-12-20T16:43:45.626Z"
     },
     {
       "id": "windsurf-pro",
@@ -347,7 +347,7 @@
       "officialCheckNote": "Live checked",
       "communitySignalsCount": 0,
       "communityDeals": [],
-      "checkedAt": "2026-12-20T16:23:22.435Z"
+      "checkedAt": "2026-12-20T16:43:45.626Z"
     }
   ]
 }
