@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-22T04:48:27.079Z",
+  "checkedAt": "2026-12-22T05:12:09.277Z",
   "config": {
     "stores": [
       "steam",
@@ -27,7 +27,7 @@
     },
     "steamWishlistDemos": {
       "ok": true,
-      "note": "75 demos found across all 388 wishlist games"
+      "note": "75 live demos verified across all 388 wishlist games"
     },
     "steamFeaturedDemos": {
       "ok": true,
@@ -44,7 +44,7 @@
     "dlcs": 26,
     "wishlistDemos": 75,
     "featuredDemos": 16,
-    "claimedCount": 13
+    "claimedCount": 33
   },
   "items": [
     {
@@ -63,8 +63,8 @@
       "gogSlug": null,
       "requiresBaseGame": false,
       "claimStatus": "manual_only",
-      "statusNote": "Third-party key site — click Open Store to redeem",
-      "detectedAt": "2026-12-22T04:48:16.320Z"
+      "statusNote": "Could not resolve free Steam package ID automatically",
+      "detectedAt": "2026-12-22T05:11:58.603Z"
     },
     {
       "id": "steam-gp-3904",
@@ -82,8 +82,8 @@
       "gogSlug": null,
       "requiresBaseGame": false,
       "claimStatus": "manual_only",
-      "statusNote": "Third-party key site — click Open Store to redeem",
-      "detectedAt": "2026-12-22T04:48:16.321Z"
+      "statusNote": "Could not resolve free Steam package ID automatically",
+      "detectedAt": "2026-12-22T05:11:58.604Z"
     },
     {
       "id": "steam-gp-3903",
@@ -102,7 +102,7 @@
       "requiresBaseGame": true,
       "claimStatus": "manual_only",
       "statusNote": "Could not resolve free Steam package ID automatically",
-      "detectedAt": "2026-12-22T04:48:16.321Z"
+      "detectedAt": "2026-12-22T05:11:58.604Z"
     },
     {
       "id": "steam-gp-3892",
@@ -121,7 +121,7 @@
       "requiresBaseGame": true,
       "claimStatus": "manual_only",
       "statusNote": "Could not resolve free Steam package ID automatically",
-      "detectedAt": "2026-12-22T04:48:16.321Z"
+      "detectedAt": "2026-12-22T05:11:58.604Z"
     },
     {
       "id": "steam-gp-3891",
@@ -140,7 +140,7 @@
       "requiresBaseGame": true,
       "claimStatus": "manual_only",
       "statusNote": "Could not resolve free Steam package ID automatically",
-      "detectedAt": "2026-12-22T04:48:16.321Z"
+      "detectedAt": "2026-12-22T05:11:58.604Z"
     },
     {
       "id": "steam-gp-3868",
@@ -159,7 +159,7 @@
       "requiresBaseGame": true,
       "claimStatus": "claimed",
       "statusNote": "Auto-claimed on Steam (sub 1951770)",
-      "detectedAt": "2026-12-22T04:48:16.321Z"
+      "detectedAt": "2026-12-22T05:11:58.604Z"
     },
     {
       "id": "steam-gp-3803",
@@ -178,7 +178,7 @@
       "requiresBaseGame": true,
       "claimStatus": "manual_only",
       "statusNote": "Could not resolve free Steam package ID automatically",
-      "detectedAt": "2026-12-22T04:48:16.321Z"
+      "detectedAt": "2026-12-22T05:11:58.604Z"
     },
     {
       "id": "steam-gp-3802",
@@ -197,7 +197,7 @@
       "requiresBaseGame": false,
       "claimStatus": "manual_only",
       "statusNote": "Could not resolve free Steam package ID automatically",
-      "detectedAt": "2026-12-22T04:48:16.321Z"
+      "detectedAt": "2026-12-22T05:11:58.604Z"
     },
     {
       "id": "steam-gp-3785",
@@ -216,7 +216,7 @@
       "requiresBaseGame": true,
       "claimStatus": "manual_only",
       "statusNote": "Could not resolve free Steam package ID automatically",
-      "detectedAt": "2026-12-22T04:48:16.321Z"
+      "detectedAt": "2026-12-22T05:11:58.604Z"
     },
     {
       "id": "steam-gp-3719",
@@ -235,7 +235,7 @@
       "requiresBaseGame": true,
       "claimStatus": "manual_only",
       "statusNote": "Could not resolve free Steam package ID automatically",
-      "detectedAt": "2026-12-22T04:48:16.321Z"
+      "detectedAt": "2026-12-22T05:11:58.604Z"
     },
     {
       "id": "steam-gp-3718",
@@ -254,7 +254,7 @@
       "requiresBaseGame": true,
       "claimStatus": "manual_only",
       "statusNote": "Could not resolve free Steam package ID automatically",
-      "detectedAt": "2026-12-22T04:48:16.321Z"
+      "detectedAt": "2026-12-22T05:11:58.604Z"
     },
     {
       "id": "steam-gp-3716",
@@ -273,7 +273,7 @@
       "requiresBaseGame": false,
       "claimStatus": "manual_only",
       "statusNote": "Could not resolve free Steam package ID automatically",
-      "detectedAt": "2026-12-22T04:48:16.321Z"
+      "detectedAt": "2026-12-22T05:11:58.604Z"
     },
     {
       "id": "steam-gp-3632",
@@ -292,7 +292,7 @@
       "requiresBaseGame": true,
       "claimStatus": "claimed",
       "statusNote": "Auto-claimed on Steam (sub 880377)",
-      "detectedAt": "2026-12-22T04:48:16.321Z"
+      "detectedAt": "2026-12-22T05:11:58.604Z"
     },
     {
       "id": "steam-gp-3568",
@@ -311,7 +311,7 @@
       "requiresBaseGame": true,
       "claimStatus": "manual_only",
       "statusNote": "Could not resolve free Steam package ID automatically",
-      "detectedAt": "2026-12-22T04:48:16.321Z"
+      "detectedAt": "2026-12-22T05:11:58.604Z"
     },
     {
       "id": "steam-gp-3488",
@@ -330,7 +330,7 @@
       "requiresBaseGame": true,
       "claimStatus": "manual_only",
       "statusNote": "Could not resolve free Steam package ID automatically",
-      "detectedAt": "2026-12-22T04:48:16.321Z"
+      "detectedAt": "2026-12-22T05:11:58.604Z"
     },
     {
       "id": "steam-gp-3486",
@@ -349,7 +349,7 @@
       "requiresBaseGame": false,
       "claimStatus": "manual_only",
       "statusNote": "Could not resolve free Steam package ID automatically",
-      "detectedAt": "2026-12-22T04:48:16.321Z"
+      "detectedAt": "2026-12-22T05:11:58.604Z"
     },
     {
       "id": "steam-gp-3482",
@@ -368,7 +368,7 @@
       "requiresBaseGame": true,
       "claimStatus": "manual_only",
       "statusNote": "Could not resolve free Steam package ID automatically",
-      "detectedAt": "2026-12-22T04:48:16.321Z"
+      "detectedAt": "2026-12-22T05:11:58.604Z"
     },
     {
       "id": "steam-gp-3293",
@@ -387,7 +387,7 @@
       "requiresBaseGame": true,
       "claimStatus": "manual_only",
       "statusNote": "Could not resolve free Steam package ID automatically",
-      "detectedAt": "2026-12-22T04:48:16.321Z"
+      "detectedAt": "2026-12-22T05:11:58.604Z"
     },
     {
       "id": "steam-gp-2856",
@@ -406,7 +406,7 @@
       "requiresBaseGame": true,
       "claimStatus": "claimed",
       "statusNote": "Auto-claimed on Steam (sub 1013762)",
-      "detectedAt": "2026-12-22T04:48:16.321Z"
+      "detectedAt": "2026-12-22T05:11:58.604Z"
     },
     {
       "id": "steam-gp-3086",
@@ -425,7 +425,7 @@
       "requiresBaseGame": true,
       "claimStatus": "claimed",
       "statusNote": "Auto-claimed on Steam (sub 1246158)",
-      "detectedAt": "2026-12-22T04:48:16.321Z"
+      "detectedAt": "2026-12-22T05:11:58.604Z"
     },
     {
       "id": "steam-gp-2835",
@@ -444,7 +444,7 @@
       "requiresBaseGame": true,
       "claimStatus": "manual_only",
       "statusNote": "Could not resolve free Steam package ID automatically",
-      "detectedAt": "2026-12-22T04:48:16.321Z"
+      "detectedAt": "2026-12-22T05:11:58.604Z"
     },
     {
       "id": "steam-gp-2817",
@@ -463,7 +463,7 @@
       "requiresBaseGame": false,
       "claimStatus": "manual_only",
       "statusNote": "Could not resolve free Steam package ID automatically",
-      "detectedAt": "2026-12-22T04:48:16.321Z"
+      "detectedAt": "2026-12-22T05:11:58.604Z"
     },
     {
       "id": "steam-gp-2485",
@@ -482,7 +482,7 @@
       "requiresBaseGame": true,
       "claimStatus": "manual_only",
       "statusNote": "Could not resolve free Steam package ID automatically",
-      "detectedAt": "2026-12-22T04:48:16.321Z"
+      "detectedAt": "2026-12-22T05:11:58.604Z"
     },
     {
       "id": "steam-gp-2341",
@@ -501,7 +501,7 @@
       "requiresBaseGame": true,
       "claimStatus": "manual_only",
       "statusNote": "Could not resolve free Steam package ID automatically",
-      "detectedAt": "2026-12-22T04:48:16.321Z"
+      "detectedAt": "2026-12-22T05:11:58.604Z"
     },
     {
       "id": "steam-gp-1498",
@@ -520,7 +520,7 @@
       "requiresBaseGame": true,
       "claimStatus": "manual_only",
       "statusNote": "Could not resolve free Steam package ID automatically",
-      "detectedAt": "2026-12-22T04:48:16.321Z"
+      "detectedAt": "2026-12-22T05:11:58.604Z"
     },
     {
       "id": "steam-gp-1231",
@@ -539,7 +539,7 @@
       "requiresBaseGame": true,
       "claimStatus": "manual_only",
       "statusNote": "Could not resolve free Steam package ID automatically",
-      "detectedAt": "2026-12-22T04:48:16.321Z"
+      "detectedAt": "2026-12-22T05:11:58.604Z"
     },
     {
       "id": "steam-gp-988",
@@ -558,7 +558,7 @@
       "requiresBaseGame": true,
       "claimStatus": "manual_only",
       "statusNote": "Could not resolve free Steam package ID automatically",
-      "detectedAt": "2026-12-22T04:48:16.321Z"
+      "detectedAt": "2026-12-22T05:11:58.604Z"
     },
     {
       "id": "steam-gp-457",
@@ -577,7 +577,7 @@
       "requiresBaseGame": true,
       "claimStatus": "claimed",
       "statusNote": "Auto-claimed on Steam (sub 500361)",
-      "detectedAt": "2026-12-22T04:48:16.321Z"
+      "detectedAt": "2026-12-22T05:11:58.604Z"
     },
     {
       "id": "steam-gp-27",
@@ -596,7 +596,7 @@
       "requiresBaseGame": true,
       "claimStatus": "claimed",
       "statusNote": "Auto-claimed on Steam (sub 420223)",
-      "detectedAt": "2026-12-22T04:48:16.321Z"
+      "detectedAt": "2026-12-22T05:11:58.604Z"
     },
     {
       "id": "steam-gp-40",
@@ -615,7 +615,7 @@
       "requiresBaseGame": true,
       "claimStatus": "manual_only",
       "statusNote": "Could not resolve free Steam package ID automatically",
-      "detectedAt": "2026-12-22T04:48:16.321Z"
+      "detectedAt": "2026-12-22T05:11:58.604Z"
     },
     {
       "id": "steam-gp-152",
@@ -634,7 +634,7 @@
       "requiresBaseGame": true,
       "claimStatus": "manual_only",
       "statusNote": "Could not resolve free Steam package ID automatically",
-      "detectedAt": "2026-12-22T04:48:16.321Z"
+      "detectedAt": "2026-12-22T05:11:58.604Z"
     },
     {
       "id": "steam-gp-42",
@@ -653,7 +653,7 @@
       "requiresBaseGame": true,
       "claimStatus": "manual_only",
       "statusNote": "Could not resolve free Steam package ID automatically",
-      "detectedAt": "2026-12-22T04:48:16.321Z"
+      "detectedAt": "2026-12-22T05:11:58.604Z"
     },
     {
       "id": "steam-wishlist-demo-4710",
@@ -665,14 +665,14 @@
       "worthOriginal": "Wishlist game ₹374",
       "worthInr": 0,
       "expiresAt": null,
-      "source": "Steam Wishlist Demo",
+      "source": "Steam Wishlist Sidebar Demo",
       "steamAppId": 4710,
       "steamSubId": null,
       "gogSlug": null,
       "requiresBaseGame": false,
-      "claimStatus": "queued_for_laptop",
-      "statusNote": "Wishlist match — uncapped priority demo",
-      "detectedAt": "2026-12-22T04:48:16.544Z"
+      "claimStatus": "manual_only",
+      "statusNote": "Could not resolve free Steam package ID automatically",
+      "detectedAt": "2026-12-22T05:11:58.734Z"
     },
     {
       "id": "steam-wishlist-demo-312060",
@@ -684,14 +684,14 @@
       "worthOriginal": "Wishlist game ₹719",
       "worthInr": 0,
       "expiresAt": null,
-      "source": "Steam Wishlist Demo",
+      "source": "Steam Wishlist Standalone Demo",
       "steamAppId": 312060,
       "steamSubId": null,
       "gogSlug": null,
       "requiresBaseGame": false,
-      "claimStatus": "queued_for_laptop",
-      "statusNote": "Wishlist match — uncapped priority demo",
-      "detectedAt": "2026-12-22T04:48:16.544Z"
+      "claimStatus": "claimed",
+      "statusNote": "Auto-claimed on Steam (sub 54244)",
+      "detectedAt": "2026-12-22T05:11:58.734Z"
     },
     {
       "id": "steam-wishlist-demo-441960",
@@ -703,14 +703,14 @@
       "worthOriginal": "Wishlist game ₹242",
       "worthInr": 0,
       "expiresAt": null,
-      "source": "Steam Wishlist Demo",
+      "source": "Steam Wishlist Sidebar Demo",
       "steamAppId": 441960,
       "steamSubId": null,
       "gogSlug": null,
       "requiresBaseGame": false,
-      "claimStatus": "queued_for_laptop",
-      "statusNote": "Wishlist match — uncapped priority demo",
-      "detectedAt": "2026-12-22T04:48:16.544Z"
+      "claimStatus": "claimed",
+      "statusNote": "Auto-claimed on Steam (sub 93651)",
+      "detectedAt": "2026-12-22T05:11:58.734Z"
     },
     {
       "id": "steam-wishlist-demo-588220",
@@ -722,14 +722,14 @@
       "worthOriginal": "Wishlist game ₹299",
       "worthInr": 0,
       "expiresAt": null,
-      "source": "Steam Wishlist Demo",
+      "source": "Steam Wishlist Sidebar Demo",
       "steamAppId": 588220,
       "steamSubId": null,
       "gogSlug": null,
       "requiresBaseGame": false,
-      "claimStatus": "queued_for_laptop",
-      "statusNote": "Wishlist match — uncapped priority demo",
-      "detectedAt": "2026-12-22T04:48:16.544Z"
+      "claimStatus": "manual_only",
+      "statusNote": "Could not resolve free Steam package ID automatically",
+      "detectedAt": "2026-12-22T05:11:58.734Z"
     },
     {
       "id": "steam-wishlist-demo-2833530",
@@ -741,14 +741,14 @@
       "worthOriginal": "Wishlist game ₹1,079",
       "worthInr": 0,
       "expiresAt": null,
-      "source": "Steam Wishlist Demo",
+      "source": "Steam Wishlist Standalone Demo",
       "steamAppId": 2833530,
       "steamSubId": null,
       "gogSlug": null,
       "requiresBaseGame": false,
-      "claimStatus": "queued_for_laptop",
-      "statusNote": "Wishlist match — uncapped priority demo",
-      "detectedAt": "2026-12-22T04:48:16.544Z"
+      "claimStatus": "claimed",
+      "statusNote": "Auto-claimed on Steam (sub 1011278)",
+      "detectedAt": "2026-12-22T05:11:58.735Z"
     },
     {
       "id": "steam-wishlist-demo-603440",
@@ -760,14 +760,14 @@
       "worthOriginal": "Wishlist game ₹249",
       "worthInr": 0,
       "expiresAt": null,
-      "source": "Steam Wishlist Demo",
+      "source": "Steam Wishlist Sidebar Demo",
       "steamAppId": 603440,
       "steamSubId": null,
       "gogSlug": null,
       "requiresBaseGame": false,
-      "claimStatus": "queued_for_laptop",
-      "statusNote": "Wishlist match — uncapped priority demo",
-      "detectedAt": "2026-12-22T04:48:16.544Z"
+      "claimStatus": "manual_only",
+      "statusNote": "Could not resolve free Steam package ID automatically",
+      "detectedAt": "2026-12-22T05:11:58.735Z"
     },
     {
       "id": "steam-wishlist-demo-2259660",
@@ -779,14 +779,14 @@
       "worthOriginal": "Wishlist game ₹390",
       "worthInr": 0,
       "expiresAt": null,
-      "source": "Steam Wishlist Demo",
+      "source": "Steam Wishlist Standalone Demo",
       "steamAppId": 2259660,
       "steamSubId": null,
       "gogSlug": null,
       "requiresBaseGame": false,
-      "claimStatus": "queued_for_laptop",
-      "statusNote": "Wishlist match — uncapped priority demo",
-      "detectedAt": "2026-12-22T04:48:16.997Z"
+      "claimStatus": "claimed",
+      "statusNote": "Auto-claimed on Steam (sub 810670)",
+      "detectedAt": "2026-12-22T05:11:59.167Z"
     },
     {
       "id": "steam-wishlist-demo-1190730",
@@ -798,14 +798,14 @@
       "worthOriginal": "Wishlist game ₹577",
       "worthInr": 0,
       "expiresAt": null,
-      "source": "Steam Wishlist Demo",
+      "source": "Steam Wishlist Sidebar Demo",
       "steamAppId": 1190730,
       "steamSubId": null,
       "gogSlug": null,
       "requiresBaseGame": false,
-      "claimStatus": "queued_for_laptop",
-      "statusNote": "Wishlist match — uncapped priority demo",
-      "detectedAt": "2026-12-22T04:48:16.997Z"
+      "claimStatus": "manual_only",
+      "statusNote": "Could not resolve free Steam package ID automatically",
+      "detectedAt": "2026-12-22T05:11:59.167Z"
     },
     {
       "id": "steam-wishlist-demo-2407990",
@@ -817,14 +817,14 @@
       "worthOriginal": "Wishlist game ₹539",
       "worthInr": 0,
       "expiresAt": null,
-      "source": "Steam Wishlist Demo",
+      "source": "Steam Wishlist Sidebar Demo",
       "steamAppId": 2407990,
       "steamSubId": null,
       "gogSlug": null,
       "requiresBaseGame": false,
-      "claimStatus": "queued_for_laptop",
-      "statusNote": "Wishlist match — uncapped priority demo",
-      "detectedAt": "2026-12-22T04:48:16.997Z"
+      "claimStatus": "claimed",
+      "statusNote": "Auto-claimed on Steam (sub 866503)",
+      "detectedAt": "2026-12-22T05:11:59.167Z"
     },
     {
       "id": "steam-wishlist-demo-1192670",
@@ -836,14 +836,14 @@
       "worthOriginal": "Wishlist game ₹299",
       "worthInr": 0,
       "expiresAt": null,
-      "source": "Steam Wishlist Demo",
+      "source": "Steam Wishlist Sidebar Demo",
       "steamAppId": 1192670,
       "steamSubId": null,
       "gogSlug": null,
       "requiresBaseGame": false,
-      "claimStatus": "queued_for_laptop",
-      "statusNote": "Wishlist match — uncapped priority demo",
-      "detectedAt": "2026-12-22T04:48:16.997Z"
+      "claimStatus": "claimed",
+      "statusNote": "Auto-claimed on Steam (sub 410638)",
+      "detectedAt": "2026-12-22T05:11:59.167Z"
     },
     {
       "id": "steam-wishlist-demo-1458040",
@@ -855,14 +855,14 @@
       "worthOriginal": "Wishlist game ₹839",
       "worthInr": 0,
       "expiresAt": null,
-      "source": "Steam Wishlist Demo",
+      "source": "Steam Wishlist Sidebar Demo",
       "steamAppId": 1458040,
       "steamSubId": null,
       "gogSlug": null,
       "requiresBaseGame": false,
-      "claimStatus": "queued_for_laptop",
-      "statusNote": "Wishlist match — uncapped priority demo",
-      "detectedAt": "2026-12-22T04:48:16.997Z"
+      "claimStatus": "claimed",
+      "statusNote": "Auto-claimed on Steam (sub 513318)",
+      "detectedAt": "2026-12-22T05:11:59.167Z"
     },
     {
       "id": "steam-wishlist-demo-1096660",
@@ -874,14 +874,14 @@
       "worthOriginal": "Wishlist game ₹229",
       "worthInr": 0,
       "expiresAt": null,
-      "source": "Steam Wishlist Demo",
+      "source": "Steam Wishlist Sidebar Demo",
       "steamAppId": 1096660,
       "steamSubId": null,
       "gogSlug": null,
       "requiresBaseGame": false,
-      "claimStatus": "queued_for_laptop",
-      "statusNote": "Wishlist match — uncapped priority demo",
-      "detectedAt": "2026-12-22T04:48:16.997Z"
+      "claimStatus": "manual_only",
+      "statusNote": "Could not resolve free Steam package ID automatically",
+      "detectedAt": "2026-12-22T05:11:59.167Z"
     },
     {
       "id": "steam-wishlist-demo-982530",
@@ -893,14 +893,14 @@
       "worthOriginal": "Wishlist game ₹438",
       "worthInr": 0,
       "expiresAt": null,
-      "source": "Steam Wishlist Demo",
+      "source": "Steam Wishlist Sidebar Demo",
       "steamAppId": 982530,
       "steamSubId": null,
       "gogSlug": null,
       "requiresBaseGame": false,
-      "claimStatus": "queued_for_laptop",
-      "statusNote": "Wishlist match — uncapped priority demo",
-      "detectedAt": "2026-12-22T04:48:16.997Z"
+      "claimStatus": "claimed",
+      "statusNote": "Auto-claimed on Steam (sub 347062)",
+      "detectedAt": "2026-12-22T05:11:59.167Z"
     },
     {
       "id": "steam-wishlist-demo-2020240",
@@ -912,14 +912,14 @@
       "worthOriginal": "Wishlist game ₹597",
       "worthInr": 0,
       "expiresAt": null,
-      "source": "Steam Wishlist Demo",
+      "source": "Steam Wishlist Sidebar Demo",
       "steamAppId": 2020240,
       "steamSubId": null,
       "gogSlug": null,
       "requiresBaseGame": false,
-      "claimStatus": "queued_for_laptop",
-      "statusNote": "Wishlist match — uncapped priority demo",
-      "detectedAt": "2026-12-22T04:48:16.997Z"
+      "claimStatus": "manual_only",
+      "statusNote": "Could not resolve free Steam package ID automatically",
+      "detectedAt": "2026-12-22T05:11:59.167Z"
     },
     {
       "id": "steam-wishlist-demo-1815770",
@@ -931,14 +931,14 @@
       "worthOriginal": "Wishlist game ₹374",
       "worthInr": 0,
       "expiresAt": null,
-      "source": "Steam Wishlist Demo",
+      "source": "Steam Wishlist Sidebar Demo",
       "steamAppId": 1815770,
       "steamSubId": null,
       "gogSlug": null,
       "requiresBaseGame": false,
-      "claimStatus": "queued_for_laptop",
-      "statusNote": "Wishlist match — uncapped priority demo",
-      "detectedAt": "2026-12-22T04:48:16.997Z"
+      "claimStatus": "manual_only",
+      "statusNote": "Could not resolve free Steam package ID automatically",
+      "detectedAt": "2026-12-22T05:11:59.167Z"
     },
     {
       "id": "steam-wishlist-demo-1435830",
@@ -950,14 +950,14 @@
       "worthOriginal": "Wishlist game ₹975",
       "worthInr": 0,
       "expiresAt": null,
-      "source": "Steam Wishlist Demo",
+      "source": "Steam Wishlist Sidebar Demo",
       "steamAppId": 1435830,
       "steamSubId": null,
       "gogSlug": null,
       "requiresBaseGame": false,
-      "claimStatus": "queued_for_laptop",
-      "statusNote": "Wishlist match — uncapped priority demo",
-      "detectedAt": "2026-12-22T04:48:17.489Z"
+      "claimStatus": "claimed",
+      "statusNote": "Auto-claimed on Steam (sub 504507)",
+      "detectedAt": "2026-12-22T05:11:59.741Z"
     },
     {
       "id": "steam-wishlist-demo-2998000",
@@ -969,14 +969,14 @@
       "worthOriginal": "Wishlist game ₹440",
       "worthInr": 0,
       "expiresAt": null,
-      "source": "Steam Wishlist Demo",
+      "source": "Steam Wishlist Sidebar Demo",
       "steamAppId": 2998000,
       "steamSubId": null,
       "gogSlug": null,
       "requiresBaseGame": false,
-      "claimStatus": "queued_for_laptop",
-      "statusNote": "Wishlist match — uncapped priority demo",
-      "detectedAt": "2026-12-22T04:48:17.489Z"
+      "claimStatus": "manual_only",
+      "statusNote": "Could not resolve free Steam package ID automatically",
+      "detectedAt": "2026-12-22T05:11:59.741Z"
     },
     {
       "id": "steam-wishlist-demo-1645320",
@@ -988,14 +988,14 @@
       "worthOriginal": "Wishlist game ₹569",
       "worthInr": 0,
       "expiresAt": null,
-      "source": "Steam Wishlist Demo",
+      "source": "Steam Wishlist Sidebar Demo",
       "steamAppId": 1645320,
       "steamSubId": null,
       "gogSlug": null,
       "requiresBaseGame": false,
-      "claimStatus": "queued_for_laptop",
-      "statusNote": "Wishlist match — uncapped priority demo",
-      "detectedAt": "2026-12-22T04:48:17.489Z"
+      "claimStatus": "claimed",
+      "statusNote": "Auto-claimed on Steam (sub 584646)",
+      "detectedAt": "2026-12-22T05:11:59.741Z"
     },
     {
       "id": "steam-wishlist-demo-3783770",
@@ -1007,14 +1007,14 @@
       "worthOriginal": "Wishlist Game Demo",
       "worthInr": 0,
       "expiresAt": null,
-      "source": "Steam Wishlist Demo",
+      "source": "Steam Wishlist Standalone Demo",
       "steamAppId": 3783770,
       "steamSubId": null,
       "gogSlug": null,
       "requiresBaseGame": false,
-      "claimStatus": "queued_for_laptop",
-      "statusNote": "Wishlist match — uncapped priority demo",
-      "detectedAt": "2026-12-22T04:48:17.489Z"
+      "claimStatus": "claimed",
+      "statusNote": "Auto-claimed on Steam (sub 1331086)",
+      "detectedAt": "2026-12-22T05:11:59.741Z"
     },
     {
       "id": "steam-wishlist-demo-1224230",
@@ -1026,14 +1026,14 @@
       "worthOriginal": "Wishlist game ₹199",
       "worthInr": 0,
       "expiresAt": null,
-      "source": "Steam Wishlist Demo",
+      "source": "Steam Wishlist Sidebar Demo",
       "steamAppId": 1224230,
       "steamSubId": null,
       "gogSlug": null,
       "requiresBaseGame": false,
-      "claimStatus": "queued_for_laptop",
-      "statusNote": "Wishlist match — uncapped priority demo",
-      "detectedAt": "2026-12-22T04:48:17.489Z"
+      "claimStatus": "claimed",
+      "statusNote": "Auto-claimed on Steam (sub 424057)",
+      "detectedAt": "2026-12-22T05:11:59.741Z"
     },
     {
       "id": "steam-wishlist-demo-3448280",
@@ -1045,14 +1045,14 @@
       "worthOriginal": "Wishlist game ₹1,878",
       "worthInr": 0,
       "expiresAt": null,
-      "source": "Steam Wishlist Demo",
+      "source": "Steam Wishlist Sidebar Demo",
       "steamAppId": 3448280,
       "steamSubId": null,
       "gogSlug": null,
       "requiresBaseGame": false,
-      "claimStatus": "queued_for_laptop",
-      "statusNote": "Wishlist match — uncapped priority demo",
-      "detectedAt": "2026-12-22T04:48:17.489Z"
+      "claimStatus": "manual_only",
+      "statusNote": "Could not resolve free Steam package ID automatically",
+      "detectedAt": "2026-12-22T05:11:59.741Z"
     },
     {
       "id": "steam-wishlist-demo-2346630",
@@ -1064,14 +1064,14 @@
       "worthOriginal": "Wishlist game ₹720",
       "worthInr": 0,
       "expiresAt": null,
-      "source": "Steam Wishlist Demo",
+      "source": "Steam Wishlist Standalone Demo",
       "steamAppId": 2346630,
       "steamSubId": null,
       "gogSlug": null,
       "requiresBaseGame": false,
-      "claimStatus": "queued_for_laptop",
-      "statusNote": "Wishlist match — uncapped priority demo",
-      "detectedAt": "2026-12-22T04:48:17.912Z"
+      "claimStatus": "claimed",
+      "statusNote": "Auto-claimed on Steam (sub 842895)",
+      "detectedAt": "2026-12-22T05:12:00.085Z"
     },
     {
       "id": "steam-wishlist-demo-2278860",
@@ -1083,14 +1083,14 @@
       "worthOriginal": "Wishlist game ₹480",
       "worthInr": 0,
       "expiresAt": null,
-      "source": "Steam Wishlist Demo",
+      "source": "Steam Wishlist Standalone Demo",
       "steamAppId": 2278860,
       "steamSubId": null,
       "gogSlug": null,
       "requiresBaseGame": false,
-      "claimStatus": "queued_for_laptop",
-      "statusNote": "Wishlist match — uncapped priority demo",
-      "detectedAt": "2026-12-22T04:48:17.912Z"
+      "claimStatus": "claimed",
+      "statusNote": "Auto-claimed on Steam (sub 817473)",
+      "detectedAt": "2026-12-22T05:12:00.085Z"
     },
     {
       "id": "steam-wishlist-demo-2369210",
@@ -1102,14 +1102,14 @@
       "worthOriginal": "Wishlist game ₹299",
       "worthInr": 0,
       "expiresAt": null,
-      "source": "Steam Wishlist Demo",
+      "source": "Steam Wishlist Sidebar Demo",
       "steamAppId": 2369210,
       "steamSubId": null,
       "gogSlug": null,
       "requiresBaseGame": false,
-      "claimStatus": "queued_for_laptop",
-      "statusNote": "Wishlist match — uncapped priority demo",
-      "detectedAt": "2026-12-22T04:48:17.912Z"
+      "claimStatus": "manual_only",
+      "statusNote": "Could not resolve free Steam package ID automatically",
+      "detectedAt": "2026-12-22T05:12:00.085Z"
     },
     {
       "id": "steam-wishlist-demo-1669640",
@@ -1121,14 +1121,14 @@
       "worthOriginal": "Wishlist game ₹199",
       "worthInr": 0,
       "expiresAt": null,
-      "source": "Steam Wishlist Demo",
+      "source": "Steam Wishlist Sidebar Demo",
       "steamAppId": 1669640,
       "steamSubId": null,
       "gogSlug": null,
       "requiresBaseGame": false,
-      "claimStatus": "queued_for_laptop",
-      "statusNote": "Wishlist match — uncapped priority demo",
-      "detectedAt": "2026-12-22T04:48:17.912Z"
+      "claimStatus": "manual_only",
+      "statusNote": "Could not resolve free Steam package ID automatically",
+      "detectedAt": "2026-12-22T05:12:00.085Z"
     },
     {
       "id": "steam-wishlist-demo-4261860",
@@ -1140,14 +1140,14 @@
       "worthOriginal": "Wishlist game ₹601",
       "worthInr": 0,
       "expiresAt": null,
-      "source": "Steam Wishlist Demo",
+      "source": "Steam Wishlist Standalone Demo",
       "steamAppId": 4261860,
       "steamSubId": null,
       "gogSlug": null,
       "requiresBaseGame": false,
-      "claimStatus": "queued_for_laptop",
-      "statusNote": "Wishlist match — uncapped priority demo",
-      "detectedAt": "2026-12-22T04:48:17.912Z"
+      "claimStatus": "claimed",
+      "statusNote": "Auto-claimed on Steam (sub 1491484)",
+      "detectedAt": "2026-12-22T05:12:00.085Z"
     },
     {
       "id": "steam-wishlist-demo-1690940",
@@ -1159,14 +1159,14 @@
       "worthOriginal": "Wishlist game ₹879",
       "worthInr": 0,
       "expiresAt": null,
-      "source": "Steam Wishlist Demo",
+      "source": "Steam Wishlist Sidebar Demo",
       "steamAppId": 1690940,
       "steamSubId": null,
       "gogSlug": null,
       "requiresBaseGame": false,
-      "claimStatus": "queued_for_laptop",
-      "statusNote": "Wishlist match — uncapped priority demo",
-      "detectedAt": "2026-12-22T04:48:17.912Z"
+      "claimStatus": "claimed",
+      "statusNote": "Auto-claimed on Steam (sub 602265)",
+      "detectedAt": "2026-12-22T05:12:00.085Z"
     },
     {
       "id": "steam-wishlist-demo-2051430",
@@ -1178,14 +1178,14 @@
       "worthOriginal": "Wishlist game ₹495",
       "worthInr": 0,
       "expiresAt": null,
-      "source": "Steam Wishlist Demo",
+      "source": "Steam Wishlist Sidebar Demo",
       "steamAppId": 2051430,
       "steamSubId": null,
       "gogSlug": null,
       "requiresBaseGame": false,
-      "claimStatus": "queued_for_laptop",
-      "statusNote": "Wishlist match — uncapped priority demo",
-      "detectedAt": "2026-12-22T04:48:17.912Z"
+      "claimStatus": "claimed",
+      "statusNote": "Auto-claimed on Steam (sub 732877)",
+      "detectedAt": "2026-12-22T05:12:00.085Z"
     },
     {
       "id": "steam-wishlist-demo-1773210",
@@ -1197,14 +1197,14 @@
       "worthOriginal": "Wishlist game ₹440",
       "worthInr": 0,
       "expiresAt": null,
-      "source": "Steam Wishlist Demo",
+      "source": "Steam Wishlist Sidebar Demo",
       "steamAppId": 1773210,
       "steamSubId": null,
       "gogSlug": null,
       "requiresBaseGame": false,
-      "claimStatus": "queued_for_laptop",
-      "statusNote": "Wishlist match — uncapped priority demo",
-      "detectedAt": "2026-12-22T04:48:17.912Z"
+      "claimStatus": "claimed",
+      "statusNote": "Auto-claimed on Steam (sub 636214)",
+      "detectedAt": "2026-12-22T05:12:00.085Z"
     },
     {
       "id": "steam-wishlist-demo-4081520",
@@ -1216,14 +1216,14 @@
       "worthOriginal": "Wishlist game ₹879",
       "worthInr": 0,
       "expiresAt": null,
-      "source": "Steam Wishlist Demo",
+      "source": "Steam Wishlist Standalone Demo",
       "steamAppId": 4081520,
       "steamSubId": null,
       "gogSlug": null,
       "requiresBaseGame": false,
-      "claimStatus": "queued_for_laptop",
-      "statusNote": "Wishlist match — uncapped priority demo",
-      "detectedAt": "2026-12-22T04:48:18.303Z"
+      "claimStatus": "claimed",
+      "statusNote": "Auto-claimed on Steam (sub 1430896)",
+      "detectedAt": "2026-12-22T05:12:00.433Z"
     },
     {
       "id": "steam-wishlist-demo-2961660",
@@ -1235,14 +1235,14 @@
       "worthOriginal": "Wishlist game ₹749",
       "worthInr": 0,
       "expiresAt": null,
-      "source": "Steam Wishlist Demo",
+      "source": "Steam Wishlist Sidebar Demo",
       "steamAppId": 2961660,
       "steamSubId": null,
       "gogSlug": null,
       "requiresBaseGame": false,
-      "claimStatus": "queued_for_laptop",
-      "statusNote": "Wishlist match — uncapped priority demo",
-      "detectedAt": "2026-12-22T04:48:18.303Z"
+      "claimStatus": "claimed",
+      "statusNote": "Auto-claimed on Steam (sub 1054396)",
+      "detectedAt": "2026-12-22T05:12:00.433Z"
     },
     {
       "id": "steam-wishlist-demo-2082470",
@@ -1254,14 +1254,14 @@
       "worthOriginal": "Wishlist game ₹640",
       "worthInr": 0,
       "expiresAt": null,
-      "source": "Steam Wishlist Demo",
+      "source": "Steam Wishlist Sidebar Demo",
       "steamAppId": 2082470,
       "steamSubId": null,
       "gogSlug": null,
       "requiresBaseGame": false,
       "claimStatus": "queued_for_laptop",
-      "statusNote": "Wishlist match — uncapped priority demo",
-      "detectedAt": "2026-12-22T04:48:18.303Z"
+      "statusNote": "Wishlist match — Download Demo is in Steam right sidebar",
+      "detectedAt": "2026-12-22T05:12:00.433Z"
     },
     {
       "id": "steam-wishlist-demo-3713610",
@@ -1273,14 +1273,14 @@
       "worthOriginal": "Wishlist game ₹660",
       "worthInr": 0,
       "expiresAt": null,
-      "source": "Steam Wishlist Demo",
+      "source": "Steam Wishlist Standalone Demo",
       "steamAppId": 3713610,
       "steamSubId": null,
       "gogSlug": null,
       "requiresBaseGame": false,
       "claimStatus": "queued_for_laptop",
       "statusNote": "Wishlist match — uncapped priority demo",
-      "detectedAt": "2026-12-22T04:48:18.303Z"
+      "detectedAt": "2026-12-22T05:12:00.433Z"
     },
     {
       "id": "steam-wishlist-demo-2141300",
@@ -1292,14 +1292,14 @@
       "worthOriginal": "Wishlist game ₹660",
       "worthInr": 0,
       "expiresAt": null,
-      "source": "Steam Wishlist Demo",
+      "source": "Steam Wishlist Sidebar Demo",
       "steamAppId": 2141300,
       "steamSubId": null,
       "gogSlug": null,
       "requiresBaseGame": false,
       "claimStatus": "queued_for_laptop",
-      "statusNote": "Wishlist match — uncapped priority demo",
-      "detectedAt": "2026-12-22T04:48:18.303Z"
+      "statusNote": "Wishlist match — Download Demo is in Steam right sidebar",
+      "detectedAt": "2026-12-22T05:12:00.433Z"
     },
     {
       "id": "steam-wishlist-demo-2104590",
@@ -1311,14 +1311,14 @@
       "worthOriginal": "Wishlist game ₹156",
       "worthInr": 0,
       "expiresAt": null,
-      "source": "Steam Wishlist Demo",
+      "source": "Steam Wishlist Standalone Demo",
       "steamAppId": 2104590,
       "steamSubId": null,
       "gogSlug": null,
       "requiresBaseGame": false,
       "claimStatus": "queued_for_laptop",
       "statusNote": "Wishlist match — uncapped priority demo",
-      "detectedAt": "2026-12-22T04:48:18.303Z"
+      "detectedAt": "2026-12-22T05:12:00.433Z"
     },
     {
       "id": "steam-wishlist-demo-2674810",
@@ -1330,14 +1330,14 @@
       "worthOriginal": "Wishlist game ₹1,874",
       "worthInr": 0,
       "expiresAt": null,
-      "source": "Steam Wishlist Demo",
+      "source": "Steam Wishlist Sidebar Demo",
       "steamAppId": 2674810,
       "steamSubId": null,
       "gogSlug": null,
       "requiresBaseGame": false,
       "claimStatus": "queued_for_laptop",
-      "statusNote": "Wishlist match — uncapped priority demo",
-      "detectedAt": "2026-12-22T04:48:18.303Z"
+      "statusNote": "Wishlist match — Download Demo is in Steam right sidebar",
+      "detectedAt": "2026-12-22T05:12:00.433Z"
     },
     {
       "id": "steam-wishlist-demo-3651790",
@@ -1349,14 +1349,14 @@
       "worthOriginal": "Wishlist game ₹345",
       "worthInr": 0,
       "expiresAt": null,
-      "source": "Steam Wishlist Demo",
+      "source": "Steam Wishlist Standalone Demo",
       "steamAppId": 3651790,
       "steamSubId": null,
       "gogSlug": null,
       "requiresBaseGame": false,
       "claimStatus": "queued_for_laptop",
       "statusNote": "Wishlist match — uncapped priority demo",
-      "detectedAt": "2026-12-22T04:48:18.303Z"
+      "detectedAt": "2026-12-22T05:12:00.433Z"
     },
     {
       "id": "steam-wishlist-demo-2185500",
@@ -1368,14 +1368,14 @@
       "worthOriginal": "Wishlist game ₹511",
       "worthInr": 0,
       "expiresAt": null,
-      "source": "Steam Wishlist Demo",
+      "source": "Steam Wishlist Sidebar Demo",
       "steamAppId": 2185500,
       "steamSubId": null,
       "gogSlug": null,
       "requiresBaseGame": false,
       "claimStatus": "queued_for_laptop",
-      "statusNote": "Wishlist match — uncapped priority demo",
-      "detectedAt": "2026-12-22T04:48:18.303Z"
+      "statusNote": "Wishlist match — Download Demo is in Steam right sidebar",
+      "detectedAt": "2026-12-22T05:12:00.433Z"
     },
     {
       "id": "steam-wishlist-demo-3358440",
@@ -1387,14 +1387,14 @@
       "worthOriginal": "Wishlist game ₹1,049",
       "worthInr": 0,
       "expiresAt": null,
-      "source": "Steam Wishlist Demo",
+      "source": "Steam Wishlist Standalone Demo",
       "steamAppId": 3358440,
       "steamSubId": null,
       "gogSlug": null,
       "requiresBaseGame": false,
       "claimStatus": "queued_for_laptop",
       "statusNote": "Wishlist match — uncapped priority demo",
-      "detectedAt": "2026-12-22T04:48:18.303Z"
+      "detectedAt": "2026-12-22T05:12:00.433Z"
     },
     {
       "id": "steam-wishlist-demo-2591760",
@@ -1406,14 +1406,14 @@
       "worthOriginal": "Wishlist game ₹572",
       "worthInr": 0,
       "expiresAt": null,
-      "source": "Steam Wishlist Demo",
+      "source": "Steam Wishlist Standalone Demo",
       "steamAppId": 2591760,
       "steamSubId": null,
       "gogSlug": null,
       "requiresBaseGame": false,
       "claimStatus": "queued_for_laptop",
       "statusNote": "Wishlist match — uncapped priority demo",
-      "detectedAt": "2026-12-22T04:48:18.303Z"
+      "detectedAt": "2026-12-22T05:12:00.433Z"
     },
     {
       "id": "steam-wishlist-demo-3834150",
@@ -1425,14 +1425,14 @@
       "worthOriginal": "Wishlist game ₹524",
       "worthInr": 0,
       "expiresAt": null,
-      "source": "Steam Wishlist Demo",
+      "source": "Steam Wishlist Sidebar Demo",
       "steamAppId": 3834150,
       "steamSubId": null,
       "gogSlug": null,
       "requiresBaseGame": false,
       "claimStatus": "queued_for_laptop",
-      "statusNote": "Wishlist match — uncapped priority demo",
-      "detectedAt": "2026-12-22T04:48:18.886Z"
+      "statusNote": "Wishlist match — Download Demo is in Steam right sidebar",
+      "detectedAt": "2026-12-22T05:12:00.914Z"
     },
     {
       "id": "steam-wishlist-demo-4379380",
@@ -1444,14 +1444,14 @@
       "worthOriginal": "Wishlist game ₹1,874",
       "worthInr": 0,
       "expiresAt": null,
-      "source": "Steam Wishlist Demo",
+      "source": "Steam Wishlist Sidebar Demo",
       "steamAppId": 4379380,
       "steamSubId": null,
       "gogSlug": null,
       "requiresBaseGame": false,
       "claimStatus": "queued_for_laptop",
-      "statusNote": "Wishlist match — uncapped priority demo",
-      "detectedAt": "2026-12-22T04:48:18.886Z"
+      "statusNote": "Wishlist match — Download Demo is in Steam right sidebar",
+      "detectedAt": "2026-12-22T05:12:00.914Z"
     },
     {
       "id": "steam-wishlist-demo-5596210",
@@ -1463,14 +1463,14 @@
       "worthOriginal": "Wishlist game ₹4,199",
       "worthInr": 0,
       "expiresAt": null,
-      "source": "Steam Wishlist Demo",
+      "source": "Steam Wishlist Sidebar Demo",
       "steamAppId": 5596210,
       "steamSubId": null,
       "gogSlug": null,
       "requiresBaseGame": false,
       "claimStatus": "queued_for_laptop",
-      "statusNote": "Wishlist match — uncapped priority demo",
-      "detectedAt": "2026-12-22T04:48:18.886Z"
+      "statusNote": "Wishlist match — Download Demo is in Steam right sidebar",
+      "detectedAt": "2026-12-22T05:12:00.914Z"
     },
     {
       "id": "steam-wishlist-demo-3462260",
@@ -1482,14 +1482,14 @@
       "worthOriginal": "Wishlist game ₹612",
       "worthInr": 0,
       "expiresAt": null,
-      "source": "Steam Wishlist Demo",
+      "source": "Steam Wishlist Standalone Demo",
       "steamAppId": 3462260,
       "steamSubId": null,
       "gogSlug": null,
       "requiresBaseGame": false,
       "claimStatus": "queued_for_laptop",
       "statusNote": "Wishlist match — uncapped priority demo",
-      "detectedAt": "2026-12-22T04:48:18.886Z"
+      "detectedAt": "2026-12-22T05:12:00.914Z"
     },
     {
       "id": "steam-wishlist-demo-5355880",
@@ -1501,14 +1501,14 @@
       "worthOriginal": "Wishlist Game Demo",
       "worthInr": 0,
       "expiresAt": null,
-      "source": "Steam Wishlist Demo",
+      "source": "Steam Wishlist Sidebar Demo",
       "steamAppId": 5355880,
       "steamSubId": null,
       "gogSlug": null,
       "requiresBaseGame": false,
       "claimStatus": "queued_for_laptop",
-      "statusNote": "Wishlist match — uncapped priority demo",
-      "detectedAt": "2026-12-22T04:48:18.886Z"
+      "statusNote": "Wishlist match — Download Demo is in Steam right sidebar",
+      "detectedAt": "2026-12-22T05:12:00.914Z"
     },
     {
       "id": "steam-wishlist-demo-3733960",
@@ -1520,14 +1520,14 @@
       "worthOriginal": "Wishlist game ₹1,679",
       "worthInr": 0,
       "expiresAt": null,
-      "source": "Steam Wishlist Demo",
+      "source": "Steam Wishlist Standalone Demo",
       "steamAppId": 3733960,
       "steamSubId": null,
       "gogSlug": null,
       "requiresBaseGame": false,
       "claimStatus": "queued_for_laptop",
       "statusNote": "Wishlist match — uncapped priority demo",
-      "detectedAt": "2026-12-22T04:48:18.886Z"
+      "detectedAt": "2026-12-22T05:12:00.914Z"
     },
     {
       "id": "steam-wishlist-demo-2642680",
@@ -1539,14 +1539,14 @@
       "worthOriginal": "Wishlist game ₹990",
       "worthInr": 0,
       "expiresAt": null,
-      "source": "Steam Wishlist Demo",
+      "source": "Steam Wishlist Sidebar Demo",
       "steamAppId": 2642680,
       "steamSubId": null,
       "gogSlug": null,
       "requiresBaseGame": false,
       "claimStatus": "queued_for_laptop",
-      "statusNote": "Wishlist match — uncapped priority demo",
-      "detectedAt": "2026-12-22T04:48:18.886Z"
+      "statusNote": "Wishlist match — Download Demo is in Steam right sidebar",
+      "detectedAt": "2026-12-22T05:12:00.914Z"
     },
     {
       "id": "steam-wishlist-demo-2444170",
@@ -1558,14 +1558,14 @@
       "worthOriginal": "Wishlist game ₹552",
       "worthInr": 0,
       "expiresAt": null,
-      "source": "Steam Wishlist Demo",
+      "source": "Steam Wishlist Sidebar Demo",
       "steamAppId": 2444170,
       "steamSubId": null,
       "gogSlug": null,
       "requiresBaseGame": false,
       "claimStatus": "queued_for_laptop",
-      "statusNote": "Wishlist match — uncapped priority demo",
-      "detectedAt": "2026-12-22T04:48:18.886Z"
+      "statusNote": "Wishlist match — Download Demo is in Steam right sidebar",
+      "detectedAt": "2026-12-22T05:12:00.914Z"
     },
     {
       "id": "steam-wishlist-demo-2432870",
@@ -1577,14 +1577,14 @@
       "worthOriginal": "Wishlist game ₹1,094",
       "worthInr": 0,
       "expiresAt": null,
-      "source": "Steam Wishlist Demo",
+      "source": "Steam Wishlist Standalone Demo",
       "steamAppId": 2432870,
       "steamSubId": null,
       "gogSlug": null,
       "requiresBaseGame": false,
       "claimStatus": "queued_for_laptop",
       "statusNote": "Wishlist match — uncapped priority demo",
-      "detectedAt": "2026-12-22T04:48:18.886Z"
+      "detectedAt": "2026-12-22T05:12:00.914Z"
     },
     {
       "id": "steam-wishlist-demo-4676880",
@@ -1596,14 +1596,14 @@
       "worthOriginal": "Wishlist Game Demo",
       "worthInr": 0,
       "expiresAt": null,
-      "source": "Steam Wishlist Demo",
+      "source": "Steam Wishlist Sidebar Demo",
       "steamAppId": 4676880,
       "steamSubId": null,
       "gogSlug": null,
       "requiresBaseGame": false,
       "claimStatus": "queued_for_laptop",
-      "statusNote": "Wishlist match — uncapped priority demo",
-      "detectedAt": "2026-12-22T04:48:18.886Z"
+      "statusNote": "Wishlist match — Download Demo is in Steam right sidebar",
+      "detectedAt": "2026-12-22T05:12:00.914Z"
     },
     {
       "id": "steam-wishlist-demo-3729720",
@@ -1615,14 +1615,14 @@
       "worthOriginal": "Wishlist game ₹440",
       "worthInr": 0,
       "expiresAt": null,
-      "source": "Steam Wishlist Demo",
+      "source": "Steam Wishlist Standalone Demo",
       "steamAppId": 3729720,
       "steamSubId": null,
       "gogSlug": null,
       "requiresBaseGame": false,
       "claimStatus": "queued_for_laptop",
       "statusNote": "Wishlist match — uncapped priority demo",
-      "detectedAt": "2026-12-22T04:48:18.886Z"
+      "detectedAt": "2026-12-22T05:12:00.914Z"
     },
     {
       "id": "steam-wishlist-demo-3074170",
@@ -1634,14 +1634,14 @@
       "worthOriginal": "Wishlist game ₹605",
       "worthInr": 0,
       "expiresAt": null,
-      "source": "Steam Wishlist Demo",
+      "source": "Steam Wishlist Sidebar Demo",
       "steamAppId": 3074170,
       "steamSubId": null,
       "gogSlug": null,
       "requiresBaseGame": false,
       "claimStatus": "queued_for_laptop",
-      "statusNote": "Wishlist match — uncapped priority demo",
-      "detectedAt": "2026-12-22T04:48:18.886Z"
+      "statusNote": "Wishlist match — Download Demo is in Steam right sidebar",
+      "detectedAt": "2026-12-22T05:12:00.914Z"
     },
     {
       "id": "steam-wishlist-demo-2812700",
@@ -1653,14 +1653,14 @@
       "worthOriginal": "Wishlist game ₹475",
       "worthInr": 0,
       "expiresAt": null,
-      "source": "Steam Wishlist Demo",
+      "source": "Steam Wishlist Sidebar Demo",
       "steamAppId": 2812700,
       "steamSubId": null,
       "gogSlug": null,
       "requiresBaseGame": false,
       "claimStatus": "queued_for_laptop",
-      "statusNote": "Wishlist match — uncapped priority demo",
-      "detectedAt": "2026-12-22T04:48:18.886Z"
+      "statusNote": "Wishlist match — Download Demo is in Steam right sidebar",
+      "detectedAt": "2026-12-22T05:12:00.914Z"
     },
     {
       "id": "steam-wishlist-demo-4013610",
@@ -1672,14 +1672,14 @@
       "worthOriginal": "Wishlist game ₹660",
       "worthInr": 0,
       "expiresAt": null,
-      "source": "Steam Wishlist Demo",
+      "source": "Steam Wishlist Standalone Demo",
       "steamAppId": 4013610,
       "steamSubId": null,
       "gogSlug": null,
       "requiresBaseGame": false,
       "claimStatus": "queued_for_laptop",
       "statusNote": "Wishlist match — uncapped priority demo",
-      "detectedAt": "2026-12-22T04:48:18.886Z"
+      "detectedAt": "2026-12-22T05:12:00.914Z"
     },
     {
       "id": "steam-wishlist-demo-3674060",
@@ -1691,14 +1691,14 @@
       "worthOriginal": "Wishlist game ₹975",
       "worthInr": 0,
       "expiresAt": null,
-      "source": "Steam Wishlist Demo",
+      "source": "Steam Wishlist Standalone Demo",
       "steamAppId": 3674060,
       "steamSubId": null,
       "gogSlug": null,
       "requiresBaseGame": false,
       "claimStatus": "queued_for_laptop",
       "statusNote": "Wishlist match — uncapped priority demo",
-      "detectedAt": "2026-12-22T04:48:18.886Z"
+      "detectedAt": "2026-12-22T05:12:00.914Z"
     },
     {
       "id": "steam-wishlist-demo-3130330",
@@ -1710,14 +1710,14 @@
       "worthOriginal": "Wishlist game ₹2,399",
       "worthInr": 0,
       "expiresAt": null,
-      "source": "Steam Wishlist Demo",
+      "source": "Steam Wishlist Standalone Demo",
       "steamAppId": 3130330,
       "steamSubId": null,
       "gogSlug": null,
       "requiresBaseGame": false,
       "claimStatus": "queued_for_laptop",
       "statusNote": "Wishlist match — uncapped priority demo",
-      "detectedAt": "2026-12-22T04:48:19.387Z"
+      "detectedAt": "2026-12-22T05:12:01.577Z"
     },
     {
       "id": "steam-wishlist-demo-3044590",
@@ -1729,14 +1729,14 @@
       "worthOriginal": "Wishlist game ₹206",
       "worthInr": 0,
       "expiresAt": null,
-      "source": "Steam Wishlist Demo",
+      "source": "Steam Wishlist Sidebar Demo",
       "steamAppId": 3044590,
       "steamSubId": null,
       "gogSlug": null,
       "requiresBaseGame": false,
       "claimStatus": "queued_for_laptop",
-      "statusNote": "Wishlist match — uncapped priority demo",
-      "detectedAt": "2026-12-22T04:48:19.387Z"
+      "statusNote": "Wishlist match — Download Demo is in Steam right sidebar",
+      "detectedAt": "2026-12-22T05:12:01.577Z"
     },
     {
       "id": "steam-wishlist-demo-3363690",
@@ -1748,14 +1748,14 @@
       "worthOriginal": "Wishlist game ₹325",
       "worthInr": 0,
       "expiresAt": null,
-      "source": "Steam Wishlist Demo",
+      "source": "Steam Wishlist Standalone Demo",
       "steamAppId": 3363690,
       "steamSubId": null,
       "gogSlug": null,
       "requiresBaseGame": false,
       "claimStatus": "queued_for_laptop",
       "statusNote": "Wishlist match — uncapped priority demo",
-      "detectedAt": "2026-12-22T04:48:19.387Z"
+      "detectedAt": "2026-12-22T05:12:01.577Z"
     },
     {
       "id": "steam-wishlist-demo-3587400",
@@ -1767,14 +1767,14 @@
       "worthOriginal": "Wishlist game ₹466",
       "worthInr": 0,
       "expiresAt": null,
-      "source": "Steam Wishlist Demo",
+      "source": "Steam Wishlist Sidebar Demo",
       "steamAppId": 3587400,
       "steamSubId": null,
       "gogSlug": null,
       "requiresBaseGame": false,
       "claimStatus": "queued_for_laptop",
-      "statusNote": "Wishlist match — uncapped priority demo",
-      "detectedAt": "2026-12-22T04:48:19.387Z"
+      "statusNote": "Wishlist match — Download Demo is in Steam right sidebar",
+      "detectedAt": "2026-12-22T05:12:01.577Z"
     },
     {
       "id": "steam-wishlist-demo-3439460",
@@ -1786,14 +1786,14 @@
       "worthOriginal": "Wishlist game ₹708",
       "worthInr": 0,
       "expiresAt": null,
-      "source": "Steam Wishlist Demo",
+      "source": "Steam Wishlist Sidebar Demo",
       "steamAppId": 3439460,
       "steamSubId": null,
       "gogSlug": null,
       "requiresBaseGame": false,
       "claimStatus": "queued_for_laptop",
-      "statusNote": "Wishlist match — uncapped priority demo",
-      "detectedAt": "2026-12-22T04:48:19.387Z"
+      "statusNote": "Wishlist match — Download Demo is in Steam right sidebar",
+      "detectedAt": "2026-12-22T05:12:01.577Z"
     },
     {
       "id": "steam-wishlist-demo-3173190",
@@ -1805,14 +1805,14 @@
       "worthOriginal": "Wishlist game ₹660",
       "worthInr": 0,
       "expiresAt": null,
-      "source": "Steam Wishlist Demo",
+      "source": "Steam Wishlist Sidebar Demo",
       "steamAppId": 3173190,
       "steamSubId": null,
       "gogSlug": null,
       "requiresBaseGame": false,
       "claimStatus": "queued_for_laptop",
-      "statusNote": "Wishlist match — uncapped priority demo",
-      "detectedAt": "2026-12-22T04:48:19.387Z"
+      "statusNote": "Wishlist match — Download Demo is in Steam right sidebar",
+      "detectedAt": "2026-12-22T05:12:01.577Z"
     },
     {
       "id": "steam-wishlist-demo-3853080",
@@ -1824,14 +1824,14 @@
       "worthOriginal": "Wishlist game ₹458",
       "worthInr": 0,
       "expiresAt": null,
-      "source": "Steam Wishlist Demo",
+      "source": "Steam Wishlist Sidebar Demo",
       "steamAppId": 3853080,
       "steamSubId": null,
       "gogSlug": null,
       "requiresBaseGame": false,
       "claimStatus": "queued_for_laptop",
-      "statusNote": "Wishlist match — uncapped priority demo",
-      "detectedAt": "2026-12-22T04:48:19.387Z"
+      "statusNote": "Wishlist match — Download Demo is in Steam right sidebar",
+      "detectedAt": "2026-12-22T05:12:01.577Z"
     },
     {
       "id": "steam-wishlist-demo-4329470",
@@ -1843,14 +1843,14 @@
       "worthOriginal": "Wishlist game ₹399",
       "worthInr": 0,
       "expiresAt": null,
-      "source": "Steam Wishlist Demo",
+      "source": "Steam Wishlist Sidebar Demo",
       "steamAppId": 4329470,
       "steamSubId": null,
       "gogSlug": null,
       "requiresBaseGame": false,
       "claimStatus": "queued_for_laptop",
-      "statusNote": "Wishlist match — uncapped priority demo",
-      "detectedAt": "2026-12-22T04:48:19.387Z"
+      "statusNote": "Wishlist match — Download Demo is in Steam right sidebar",
+      "detectedAt": "2026-12-22T05:12:01.577Z"
     },
     {
       "id": "steam-wishlist-demo-4003800",
@@ -1862,14 +1862,14 @@
       "worthOriginal": "Wishlist game ₹2,507",
       "worthInr": 0,
       "expiresAt": null,
-      "source": "Steam Wishlist Demo",
+      "source": "Steam Wishlist Sidebar Demo",
       "steamAppId": 4003800,
       "steamSubId": null,
       "gogSlug": null,
       "requiresBaseGame": false,
       "claimStatus": "queued_for_laptop",
-      "statusNote": "Wishlist match — uncapped priority demo",
-      "detectedAt": "2026-12-22T04:48:19.387Z"
+      "statusNote": "Wishlist match — Download Demo is in Steam right sidebar",
+      "detectedAt": "2026-12-22T05:12:01.577Z"
     },
     {
       "id": "steam-wishlist-demo-3520070",
@@ -1881,14 +1881,14 @@
       "worthOriginal": "Wishlist game ₹264",
       "worthInr": 0,
       "expiresAt": null,
-      "source": "Steam Wishlist Demo",
+      "source": "Steam Wishlist Sidebar Demo",
       "steamAppId": 3520070,
       "steamSubId": null,
       "gogSlug": null,
       "requiresBaseGame": false,
       "claimStatus": "queued_for_laptop",
-      "statusNote": "Wishlist match — uncapped priority demo",
-      "detectedAt": "2026-12-22T04:48:19.387Z"
+      "statusNote": "Wishlist match — Download Demo is in Steam right sidebar",
+      "detectedAt": "2026-12-22T05:12:01.577Z"
     },
     {
       "id": "steam-wishlist-demo-3596660",
@@ -1900,14 +1900,14 @@
       "worthOriginal": "Wishlist game ₹999",
       "worthInr": 0,
       "expiresAt": null,
-      "source": "Steam Wishlist Demo",
+      "source": "Steam Wishlist Sidebar Demo",
       "steamAppId": 3596660,
       "steamSubId": null,
       "gogSlug": null,
       "requiresBaseGame": false,
       "claimStatus": "queued_for_laptop",
-      "statusNote": "Wishlist match — uncapped priority demo",
-      "detectedAt": "2026-12-22T04:48:19.387Z"
+      "statusNote": "Wishlist match — Download Demo is in Steam right sidebar",
+      "detectedAt": "2026-12-22T05:12:01.577Z"
     },
     {
       "id": "steam-wishlist-demo-4425970",
@@ -1919,14 +1919,14 @@
       "worthOriginal": "Wishlist Game Demo",
       "worthInr": 0,
       "expiresAt": null,
-      "source": "Steam Wishlist Demo",
+      "source": "Steam Wishlist Standalone Demo",
       "steamAppId": 4425970,
       "steamSubId": null,
       "gogSlug": null,
       "requiresBaseGame": false,
       "claimStatus": "queued_for_laptop",
       "statusNote": "Wishlist match — uncapped priority demo",
-      "detectedAt": "2026-12-22T04:48:19.768Z"
+      "detectedAt": "2026-12-22T05:12:01.964Z"
     },
     {
       "id": "steam-wishlist-demo-4198760",
@@ -1938,14 +1938,14 @@
       "worthOriginal": "Wishlist game ₹2,009",
       "worthInr": 0,
       "expiresAt": null,
-      "source": "Steam Wishlist Demo",
+      "source": "Steam Wishlist Sidebar Demo",
       "steamAppId": 4198760,
       "steamSubId": null,
       "gogSlug": null,
       "requiresBaseGame": false,
       "claimStatus": "queued_for_laptop",
-      "statusNote": "Wishlist match — uncapped priority demo",
-      "detectedAt": "2026-12-22T04:48:19.768Z"
+      "statusNote": "Wishlist match — Download Demo is in Steam right sidebar",
+      "detectedAt": "2026-12-22T05:12:01.964Z"
     },
     {
       "id": "steam-wishlist-demo-5283790",
@@ -1957,14 +1957,14 @@
       "worthOriginal": "Wishlist game ₹1,749",
       "worthInr": 0,
       "expiresAt": null,
-      "source": "Steam Wishlist Demo",
+      "source": "Steam Wishlist Standalone Demo",
       "steamAppId": 5283790,
       "steamSubId": null,
       "gogSlug": null,
       "requiresBaseGame": false,
       "claimStatus": "queued_for_laptop",
       "statusNote": "Wishlist match — uncapped priority demo",
-      "detectedAt": "2026-12-22T04:48:19.768Z"
+      "detectedAt": "2026-12-22T05:12:01.964Z"
     },
     {
       "id": "steam-wishlist-demo-4342540",
@@ -1976,14 +1976,14 @@
       "worthOriginal": "Wishlist game ₹399",
       "worthInr": 0,
       "expiresAt": null,
-      "source": "Steam Wishlist Demo",
+      "source": "Steam Wishlist Standalone Demo",
       "steamAppId": 4342540,
       "steamSubId": null,
       "gogSlug": null,
       "requiresBaseGame": false,
       "claimStatus": "queued_for_laptop",
       "statusNote": "Wishlist match — uncapped priority demo",
-      "detectedAt": "2026-12-22T04:48:19.768Z"
+      "detectedAt": "2026-12-22T05:12:01.964Z"
     },
     {
       "id": "steam-wishlist-demo-4345530",
@@ -1995,14 +1995,14 @@
       "worthOriginal": "Wishlist game ₹239",
       "worthInr": 0,
       "expiresAt": null,
-      "source": "Steam Wishlist Demo",
+      "source": "Steam Wishlist Standalone Demo",
       "steamAppId": 4345530,
       "steamSubId": null,
       "gogSlug": null,
       "requiresBaseGame": false,
       "claimStatus": "queued_for_laptop",
       "statusNote": "Wishlist match — uncapped priority demo",
-      "detectedAt": "2026-12-22T04:48:19.768Z"
+      "detectedAt": "2026-12-22T05:12:01.964Z"
     },
     {
       "id": "steam-wishlist-demo-4906570",
@@ -2014,14 +2014,14 @@
       "worthOriginal": "Wishlist game ₹458",
       "worthInr": 0,
       "expiresAt": null,
-      "source": "Steam Wishlist Demo",
+      "source": "Steam Wishlist Standalone Demo",
       "steamAppId": 4906570,
       "steamSubId": null,
       "gogSlug": null,
       "requiresBaseGame": false,
       "claimStatus": "queued_for_laptop",
       "statusNote": "Wishlist match — uncapped priority demo",
-      "detectedAt": "2026-12-22T04:48:19.768Z"
+      "detectedAt": "2026-12-22T05:12:01.964Z"
     },
     {
       "id": "steam-wishlist-demo-5533850",
@@ -2033,14 +2033,14 @@
       "worthOriginal": "Wishlist Game Demo",
       "worthInr": 0,
       "expiresAt": null,
-      "source": "Steam Wishlist Demo",
+      "source": "Steam Wishlist Standalone Demo",
       "steamAppId": 5533850,
       "steamSubId": null,
       "gogSlug": null,
       "requiresBaseGame": false,
       "claimStatus": "queued_for_laptop",
       "statusNote": "Wishlist match — uncapped priority demo",
-      "detectedAt": "2026-12-22T04:48:19.768Z"
+      "detectedAt": "2026-12-22T05:12:01.964Z"
     },
     {
       "id": "steam-wishlist-demo-5233240",
@@ -2052,14 +2052,14 @@
       "worthOriginal": "Wishlist game ₹432",
       "worthInr": 0,
       "expiresAt": null,
-      "source": "Steam Wishlist Demo",
+      "source": "Steam Wishlist Standalone Demo",
       "steamAppId": 5233240,
       "steamSubId": null,
       "gogSlug": null,
       "requiresBaseGame": false,
       "claimStatus": "queued_for_laptop",
       "statusNote": "Wishlist match — uncapped priority demo",
-      "detectedAt": "2026-12-22T04:48:19.768Z"
+      "detectedAt": "2026-12-22T05:12:01.964Z"
     },
     {
       "id": "steam-wishlist-demo-5230480",
@@ -2071,14 +2071,14 @@
       "worthOriginal": "Wishlist game ₹487",
       "worthInr": 0,
       "expiresAt": null,
-      "source": "Steam Wishlist Demo",
+      "source": "Steam Wishlist Sidebar Demo",
       "steamAppId": 5230480,
       "steamSubId": null,
       "gogSlug": null,
       "requiresBaseGame": false,
       "claimStatus": "queued_for_laptop",
-      "statusNote": "Wishlist match — uncapped priority demo",
-      "detectedAt": "2026-12-22T04:48:19.768Z"
+      "statusNote": "Wishlist match — Download Demo is in Steam right sidebar",
+      "detectedAt": "2026-12-22T05:12:01.964Z"
     },
     {
       "id": "steam-demo-5692160",
@@ -2097,7 +2097,7 @@
       "requiresBaseGame": false,
       "claimStatus": "queued_for_laptop",
       "statusNote": "Paid-game newest demo queued (within daily cap)",
-      "detectedAt": "2026-12-22T04:48:17.225Z"
+      "detectedAt": "2026-12-22T05:11:59.566Z"
     },
     {
       "id": "steam-demo-5863680",
@@ -2116,7 +2116,7 @@
       "requiresBaseGame": false,
       "claimStatus": "queued_for_laptop",
       "statusNote": "Paid-game newest demo queued (within daily cap)",
-      "detectedAt": "2026-12-22T04:48:17.839Z"
+      "detectedAt": "2026-12-22T05:12:00.195Z"
     },
     {
       "id": "steam-demo-5636320",
@@ -2135,7 +2135,7 @@
       "requiresBaseGame": false,
       "claimStatus": "queued_for_laptop",
       "statusNote": "Paid-game newest demo queued (within daily cap)",
-      "detectedAt": "2026-12-22T04:48:18.487Z"
+      "detectedAt": "2026-12-22T05:12:00.796Z"
     },
     {
       "id": "steam-demo-5775560",
@@ -2154,7 +2154,7 @@
       "requiresBaseGame": false,
       "claimStatus": "queued_for_laptop",
       "statusNote": "Paid-game newest demo queued (within daily cap)",
-      "detectedAt": "2026-12-22T04:48:19.379Z"
+      "detectedAt": "2026-12-22T05:12:01.467Z"
     },
     {
       "id": "steam-demo-5591820",
@@ -2173,7 +2173,7 @@
       "requiresBaseGame": false,
       "claimStatus": "queued_for_laptop",
       "statusNote": "Paid-game newest demo queued (within daily cap)",
-      "detectedAt": "2026-12-22T04:48:20.099Z"
+      "detectedAt": "2026-12-22T05:12:02.168Z"
     },
     {
       "id": "steam-demo-5770310",
@@ -2192,7 +2192,7 @@
       "requiresBaseGame": false,
       "claimStatus": "claimed",
       "statusNote": "Auto-claimed on Steam (sub 1984367)",
-      "detectedAt": "2026-12-22T04:48:20.679Z"
+      "detectedAt": "2026-12-22T05:12:02.766Z"
     },
     {
       "id": "steam-demo-5696430",
@@ -2211,7 +2211,7 @@
       "requiresBaseGame": false,
       "claimStatus": "claimed",
       "statusNote": "Auto-claimed on Steam (sub 1961554)",
-      "detectedAt": "2026-12-22T04:48:21.292Z"
+      "detectedAt": "2026-12-22T05:12:03.462Z"
     },
     {
       "id": "steam-demo-5849140",
@@ -2230,7 +2230,7 @@
       "requiresBaseGame": false,
       "claimStatus": "claimed",
       "statusNote": "Auto-claimed on Steam (sub 2010458)",
-      "detectedAt": "2026-12-22T04:48:21.986Z"
+      "detectedAt": "2026-12-22T05:12:04.114Z"
     },
     {
       "id": "steam-demo-5857010",
@@ -2249,7 +2249,7 @@
       "requiresBaseGame": false,
       "claimStatus": "claimed",
       "statusNote": "Auto-claimed on Steam (sub 2013022)",
-      "detectedAt": "2026-12-22T04:48:22.604Z"
+      "detectedAt": "2026-12-22T05:12:04.712Z"
     },
     {
       "id": "steam-demo-5822280",
@@ -2268,7 +2268,7 @@
       "requiresBaseGame": false,
       "claimStatus": "claimed",
       "statusNote": "Auto-claimed on Steam (sub 2001216)",
-      "detectedAt": "2026-12-22T04:48:23.231Z"
+      "detectedAt": "2026-12-22T05:12:05.314Z"
     },
     {
       "id": "steam-demo-5871060",
@@ -2287,7 +2287,7 @@
       "requiresBaseGame": false,
       "claimStatus": "claimed",
       "statusNote": "Auto-claimed on Steam (sub 2017647)",
-      "detectedAt": "2026-12-22T04:48:23.803Z"
+      "detectedAt": "2026-12-22T05:12:06.071Z"
     },
     {
       "id": "steam-demo-5888360",
@@ -2306,7 +2306,7 @@
       "requiresBaseGame": false,
       "claimStatus": "demo_cap_reached",
       "statusNote": "Daily featured demo cap (8/day) reached; queued for next cycle.",
-      "detectedAt": "2026-12-22T04:48:24.555Z"
+      "detectedAt": "2026-12-22T05:12:06.692Z"
     },
     {
       "id": "steam-demo-5767160",
@@ -2325,7 +2325,7 @@
       "requiresBaseGame": false,
       "claimStatus": "claimed",
       "statusNote": "Auto-claimed on Steam (sub 1983376)",
-      "detectedAt": "2026-12-22T04:48:25.146Z"
+      "detectedAt": "2026-12-22T05:12:07.306Z"
     },
     {
       "id": "steam-demo-5832430",
@@ -2344,7 +2344,7 @@
       "requiresBaseGame": false,
       "claimStatus": "manual_only",
       "statusNote": "Could not resolve free Steam package ID automatically",
-      "detectedAt": "2026-12-22T04:48:25.831Z"
+      "detectedAt": "2026-12-22T05:12:07.871Z"
     },
     {
       "id": "steam-demo-5618140",
@@ -2363,7 +2363,7 @@
       "requiresBaseGame": false,
       "claimStatus": "demo_cap_reached",
       "statusNote": "Daily featured demo cap (8/day) reached; queued for next cycle.",
-      "detectedAt": "2026-12-22T04:48:26.446Z"
+      "detectedAt": "2026-12-22T05:12:08.506Z"
     },
     {
       "id": "steam-demo-5836050",
@@ -2382,7 +2382,7 @@
       "requiresBaseGame": false,
       "claimStatus": "demo_cap_reached",
       "statusNote": "Daily featured demo cap (8/day) reached; queued for next cycle.",
-      "detectedAt": "2026-12-22T04:48:27.078Z"
+      "detectedAt": "2026-12-22T05:12:09.276Z"
     }
   ]
 }

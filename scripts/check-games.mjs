@@ -352,6 +352,7 @@ async function fetchSteamWishlistDemos() {
           if (demoIds.length === 0) continue;
 
           const demoAppId = demoIds[0];
+          const isStandalone = (game?.related_items?.standalone_demo_appid || []).map(Number).includes(demoAppId);
           const gameTitle = stripHtml(String(game.name || `App ${game.appid}`)).trim();
           const priceCents = Number(game?.best_purchase_option?.final_price_in_cents || 0);
           const parentPriceInr = priceCents > 0 ? Math.round(priceCents / 100) : 0;
@@ -369,13 +370,15 @@ async function fetchSteamWishlistDemos() {
                 : 'Wishlist Game Demo',
             worthInr: 0,
             expiresAt: null,
-            source: 'Steam Wishlist Demo',
+            source: isStandalone ? 'Steam Wishlist Standalone Demo' : 'Steam Wishlist Sidebar Demo',
             steamAppId: demoAppId,
             steamSubId: null,
             gogSlug: null,
             requiresBaseGame: false,
             claimStatus: 'queued_for_laptop',
-            statusNote: 'Wishlist match — uncapped priority demo',
+            statusNote: isStandalone
+              ? 'Wishlist match — uncapped priority demo'
+              : 'Wishlist match — Download Demo is in Steam right sidebar',
             detectedAt: new Date().toISOString(),
           });
         }
@@ -384,10 +387,39 @@ async function fetchSteamWishlistDemos() {
       }
     }
 
+    // Batch-verify every discovered demoAppId is actually visible, listed, and released on Steam
+    const validDemoIds = new Set();
+    for (let i = 0; i < items.length; i += CHUNK_SIZE) {
+      const demoChunk = items.slice(i, i + CHUNK_SIZE).map((it) => ({ appid: Number(it.steamAppId) }));
+      const verifyJson = JSON.stringify({
+        ids: demoChunk,
+        context: { language: 'english', country_code: 'IN' },
+        data_request: { include_basic_info: true, include_release: true },
+      });
+      try {
+        const vRes = await fetchWithTimeout(
+          `https://api.steampowered.com/IStoreBrowseService/GetItems/v1/?input_json=${encodeURIComponent(verifyJson)}`,
+          {},
+          15000,
+        );
+        if (!vRes.ok) continue;
+        const vJson = await vRes.json();
+        for (const d of vJson?.response?.store_items || []) {
+          if (d?.visible !== false && d?.unlisted !== true && d?.is_coming_soon !== true) {
+            validDemoIds.add(Number(d.appid));
+          }
+        }
+      } catch {
+        for (const c of demoChunk) validDemoIds.add(c.appid);
+      }
+    }
+
+    const verifiedItems = items.filter((it) => validDemoIds.has(Number(it.steamAppId)));
+
     return {
-      items,
+      items: verifiedItems,
       sourceOk: true,
-      note: `${items.length} demos found across all ${allAppIds.length} wishlist games`,
+      note: `${verifiedItems.length} live demos verified across all ${allAppIds.length} wishlist games`,
     };
   } catch (err) {
     return { items: [], sourceOk: false, note: err.message };
