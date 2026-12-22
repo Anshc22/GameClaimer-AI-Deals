@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-21T17:56:10.487Z",
+  "checkedAt": "2026-12-22T02:10:01.758Z",
   "config": {
     "stores": [
       "steam",
@@ -19,7 +19,7 @@
     },
     "gamerPowerGog": {
       "ok": true,
-      "note": "1 active"
+      "note": "No active giveaways"
     },
     "steamStoreSpecials": {
       "ok": true,
@@ -39,9 +39,9 @@
     }
   },
   "summary": {
-    "totalActive": 43,
+    "totalActive": 42,
     "fullGames": 4,
-    "dlcs": 27,
+    "dlcs": 26,
     "wishlistDemos": 0,
     "featuredDemos": 12,
     "claimedCount": 0
@@ -64,7 +64,7 @@
       "requiresBaseGame": true,
       "claimStatus": "manual_only",
       "statusNote": "Third-party key site — click Open Store to redeem",
-      "detectedAt": "2026-12-21T17:56:08.092Z"
+      "detectedAt": "2026-12-22T02:09:58.007Z"
     },
     {
       "id": "steam-gp-3892",
@@ -83,7 +83,7 @@
       "requiresBaseGame": true,
       "claimStatus": "manual_only",
       "statusNote": "Third-party key site — click Open Store to redeem",
-      "detectedAt": "2026-12-21T17:56:08.092Z"
+      "detectedAt": "2026-12-22T02:09:58.007Z"
     },
     {
       "id": "steam-gp-3891",
@@ -102,7 +102,7 @@
       "requiresBaseGame": true,
       "claimStatus": "manual_only",
       "statusNote": "Third-party key site — click Open Store to redeem",
-      "detectedAt": "2026-12-21T17:56:08.092Z"
+      "detectedAt": "2026-12-22T02:09:58.007Z"
     },
     {
       "id": "steam-gp-3868",
@@ -121,7 +121,7 @@
       "requiresBaseGame": true,
       "claimStatus": "manual_only",
       "statusNote": "Third-party key site — click Open Store to redeem",
-      "detectedAt": "2026-12-21T17:56:08.092Z"
+      "detectedAt": "2026-12-22T02:09:58.007Z"
     },
     {
       "id": "steam-gp-3803",
@@ -140,7 +140,7 @@
       "requiresBaseGame": true,
       "claimStatus": "manual_only",
       "statusNote": "Third-party key site — click Open Store to redeem",
-      "detectedAt": "2026-12-21T17:56:08.092Z"
+      "detectedAt": "2026-12-22T02:09:58.007Z"
     },
     {
       "id": "steam-gp-3802",
@@ -159,7 +159,7 @@
       "requiresBaseGame": false,
       "claimStatus": "manual_only",
       "statusNote": "Third-party key site — click Open Store to redeem",
-      "detectedAt": "2026-12-21T17:56:08.092Z"
+      "detectedAt": "2026-12-22T02:09:58.007Z"
     },
     {
       "id": "steam-gp-3785",
@@ -178,7 +178,7 @@
       "requiresBaseGame": true,
       "claimStatus": "manual_only",
       "statusNote": "Third-party key site — click Open Store to redeem",
-      "detectedAt": "2026-12-21T17:56:08.092Z"
+      "detectedAt": "2026-12-22T02:09:58.007Z"
     },
     {
       "id": "steam-gp-3719",
@@ -197,7 +197,7 @@
       "requiresBaseGame": true,
       "claimStatus": "manual_only",
       "statusNote": "Third-party key site — click Open Store to redeem",
-      "detectedAt": "2026-12-21T17:56:08.092Z"
+      "detectedAt": "2026-12-22T02:09:58.007Z"
     },
     {
       "id": "steam-gp-3718",
@@ -216,7 +216,7 @@
       "requiresBaseGame": true,
       "claimStatus": "manual_only",
       "statusNote": "Third-party key site — click Open Store to redeem",
-      "detectedAt": "2026-12-21T17:56:08.092Z"
+      "detectedAt": "2026-12-22T02:09:58.008Z"
     },
     {
       "id": "steam-gp-3716",
@@ -235,7 +235,7 @@
       "requiresBaseGame": false,
       "claimStatus": "manual_only",
       "statusNote": "Third-party key site — click Open Store to redeem",
-      "detectedAt": "2026-12-21T17:56:08.092Z"
+      "detectedAt": "2026-12-22T02:09:58.008Z"
     },
     {
       "id": "steam-gp-3632",
@@ -254,7 +254,7 @@
       "requiresBaseGame": true,
       "claimStatus": "manual_only",
       "statusNote": "Third-party key site — click Open Store to redeem",
-      "detectedAt": "2026-12-21T17:56:08.092Z"
+      "detectedAt": "2026-12-22T02:09:58.008Z"
     },
     {
       "id": "steam-gp-3568",
@@ -273,7 +273,7 @@
       "requiresBaseGame": true,
       "claimStatus": "manual_only",
       "statusNote": "Third-party key site — click Open Store to redeem",
-      "detectedAt": "2026-12-21T17:56:08.092Z"
+      "detectedAt": "2026-12-22T02:09:58.008Z"
     },
     {
       "id": "steam-gp-3488",
@@ -292,7 +292,7 @@
       "requiresBaseGame": true,
       "claimStatus": "manual_only",
       "statusNote": "Third-party key site — click Open Store to redeem",
-      "detectedAt": "2026-12-21T17:56:08.092Z"
+      "detectedAt": "2026-12-22T02:09:58.008Z"
     },
     {
       "id": "steam-gp-3486",
@@ -311,7 +311,7 @@
       "requiresBaseGame": false,
       "claimStatus": "manual_only",
       "statusNote": "Third-party key site — click Open Store to redeem",
-      "detectedAt": "2026-12-21T17:56:08.092Z"
+      "detectedAt": "2026-12-22T02:09:58.008Z"
     },
     {
       "id": "steam-gp-3482",
@@ -330,7 +330,7 @@
       "requiresBaseGame": true,
       "claimStatus": "manual_only",
       "statusNote": "Third-party key site — click Open Store to redeem",
-      "detectedAt": "2026-12-21T17:56:08.092Z"
+      "detectedAt": "2026-12-22T02:09:58.008Z"
     },
     {
       "id": "steam-gp-3293",
@@ -349,7 +349,7 @@
       "requiresBaseGame": true,
       "claimStatus": "manual_only",
       "statusNote": "Third-party key site — click Open Store to redeem",
-      "detectedAt": "2026-12-21T17:56:08.092Z"
+      "detectedAt": "2026-12-22T02:09:58.008Z"
     },
     {
       "id": "steam-gp-2856",
@@ -368,7 +368,7 @@
       "requiresBaseGame": true,
       "claimStatus": "manual_only",
       "statusNote": "Third-party key site — click Open Store to redeem",
-      "detectedAt": "2026-12-21T17:56:08.092Z"
+      "detectedAt": "2026-12-22T02:09:58.008Z"
     },
     {
       "id": "steam-gp-3086",
@@ -387,7 +387,7 @@
       "requiresBaseGame": true,
       "claimStatus": "manual_only",
       "statusNote": "Third-party key site — click Open Store to redeem",
-      "detectedAt": "2026-12-21T17:56:08.092Z"
+      "detectedAt": "2026-12-22T02:09:58.008Z"
     },
     {
       "id": "steam-gp-2835",
@@ -406,7 +406,7 @@
       "requiresBaseGame": true,
       "claimStatus": "manual_only",
       "statusNote": "Third-party key site — click Open Store to redeem",
-      "detectedAt": "2026-12-21T17:56:08.092Z"
+      "detectedAt": "2026-12-22T02:09:58.008Z"
     },
     {
       "id": "steam-gp-2817",
@@ -425,7 +425,7 @@
       "requiresBaseGame": false,
       "claimStatus": "manual_only",
       "statusNote": "Third-party key site — click Open Store to redeem",
-      "detectedAt": "2026-12-21T17:56:08.092Z"
+      "detectedAt": "2026-12-22T02:09:58.008Z"
     },
     {
       "id": "steam-gp-2485",
@@ -444,7 +444,7 @@
       "requiresBaseGame": true,
       "claimStatus": "manual_only",
       "statusNote": "Third-party key site — click Open Store to redeem",
-      "detectedAt": "2026-12-21T17:56:08.092Z"
+      "detectedAt": "2026-12-22T02:09:58.008Z"
     },
     {
       "id": "steam-gp-2341",
@@ -463,7 +463,7 @@
       "requiresBaseGame": true,
       "claimStatus": "manual_only",
       "statusNote": "Third-party key site — click Open Store to redeem",
-      "detectedAt": "2026-12-21T17:56:08.093Z"
+      "detectedAt": "2026-12-22T02:09:58.008Z"
     },
     {
       "id": "steam-gp-1498",
@@ -482,7 +482,7 @@
       "requiresBaseGame": true,
       "claimStatus": "manual_only",
       "statusNote": "Third-party key site — click Open Store to redeem",
-      "detectedAt": "2026-12-21T17:56:08.093Z"
+      "detectedAt": "2026-12-22T02:09:58.008Z"
     },
     {
       "id": "steam-gp-1231",
@@ -501,7 +501,7 @@
       "requiresBaseGame": true,
       "claimStatus": "manual_only",
       "statusNote": "Third-party key site — click Open Store to redeem",
-      "detectedAt": "2026-12-21T17:56:08.093Z"
+      "detectedAt": "2026-12-22T02:09:58.008Z"
     },
     {
       "id": "steam-gp-988",
@@ -520,7 +520,7 @@
       "requiresBaseGame": true,
       "claimStatus": "manual_only",
       "statusNote": "Third-party key site — click Open Store to redeem",
-      "detectedAt": "2026-12-21T17:56:08.093Z"
+      "detectedAt": "2026-12-22T02:09:58.008Z"
     },
     {
       "id": "steam-gp-457",
@@ -539,7 +539,7 @@
       "requiresBaseGame": true,
       "claimStatus": "manual_only",
       "statusNote": "Third-party key site — click Open Store to redeem",
-      "detectedAt": "2026-12-21T17:56:08.093Z"
+      "detectedAt": "2026-12-22T02:09:58.008Z"
     },
     {
       "id": "steam-gp-27",
@@ -558,7 +558,7 @@
       "requiresBaseGame": true,
       "claimStatus": "manual_only",
       "statusNote": "Third-party key site — click Open Store to redeem",
-      "detectedAt": "2026-12-21T17:56:08.093Z"
+      "detectedAt": "2026-12-22T02:09:58.008Z"
     },
     {
       "id": "steam-gp-40",
@@ -577,7 +577,7 @@
       "requiresBaseGame": true,
       "claimStatus": "manual_only",
       "statusNote": "Third-party key site — click Open Store to redeem",
-      "detectedAt": "2026-12-21T17:56:08.093Z"
+      "detectedAt": "2026-12-22T02:09:58.008Z"
     },
     {
       "id": "steam-gp-152",
@@ -596,7 +596,7 @@
       "requiresBaseGame": true,
       "claimStatus": "manual_only",
       "statusNote": "Third-party key site — click Open Store to redeem",
-      "detectedAt": "2026-12-21T17:56:08.093Z"
+      "detectedAt": "2026-12-22T02:09:58.008Z"
     },
     {
       "id": "steam-gp-42",
@@ -615,254 +615,235 @@
       "requiresBaseGame": true,
       "claimStatus": "manual_only",
       "statusNote": "Third-party key site — click Open Store to redeem",
-      "detectedAt": "2026-12-21T17:56:08.093Z"
+      "detectedAt": "2026-12-22T02:09:58.008Z"
     },
     {
-      "id": "gog-gp-3894",
-      "store": "gog",
-      "title": "Circle Empires",
-      "category": "dlc",
-      "storeUrl": "https://www.gamerpower.com/open/circle-empires-gog-giveaway",
-      "thumbnail": "https://www.gamerpower.com/offers/1/6b253db08cc1f.jpg",
-      "worthOriginal": "$8.99",
-      "worthInr": 773,
-      "expiresAt": "2026-12-21 23:59:00",
-      "source": "GamerPower (Key Giveaway)",
-      "steamAppId": null,
-      "steamSubId": null,
-      "gogSlug": null,
-      "requiresBaseGame": true,
-      "claimStatus": "manual_only",
-      "statusNote": "Third-party key site — click Open Store to redeem",
-      "detectedAt": "2026-12-21T17:56:08.091Z"
-    },
-    {
-      "id": "steam-demo-5814350",
+      "id": "steam-demo-5770310",
       "store": "steam",
-      "title": "Imperitas: First Field – Demo",
+      "title": "Main Street Armory Gun Shop Simulator Demo",
       "category": "featured_demo",
-      "storeUrl": "https://store.steampowered.com/app/5814350/",
-      "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5814350/31d1d90abc53602c6991d3ef82455354287feac4/header.jpg?t=1797875154",
+      "storeUrl": "https://store.steampowered.com/app/5770310/",
+      "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5770310/1927d4f3ba6c0fd1d8482d5c22601aaf28bcbc90/header.jpg?t=1797903053",
       "worthOriginal": "Paid / Upcoming Game Demo",
       "worthInr": 0,
       "expiresAt": null,
-      "source": "Steam Demo (Imperitas: First Field)",
-      "steamAppId": 5814350,
+      "source": "Steam Demo (Main Street Armory Gun Shop Simulator)",
+      "steamAppId": 5770310,
       "steamSubId": null,
       "gogSlug": null,
       "requiresBaseGame": false,
       "claimStatus": "queued_for_laptop",
       "statusNote": "Paid-game demo queued (within daily cap)",
-      "detectedAt": "2026-12-21T17:56:08.251Z"
+      "detectedAt": "2026-12-22T02:09:58.467Z"
     },
     {
-      "id": "steam-demo-5863200",
+      "id": "steam-demo-5696430",
       "store": "steam",
-      "title": "Towers of Elementals Demo",
+      "title": "Who Smashed My Car? Demo",
       "category": "featured_demo",
-      "storeUrl": "https://store.steampowered.com/app/5863200/",
-      "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5863200/95c334639c23054f8ecffe1dbe0b177a068b0c67/header.jpg?t=1797874851",
+      "storeUrl": "https://store.steampowered.com/app/5696430/",
+      "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5696430/3a98bdbf32f0c83b2627319a723523eb696b3df1/header.jpg?t=1797896967",
       "worthOriginal": "Paid / Upcoming Game Demo",
       "worthInr": 0,
       "expiresAt": null,
-      "source": "Steam Demo (Towers of Elementals)",
-      "steamAppId": 5863200,
+      "source": "Steam Demo (Who Smashed My Car?)",
+      "steamAppId": 5696430,
       "steamSubId": null,
       "gogSlug": null,
       "requiresBaseGame": false,
       "claimStatus": "queued_for_laptop",
       "statusNote": "Paid-game demo queued (within daily cap)",
-      "detectedAt": "2026-12-21T17:56:08.466Z"
+      "detectedAt": "2026-12-22T02:09:58.696Z"
     },
     {
-      "id": "steam-demo-3929560",
+      "id": "steam-demo-5849140",
       "store": "steam",
-      "title": "Blastr Demo",
+      "title": "B.O.D.E. (Beast Of Despair Exiled) Demo",
       "category": "featured_demo",
-      "storeUrl": "https://store.steampowered.com/app/3929560/",
-      "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3929560/6f3070ad816d88f2df73253c4e27533b89528728/header.jpg?t=1797874044",
-      "worthOriginal": "Paid game ₹480",
+      "storeUrl": "https://store.steampowered.com/app/5849140/",
+      "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5849140/7452c615e98851c58ee06bf1e84d8a6eeb1a0f32/header.jpg?t=1797896054",
+      "worthOriginal": "Paid / Upcoming Game Demo",
       "worthInr": 0,
       "expiresAt": null,
-      "source": "Steam Demo (Blastr - Soundboard)",
-      "steamAppId": 3929560,
+      "source": "Steam Demo (B.O.D.E. (Beast Of Despair Exiled))",
+      "steamAppId": 5849140,
       "steamSubId": null,
       "gogSlug": null,
       "requiresBaseGame": false,
       "claimStatus": "queued_for_laptop",
       "statusNote": "Paid-game demo queued (within daily cap)",
-      "detectedAt": "2026-12-21T17:56:08.760Z"
+      "detectedAt": "2026-12-22T02:09:59.021Z"
     },
     {
-      "id": "steam-demo-5874940",
+      "id": "steam-demo-5857010",
       "store": "steam",
-      "title": "Windowkins: Playful Desktop Pets Demo",
+      "title": "Cardimi Demo",
       "category": "featured_demo",
-      "storeUrl": "https://store.steampowered.com/app/5874940/",
-      "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5874940/4fea499f8611ecb2628ad54e5ffe8cc01deb21fa/header.jpg?t=1797873608",
+      "storeUrl": "https://store.steampowered.com/app/5857010/",
+      "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5857010/ed260bc08b9d059dbf3db4a594afc404fd11da75/header.jpg?t=1797895783",
       "worthOriginal": "Paid / Upcoming Game Demo",
       "worthInr": 0,
       "expiresAt": null,
-      "source": "Steam Demo (Windowkins: Playful Desktop Pets)",
-      "steamAppId": 5874940,
+      "source": "Steam Demo (Cardimi)",
+      "steamAppId": 5857010,
       "steamSubId": null,
       "gogSlug": null,
       "requiresBaseGame": false,
       "claimStatus": "queued_for_laptop",
       "statusNote": "Paid-game demo queued (within daily cap)",
-      "detectedAt": "2026-12-21T17:56:08.954Z"
+      "detectedAt": "2026-12-22T02:09:59.237Z"
     },
     {
-      "id": "steam-demo-5715750",
+      "id": "steam-demo-5822280",
       "store": "steam",
-      "title": "Autopelago Demo",
+      "title": "This Is Where I Die Demo",
       "category": "featured_demo",
-      "storeUrl": "https://store.steampowered.com/app/5715750/",
-      "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5715750/f15888d3b50f6951bc66d661580475515e487ed8/header.jpg?t=1797872670",
+      "storeUrl": "https://store.steampowered.com/app/5822280/",
+      "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5822280/65dd64a30e9cd6e829ef566ed354c633d1a0b044/header.jpg?t=1797895429",
       "worthOriginal": "Paid / Upcoming Game Demo",
       "worthInr": 0,
       "expiresAt": null,
-      "source": "Steam Demo (Autopelago)",
-      "steamAppId": 5715750,
+      "source": "Steam Demo (This Is Where I Die)",
+      "steamAppId": 5822280,
       "steamSubId": null,
       "gogSlug": null,
       "requiresBaseGame": false,
       "claimStatus": "queued_for_laptop",
       "statusNote": "Paid-game demo queued (within daily cap)",
-      "detectedAt": "2026-12-21T17:56:09.153Z"
+      "detectedAt": "2026-12-22T02:09:59.654Z"
     },
     {
-      "id": "steam-demo-5858910",
+      "id": "steam-demo-5871060",
       "store": "steam",
-      "title": "Zombie Cleaner Demo",
+      "title": "Big Spice Demo",
       "category": "featured_demo",
-      "storeUrl": "https://store.steampowered.com/app/5858910/",
-      "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5858910/01fd37e86484b69ce1002381a38cba5f8229d758/header.jpg?t=1797871421",
+      "storeUrl": "https://store.steampowered.com/app/5871060/",
+      "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5871060/e22407305b1a03e7666eabebb8d20a615dc6cc65/header.jpg?t=1797892851",
       "worthOriginal": "Paid / Upcoming Game Demo",
       "worthInr": 0,
       "expiresAt": null,
-      "source": "Steam Demo (Zombie Cleaner)",
-      "steamAppId": 5858910,
+      "source": "Steam Demo (Big Spice)",
+      "steamAppId": 5871060,
       "steamSubId": null,
       "gogSlug": null,
       "requiresBaseGame": false,
       "claimStatus": "queued_for_laptop",
       "statusNote": "Paid-game demo queued (within daily cap)",
-      "detectedAt": "2026-12-21T17:56:09.339Z"
+      "detectedAt": "2026-12-22T02:10:00.038Z"
     },
     {
-      "id": "steam-demo-5804650",
+      "id": "steam-demo-5767160",
       "store": "steam",
-      "title": "Polyguard: Incremental Tower Defense Demo",
+      "title": "SHOGUN//2047 Demo",
       "category": "featured_demo",
-      "storeUrl": "https://store.steampowered.com/app/5804650/",
-      "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5804650/f17b92de854114828a91fe63268db8f8ba8c8784/header.jpg?t=1797869427",
+      "storeUrl": "https://store.steampowered.com/app/5767160/",
+      "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5767160/34ca2f67e647249afa3e82bbc971e90db4d9810a/header.jpg?t=1797889872",
       "worthOriginal": "Paid / Upcoming Game Demo",
       "worthInr": 0,
       "expiresAt": null,
-      "source": "Steam Demo (Polyguard: Incremental Tower Defense)",
-      "steamAppId": 5804650,
+      "source": "Steam Demo (SHOGUN//2047)",
+      "steamAppId": 5767160,
       "steamSubId": null,
       "gogSlug": null,
       "requiresBaseGame": false,
       "claimStatus": "queued_for_laptop",
       "statusNote": "Paid-game demo queued (within daily cap)",
-      "detectedAt": "2026-12-21T17:56:09.537Z"
+      "detectedAt": "2026-12-22T02:10:00.354Z"
     },
     {
-      "id": "steam-demo-5776340",
+      "id": "steam-demo-5832430",
       "store": "steam",
-      "title": "Spitedeep Demo",
+      "title": "怨禍 - 残響の霊屋 - Demo",
       "category": "featured_demo",
-      "storeUrl": "https://store.steampowered.com/app/5776340/",
-      "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5776340/f7213cb78258db1c3b0eec605741d063853cf964/header.jpg?t=1797869272",
+      "storeUrl": "https://store.steampowered.com/app/5832430/",
+      "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5832430/4c1598fb230a2e2fa10844d8bd87387f0007d697/header.jpg?t=1797888579",
       "worthOriginal": "Paid / Upcoming Game Demo",
       "worthInr": 0,
       "expiresAt": null,
-      "source": "Steam Demo (Spitedeep)",
-      "steamAppId": 5776340,
+      "source": "Steam Demo (Onka: Echoes of the Spirit Prison)",
+      "steamAppId": 5832430,
       "steamSubId": null,
       "gogSlug": null,
       "requiresBaseGame": false,
       "claimStatus": "queued_for_laptop",
       "statusNote": "Paid-game demo queued (within daily cap)",
-      "detectedAt": "2026-12-21T17:56:09.729Z"
+      "detectedAt": "2026-12-22T02:10:00.594Z"
     },
     {
-      "id": "steam-demo-5272940",
+      "id": "steam-demo-5618140",
       "store": "steam",
-      "title": "Football Career Mode 28 Demo",
+      "title": "Bigger Prey Demo",
       "category": "featured_demo",
-      "storeUrl": "https://store.steampowered.com/app/5272940/",
-      "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5272940/89619ca041650a87f131f40a437a30349cc75cb2/header.jpg?t=1797868946",
+      "storeUrl": "https://store.steampowered.com/app/5618140/",
+      "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5618140/49201c180695c03a64d8b31ec9b66cd9ef193c82/header.jpg?t=1797884384",
       "worthOriginal": "Paid / Upcoming Game Demo",
       "worthInr": 0,
       "expiresAt": null,
-      "source": "Steam Demo (Football Career Mode 28)",
-      "steamAppId": 5272940,
+      "source": "Steam Demo (Bigger Prey)",
+      "steamAppId": 5618140,
       "steamSubId": null,
       "gogSlug": null,
       "requiresBaseGame": false,
       "claimStatus": "demo_cap_reached",
       "statusNote": "Daily featured demo cap (8/day) reached; queued for next cycle.",
-      "detectedAt": "2026-12-21T17:56:09.914Z"
+      "detectedAt": "2026-12-22T02:10:00.899Z"
     },
     {
-      "id": "steam-demo-5832270",
+      "id": "steam-demo-5836050",
       "store": "steam",
-      "title": "Iron Husk Demo",
+      "title": "WASTE STAR: RECLAMATION Demo",
       "category": "featured_demo",
-      "storeUrl": "https://store.steampowered.com/app/5832270/",
-      "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5832270/9b1d041dc5a6111a943afe7750eee63df107603b/header.jpg?t=1797869561",
-      "worthOriginal": "Paid / Upcoming Game Demo",
+      "storeUrl": "https://store.steampowered.com/app/5836050/",
+      "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5836050/7146b93c603740560cfba2412be3f1de03291a17/header.jpg?t=1797884322",
+      "worthOriginal": "Paid game ₹149",
       "worthInr": 0,
       "expiresAt": null,
-      "source": "Steam Demo (Iron Husk)",
-      "steamAppId": 5832270,
+      "source": "Steam Demo (WASTE STAR: RECLAMATION)",
+      "steamAppId": 5836050,
       "steamSubId": null,
       "gogSlug": null,
       "requiresBaseGame": false,
       "claimStatus": "demo_cap_reached",
       "statusNote": "Daily featured demo cap (8/day) reached; queued for next cycle.",
-      "detectedAt": "2026-12-21T17:56:10.108Z"
+      "detectedAt": "2026-12-22T02:10:01.177Z"
     },
     {
-      "id": "steam-demo-5736720",
+      "id": "steam-demo-5881120",
       "store": "steam",
-      "title": "Too Many Cats in My Deck Demo",
+      "title": "Patternima Demo",
       "category": "featured_demo",
-      "storeUrl": "https://store.steampowered.com/app/5736720/",
-      "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5736720/c252bf5990f81ac7b0b2bfb0dd465f072d5bad1a/header.jpg?t=1797867211",
+      "storeUrl": "https://store.steampowered.com/app/5881120/",
+      "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5881120/43af101737374ee9069cc9234b1fc0aeb813f61f/header.jpg?t=1797884237",
       "worthOriginal": "Paid / Upcoming Game Demo",
       "worthInr": 0,
       "expiresAt": null,
-      "source": "Steam Demo (Too Many Cats in My Deck)",
-      "steamAppId": 5736720,
+      "source": "Steam Demo (Patternima)",
+      "steamAppId": 5881120,
       "steamSubId": null,
       "gogSlug": null,
       "requiresBaseGame": false,
       "claimStatus": "demo_cap_reached",
       "statusNote": "Daily featured demo cap (8/day) reached; queued for next cycle.",
-      "detectedAt": "2026-12-21T17:56:10.299Z"
+      "detectedAt": "2026-12-22T02:10:01.470Z"
     },
     {
-      "id": "steam-demo-5785980",
+      "id": "steam-demo-5881410",
       "store": "steam",
-      "title": "Crown of Ages Demo",
+      "title": "Lucky Finds Demo",
       "category": "featured_demo",
-      "storeUrl": "https://store.steampowered.com/app/5785980/",
-      "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5785980/877337475dde5e599062b58e7441d963cbe7823b/header.jpg?t=1797866269",
+      "storeUrl": "https://store.steampowered.com/app/5881410/",
+      "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5881410/1a6cdb41030c8785bd70faba786389cef1c7a333/header.jpg?t=1797883328",
       "worthOriginal": "Paid / Upcoming Game Demo",
       "worthInr": 0,
       "expiresAt": null,
-      "source": "Steam Demo (Crown of Ages)",
-      "steamAppId": 5785980,
+      "source": "Steam Demo (Lucky Finds)",
+      "steamAppId": 5881410,
       "steamSubId": null,
       "gogSlug": null,
       "requiresBaseGame": false,
       "claimStatus": "demo_cap_reached",
       "statusNote": "Daily featured demo cap (8/day) reached; queued for next cycle.",
-      "detectedAt": "2026-12-21T17:56:10.487Z"
+      "detectedAt": "2026-12-22T02:10:01.758Z"
     }
   ]
 }
