@@ -195,16 +195,39 @@ async function resolveSteamFreeSubId(item) {
 
   try {
     const res = await fetch(targetUrl, { credentials: 'include' });
-    if (!res.ok) return null;
-    const html = await res.text();
-    const freeMatch =
-      html.match(/addFreeLicense\(\s*(\d+)/i) ||
-      html.match(/name="subid"\s+value="(\d+)"[\s\S]{0,250}addfreelicense/i) ||
-      html.match(/AddFreeLicense\(\s*(\d+)/i);
-    return freeMatch ? Number(freeMatch[1]) : null;
+    if (res.ok) {
+      const html = await res.text();
+      const freeMatch =
+        html.match(/addFreeLicense\(\s*(\d+)/i) ||
+        html.match(/name="subid"\s+value="(\d+)"[\s\S]{0,250}addfreelicense/i) ||
+        html.match(/AddFreeLicense\(\s*(\d+)/i) ||
+        html.match(/data-ds-packageid="(\d+)"/i) ||
+        html.match(/addToCart\(\s*(\d+)/i);
+      if (freeMatch) return Number(freeMatch[1]);
+    }
   } catch {
-    return null;
+    // Fall through to appdetails package lookup
   }
+
+  // Fallback: query Steam appdetails for free app / demo package ID
+  if (item.steamAppId) {
+    try {
+      const apiRes = await fetch(
+        `https://store.steampowered.com/api/appdetails?appids=${item.steamAppId}&cc=in&l=english`,
+      );
+      if (apiRes.ok) {
+        const json = await apiRes.json();
+        const detail = json?.[String(item.steamAppId)]?.data;
+        if (detail?.is_free && Array.isArray(detail.packages) && detail.packages.length > 0) {
+          return Number(detail.packages[0]);
+        }
+      }
+    } catch {
+      // Ignore fallback error
+    }
+  }
+
+  return null;
 }
 
 async function claimSteamItem(item, steam) {

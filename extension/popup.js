@@ -22,6 +22,20 @@ let currentConfig = {
   maxFeaturedDemosPerDay: 8,
 };
 
+function escapeHtml(str) {
+  return String(str || '')
+    .replace(/&/g, '&amp;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;')
+    .replace(/"/g, '&quot;');
+}
+
+function statusPillInfo(status) {
+  if (status === 'claimed') return { cls: 'status-claimed', label: 'Claimed' };
+  if (status === 'base_game_required') return { cls: 'status-manual', label: 'Base Needed' };
+  return { cls: 'status-manual', label: 'Manual' };
+}
+
 function renderState(config, state) {
   currentConfig = config;
   dashboardUrlInput.value = config.dashboardUrl || '';
@@ -29,7 +43,7 @@ function renderState(config, state) {
   syncTokenInput.value = config.syncToken || '';
   demoCapInput.value = String(config.maxFeaturedDemosPerDay ?? 8);
 
-  steamStatusEl.textContent =
+  const steamText =
     state.steamConnected === true
       ? state.steamUsername
         ? `Connected (${state.steamUsername})`
@@ -37,9 +51,11 @@ function renderState(config, state) {
       : state.steamConnected === false
         ? 'Login Needed'
         : 'Not checked';
+  steamStatusEl.textContent = steamText;
+  steamStatusEl.title = steamText;
   steamStatusEl.className = `val ${state.steamConnected === true ? 'ok' : state.steamConnected === false ? 'warn' : ''}`;
 
-  gogStatusEl.textContent =
+  const gogText =
     state.gogConnected === true
       ? state.gogUsername
         ? `Connected (${state.gogUsername})`
@@ -47,6 +63,8 @@ function renderState(config, state) {
       : state.gogConnected === false
         ? 'Login Needed'
         : 'Not checked';
+  gogStatusEl.textContent = gogText;
+  gogStatusEl.title = gogText;
   gogStatusEl.className = `val ${state.gogConnected === true ? 'ok' : state.gogConnected === false ? 'warn' : ''}`;
 
   aiOffersCountEl.textContent = `${state.activeAiOffersCount ?? 0} active`;
@@ -57,23 +75,34 @@ function renderState(config, state) {
     ? `Last check: ${new Date(state.lastRunAt).toLocaleString('en-IN')}`
     : 'Last check: Not yet run';
 
-  const items = (state.claimedLog || []).slice(0, 8);
+  const items = (state.claimedLog || []).slice(0, 12);
   if (!items.length) {
     recentListEl.innerHTML = '<li class="empty">No claims recorded yet. Click "Run Auto-Claim Now".</li>';
     return;
   }
 
   recentListEl.innerHTML = items
-    .map(
-      (item) => `
+    .map((item) => {
+      const pill = statusPillInfo(item.status);
+      const storeCls = item.store === 'gog' ? 'store-gog' : 'store-steam';
+      const linkHtml = item.storeUrl
+        ? `<a class="open-link" href="${escapeHtml(item.storeUrl)}" target="_blank" rel="noreferrer">Open &#8599;</a>`
+        : '';
+      return `
       <li>
         <div class="item-top">
-          <span>${item.title.replace(/</g, '&lt;')}</span>
-          <span>${item.store.toUpperCase()}</span>
+          <span class="item-title" title="${escapeHtml(item.title)}">${escapeHtml(item.title)}</span>
+          <span class="store-pill ${storeCls}">${escapeHtml(item.store.toUpperCase())}</span>
         </div>
-        <div class="item-sub">${item.status} &middot; ${item.note.replace(/</g, '&lt;')}</div>
-      </li>`,
-    )
+        <div class="item-bottom">
+          <div class="item-status-wrap">
+            <span class="status-pill ${pill.cls}">${pill.label}</span>
+            <span class="item-note" title="${escapeHtml(item.note)}">${escapeHtml(item.note)}</span>
+          </div>
+          ${linkHtml}
+        </div>
+      </li>`;
+    })
     .join('');
 }
 
