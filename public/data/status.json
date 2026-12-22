@@ -1,20 +1,20 @@
 {
-  "lastMonitorRunAt": "2026-12-22T02:10:01.760Z",
+  "lastMonitorRunAt": "2026-12-22T11:39:08.496Z",
   "lastClaimerSyncAt": null,
   "gamesSummary": {
-    "totalActive": 42,
-    "fullGames": 4,
+    "totalActive": 652,
+    "fullGames": 6,
     "dlcs": 26,
-    "wishlistDemos": 0,
-    "featuredDemos": 12,
+    "wishlistDemos": 74,
+    "featuredDemos": 546,
     "claimedCount": 0
   },
   "aiSummary": {
-    "totalPlans": 12,
-    "activeOffers": 1,
-    "verifiedOfficial": 1,
+    "totalPlans": 23,
+    "activeOffers": 3,
+    "verifiedOfficial": 3,
     "communityReported": 0,
-    "officialPagesReachable": 10
+    "officialPagesReachable": 17
   },
   "claimedTotal": 0,
   "totalSavedInr": 0,
