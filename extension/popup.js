@@ -19,7 +19,7 @@ let currentConfig = {
   dashboardUrl: 'https://anshc22.github.io/GameClaimer-AI-Deals',
   syncServerUrl: 'http://127.0.0.1:4179',
   syncToken: 'local-dev-token',
-  maxFeaturedDemosPerDay: 20,
+  maxFeaturedDemosPerDay: 60,
 };
 
 function escapeHtml(str) {
@@ -140,7 +140,7 @@ saveSettingsBtn.addEventListener('click', async () => {
     dashboardUrl: dashboardUrlInput.value.trim() || 'http://localhost:5178',
     syncServerUrl: syncServerUrlInput.value.trim() || 'http://127.0.0.1:4179',
     syncToken: syncTokenInput.value.trim() || 'local-dev-token',
-    maxFeaturedDemosPerDay: Math.max(0, Math.min(40, Number(demoCapInput.value) || 20)),
+    maxFeaturedDemosPerDay: Math.max(0, Math.min(120, Number(demoCapInput.value) || 60)),
     autoClaimEnabled: true,
   };
   await chrome.runtime.sendMessage({ type: 'SAVE_CONFIG', config: next });

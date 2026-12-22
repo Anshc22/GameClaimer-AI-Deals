@@ -64,11 +64,14 @@ type StoreFilter = 'all' | GameStore;
 type CategoryFilter = 'all' | GameCategory;
 type StatusFilter = 'all' | 'auto_claimable' | 'manual_only' | 'claimed';
 
+const PAGE_SIZE = 24;
+
 export const FreeGamesTab = ({ games, onMarkClaimed, onUnmarkClaimed }: FreeGamesTabProps) => {
   const [storeFilter, setStoreFilter] = useState<StoreFilter>('all');
   const [categoryFilter, setCategoryFilter] = useState<CategoryFilter>('all');
   const [statusFilter, setStatusFilter] = useState<StatusFilter>('all');
   const [query, setQuery] = useState<string>('');
+  const [visibleCount, setVisibleCount] = useState<number>(PAGE_SIZE);
   const [claimingId, setClaimingId] = useState<string | null>(null);
 
   const statusCounts = useMemo(() => {
@@ -116,6 +119,29 @@ export const FreeGamesTab = ({ games, onMarkClaimed, onUnmarkClaimed }: FreeGame
       });
   }, [games.items, storeFilter, categoryFilter, statusFilter, query]);
 
+  const displayedItems = useMemo(
+    () => filteredItems.slice(0, visibleCount),
+    [filteredItems, visibleCount],
+  );
+  const remainingCount = Math.max(0, filteredItems.length - displayedItems.length);
+
+  const updateStoreFilter = (next: StoreFilter) => {
+    setStoreFilter(next);
+    setVisibleCount(PAGE_SIZE);
+  };
+  const updateCategoryFilter = (next: CategoryFilter) => {
+    setCategoryFilter(next);
+    setVisibleCount(PAGE_SIZE);
+  };
+  const updateStatusFilter = (next: StatusFilter) => {
+    setStatusFilter(next);
+    setVisibleCount(PAGE_SIZE);
+  };
+  const updateQuery = (next: string) => {
+    setQuery(next);
+    setVisibleCount(PAGE_SIZE);
+  };
+
   const handleMarkClaimed = async (item: GameDealItem) => {
     setClaimingId(item.id);
     try {
@@ -152,7 +178,7 @@ export const FreeGamesTab = ({ games, onMarkClaimed, onUnmarkClaimed }: FreeGame
             <input
               type="search"
               value={query}
-              onChange={(e) => setQuery(e.target.value)}
+              onChange={(e) => updateQuery(e.target.value)}
               placeholder="Search game, DLC, or demo..."
               aria-label="Search free games"
             />
@@ -162,21 +188,21 @@ export const FreeGamesTab = ({ games, onMarkClaimed, onUnmarkClaimed }: FreeGame
             <button
               type="button"
               className={`filter-pill ${storeFilter === 'all' ? 'filter-pill-active' : ''}`}
-              onClick={() => setStoreFilter('all')}
+              onClick={() => updateStoreFilter('all')}
             >
               Both Stores
             </button>
             <button
               type="button"
               className={`filter-pill filter-pill-icon ${storeFilter === 'steam' ? 'filter-pill-active' : ''}`}
-              onClick={() => setStoreFilter('steam')}
+              onClick={() => updateStoreFilter('steam')}
             >
               <SteamIcon size={13} /> Steam
             </button>
             <button
               type="button"
               className={`filter-pill filter-pill-icon ${storeFilter === 'gog' ? 'filter-pill-active' : ''}`}
-              onClick={() => setStoreFilter('gog')}
+              onClick={() => updateStoreFilter('gog')}
             >
               <GogIcon size={13} /> GOG
             </button>
@@ -186,28 +212,28 @@ export const FreeGamesTab = ({ games, onMarkClaimed, onUnmarkClaimed }: FreeGame
             <button
               type="button"
               className={`filter-pill ${statusFilter === 'all' ? 'filter-pill-active' : ''}`}
-              onClick={() => setStatusFilter('all')}
+              onClick={() => updateStatusFilter('all')}
             >
               All Status
             </button>
             <button
               type="button"
               className={`filter-pill ${statusFilter === 'auto_claimable' ? 'filter-pill-active' : ''}`}
-              onClick={() => setStatusFilter('auto_claimable')}
+              onClick={() => updateStatusFilter('auto_claimable')}
             >
               Auto-Claimable ({statusCounts.autoClaimable})
             </button>
             <button
               type="button"
               className={`filter-pill ${statusFilter === 'manual_only' ? 'filter-pill-active' : ''}`}
-              onClick={() => setStatusFilter('manual_only')}
+              onClick={() => updateStatusFilter('manual_only')}
             >
               Manual Key ({statusCounts.manualOnly})
             </button>
             <button
               type="button"
               className={`filter-pill ${statusFilter === 'claimed' ? 'filter-pill-active' : ''}`}
-              onClick={() => setStatusFilter('claimed')}
+              onClick={() => updateStatusFilter('claimed')}
             >
               Claimed ({statusCounts.claimed})
             </button>
@@ -217,35 +243,35 @@ export const FreeGamesTab = ({ games, onMarkClaimed, onUnmarkClaimed }: FreeGame
             <button
               type="button"
               className={`filter-pill ${categoryFilter === 'all' ? 'filter-pill-active' : ''}`}
-              onClick={() => setCategoryFilter('all')}
+              onClick={() => updateCategoryFilter('all')}
             >
               All ({games.summary.totalActive})
             </button>
             <button
               type="button"
               className={`filter-pill ${categoryFilter === 'full_game' ? 'filter-pill-active' : ''}`}
-              onClick={() => setCategoryFilter('full_game')}
+              onClick={() => updateCategoryFilter('full_game')}
             >
               Full Games ({games.summary.fullGames})
             </button>
             <button
               type="button"
               className={`filter-pill ${categoryFilter === 'dlc' ? 'filter-pill-active' : ''}`}
-              onClick={() => setCategoryFilter('dlc')}
+              onClick={() => updateCategoryFilter('dlc')}
             >
               Free DLC ({games.summary.dlcs})
             </button>
             <button
               type="button"
               className={`filter-pill ${categoryFilter === 'wishlist_demo' ? 'filter-pill-active' : ''}`}
-              onClick={() => setCategoryFilter('wishlist_demo')}
+              onClick={() => updateCategoryFilter('wishlist_demo')}
             >
               Wishlist Demos ({games.summary.wishlistDemos})
             </button>
             <button
               type="button"
               className={`filter-pill ${categoryFilter === 'featured_demo' ? 'filter-pill-active' : ''}`}
-              onClick={() => setCategoryFilter('featured_demo')}
+              onClick={() => updateCategoryFilter('featured_demo')}
             >
               Paid Demos ({games.summary.featuredDemos})
             </button>
@@ -277,8 +303,9 @@ export const FreeGamesTab = ({ games, onMarkClaimed, onUnmarkClaimed }: FreeGame
           )}
         </div>
       ) : (
-        <div className="games-grid">
-          {filteredItems.map((item, idx) => {
+        <>
+          <div className="games-grid">
+            {displayedItems.map((item, idx) => {
             const isClaimed = item.claimStatus === 'claimed';
             return (
               <article key={item.id} className={`game-card ${isClaimed ? 'game-card-claimed' : ''}`}>
@@ -357,7 +384,32 @@ export const FreeGamesTab = ({ games, onMarkClaimed, onUnmarkClaimed }: FreeGame
               </article>
             );
           })}
-        </div>
+          </div>
+
+          {remainingCount > 0 && (
+            <div className="pagination-bar">
+              <span className="pagination-meta mono">
+                Showing {displayedItems.length} of {filteredItems.length} items
+              </span>
+              <div className="pagination-actions">
+                <button
+                  type="button"
+                  className="btn-primary-sm"
+                  onClick={() => setVisibleCount((prev) => prev + PAGE_SIZE)}
+                >
+                  Load {Math.min(PAGE_SIZE, remainingCount)} more ({remainingCount} left)
+                </button>
+                <button
+                  type="button"
+                  className="btn-secondary-sm"
+                  onClick={() => setVisibleCount(filteredItems.length)}
+                >
+                  Show all ({filteredItems.length})
+                </button>
+              </div>
+            </div>
+          )}
+        </>
       )}
     </section>
   );

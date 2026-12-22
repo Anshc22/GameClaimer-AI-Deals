@@ -22,7 +22,7 @@ import {
 
 loadDotEnv();
 
-const MAX_FEATURED_DEMOS = Number(process.env.MAX_FEATURED_DEMOS_PER_DAY || 20);
+const MAX_FEATURED_DEMOS = Number(process.env.MAX_FEATURED_DEMOS_PER_DAY || 60);
 const STEAM_ID = (process.env.STEAM_ID || '').trim();
 
 async function fetchGamerPower(platform) {
@@ -176,7 +176,7 @@ async function fetchSteamSpecials100Off() {
 
 async function batchFetchSteamStoreItems(appIds, dataRequest) {
   const results = [];
-  const CHUNK_SIZE = 50;
+  const CHUNK_SIZE = 80;
   for (let i = 0; i < appIds.length; i += CHUNK_SIZE) {
     const chunk = appIds.slice(i, i + CHUNK_SIZE);
     const inputJson = JSON.stringify({
@@ -203,25 +203,21 @@ async function batchFetchSteamStoreItems(appIds, dataRequest) {
 }
 
 async function fetchSteamFeaturedPaidDemos() {
-  // Scan Popular/Trending (100), Top Rated (50), and Newest (50) Steam demos using batch IStoreBrowseService
-  // (~10 total HTTP calls -> scans ~160+ demos safely without hitting Steam rate limits)
+  // Scan Popular/Trending (250), Top Rated (150), and Newest (150) Steam demos using batch IStoreBrowseService
+  // (~23 total HTTP calls -> scans ~450-520 unique demos safely below Steam's ~150-200 req/5min limit)
   const endpoints = [
-    {
+    ...[0, 50, 100, 150, 200].map((start) => ({
       label: 'Trending',
-      url: 'https://store.steampowered.com/search/results/?query=&category1=10&cc=in&l=english&json=1&count=50&start=0',
-    },
-    {
-      label: 'Trending',
-      url: 'https://store.steampowered.com/search/results/?query=&category1=10&cc=in&l=english&json=1&count=50&start=50',
-    },
-    {
+      url: `https://store.steampowered.com/search/results/?query=&category1=10&cc=in&l=english&json=1&count=50&start=${start}`,
+    })),
+    ...[0, 50, 100].map((start) => ({
       label: 'Top Rated',
-      url: 'https://store.steampowered.com/search/results/?query=&category1=10&sort_by=Reviews_DESC&cc=in&l=english&json=1&count=50',
-    },
-    {
+      url: `https://store.steampowered.com/search/results/?query=&category1=10&sort_by=Reviews_DESC&cc=in&l=english&json=1&count=50&start=${start}`,
+    })),
+    ...[0, 50, 100].map((start) => ({
       label: 'Newest',
-      url: 'https://store.steampowered.com/search/results/?query=&category1=10&sort_by=Released_DESC&cc=in&l=english&json=1&count=50',
-    },
+      url: `https://store.steampowered.com/search/results/?query=&category1=10&sort_by=Released_DESC&cc=in&l=english&json=1&count=50&start=${start}`,
+    })),
   ];
 
   const candidateMap = new Map();
@@ -542,10 +538,12 @@ async function fetchGogGiveawayAndFreebies() {
     notes.push(`Catalog API failed: ${err.message}`);
   }
 
-  // 3. Check GOG catalog API for free Demos (bestselling + newest)
+  // 3. Check GOG catalog API for free Demos (bestselling pages 1-2 + newest pages 1-2)
   const gogDemoEndpoints = [
-    'https://catalog.gog.com/v1/catalog?limit=48&price=between:0,0&tags=in:demo&order=desc:bestselling&countryCode=IN&currencyCode=INR',
-    'https://catalog.gog.com/v1/catalog?limit=48&price=between:0,0&tags=in:demo&order=desc:releaseDate&countryCode=IN&currencyCode=INR',
+    'https://catalog.gog.com/v1/catalog?limit=48&page=1&price=between:0,0&tags=in:demo&order=desc:bestselling&countryCode=IN&currencyCode=INR',
+    'https://catalog.gog.com/v1/catalog?limit=48&page=2&price=between:0,0&tags=in:demo&order=desc:bestselling&countryCode=IN&currencyCode=INR',
+    'https://catalog.gog.com/v1/catalog?limit=48&page=1&price=between:0,0&tags=in:demo&order=desc:releaseDate&countryCode=IN&currencyCode=INR',
+    'https://catalog.gog.com/v1/catalog?limit=48&page=2&price=between:0,0&tags=in:demo&order=desc:releaseDate&countryCode=IN&currencyCode=INR',
   ];
   let gogDemoCount = 0;
   for (const demoUrl of gogDemoEndpoints) {
