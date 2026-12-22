@@ -19,6 +19,11 @@ export interface GameDealItem {
   thumbnail: string | null;
   worthOriginal: string | null;
   worthInr: number;
+  priceInr?: number;
+  reviewCount?: number;
+  reviewPercent?: number | null;
+  reviewLabel?: string | null;
+  releaseDate?: string | null;
   expiresAt: string | null;
   source: string;
   steamAppId: number | null;

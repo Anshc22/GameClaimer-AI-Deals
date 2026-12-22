@@ -202,6 +202,28 @@ async function batchFetchSteamStoreItems(appIds, dataRequest) {
   return results;
 }
 
+function extractSteamReviewMeta(primary, fallback) {
+  const r1 = primary?.reviews?.summary_filtered;
+  const r2 = fallback?.reviews?.summary_filtered;
+  // Prefer whichever has more reviews (typically the full parent game for released games, or the demo itself for upcoming games)
+  const chosen =
+    (r1?.review_count || 0) >= (r2?.review_count || 0) ? r1 : r2;
+  if (!chosen || !chosen.review_count) {
+    return { reviewCount: 0, reviewPercent: null, reviewLabel: null };
+  }
+  return {
+    reviewCount: Number(chosen.review_count) || 0,
+    reviewPercent: Number.isFinite(Number(chosen.percent_positive)) ? Number(chosen.percent_positive) : null,
+    reviewLabel: chosen.review_score_label || null,
+  };
+}
+
+function unixSecToIsoDate(sec) {
+  const n = Number(sec);
+  if (!Number.isFinite(n) || n <= 0) return null;
+  return new Date(n * 1000).toISOString().slice(0, 10);
+}
+
 async function fetchSteamFeaturedPaidDemos() {
   // Scan Popular/Trending (250), Top Rated (150), and Newest (150) Steam demos using batch IStoreBrowseService
   // (~23 total HTTP calls -> scans ~450-520 unique demos safely below Steam's ~150-200 req/5min limit)
@@ -253,6 +275,7 @@ async function fetchSteamFeaturedPaidDemos() {
     include_basic_info: true,
     include_assets: true,
     include_release: true,
+    include_reviews: true,
   });
 
   // Collect parent appIds to verify they are paid / upcoming non-free games
@@ -267,6 +290,7 @@ async function fetchSteamFeaturedPaidDemos() {
   const parentDetails = await batchFetchSteamStoreItems(parentIds, {
     include_basic_info: true,
     include_release: true,
+    include_reviews: true,
     include_all_purchase_options: true,
   });
   const parentById = new Map(parentDetails.map((p) => [Number(p.appid), p]));
@@ -288,6 +312,8 @@ async function fetchSteamFeaturedPaidDemos() {
     const parentPriceInr = parentPriceCents > 0 ? Math.round(parentPriceCents / 100) : 0;
     const parentGameName = parent?.name ? stripHtml(parent.name) : null;
     const demoTitle = stripHtml(String(d.name || cand.name)).trim();
+    const reviewMeta = extractSteamReviewMeta(d, parent);
+    const releaseDate = unixSecToIsoDate(d?.release?.steam_release_date || parent?.release?.steam_release_date);
 
     items.push({
       id: `steam-demo-${demoAppId}`,
@@ -301,6 +327,11 @@ async function fetchSteamFeaturedPaidDemos() {
           ? `Paid game ₹${parentPriceInr.toLocaleString('en-IN')}`
           : 'Paid / Upcoming Game Demo',
       worthInr: 0,
+      priceInr: parentPriceInr,
+      reviewCount: reviewMeta.reviewCount,
+      reviewPercent: reviewMeta.reviewPercent,
+      reviewLabel: reviewMeta.reviewLabel,
+      releaseDate,
       expiresAt: null,
       source: parentGameName ? `Steam ${cand.feedLabel} Demo (${parentGameName})` : `Steam ${cand.feedLabel} Demo`,
       steamAppId: demoAppId,
@@ -356,6 +387,7 @@ async function fetchSteamWishlistDemos() {
           include_basic_info: true,
           include_assets: true,
           include_release: true,
+          include_reviews: true,
           include_all_purchase_options: true,
         },
       });
@@ -383,6 +415,8 @@ async function fetchSteamWishlistDemos() {
           const gameTitle = stripHtml(String(game.name || `App ${game.appid}`)).trim();
           const priceCents = Number(game?.best_purchase_option?.final_price_in_cents || 0);
           const parentPriceInr = priceCents > 0 ? Math.round(priceCents / 100) : 0;
+          const reviewMeta = extractSteamReviewMeta(game, null);
+          const releaseDate = unixSecToIsoDate(game?.release?.steam_release_date);
 
           items.push({
             id: `steam-wishlist-demo-${demoAppId}`,
@@ -396,6 +430,11 @@ async function fetchSteamWishlistDemos() {
                 ? `Wishlist game ₹${parentPriceInr.toLocaleString('en-IN')}`
                 : 'Wishlist Game Demo',
             worthInr: 0,
+            priceInr: parentPriceInr,
+            reviewCount: reviewMeta.reviewCount,
+            reviewPercent: reviewMeta.reviewPercent,
+            reviewLabel: reviewMeta.reviewLabel,
+            releaseDate,
             expiresAt: null,
             source: isStandalone ? 'Steam Wishlist Standalone Demo' : 'Steam Wishlist Sidebar Demo',
             steamAppId: demoAppId,
@@ -557,6 +596,9 @@ async function fetchGogGiveawayAndFreebies() {
         const title = stripHtml(String(prod.title || '')).trim();
         if (!title || isWeekendOrTimedTrial(title)) continue;
         gogDemoCount += 1;
+        const gogRating = Number(prod.reviewsRating || 0);
+        const gogPercent = gogRating > 0 ? Math.min(100, Math.round(gogRating * 2)) : null;
+        const gogRelease = prod.releaseDate ? String(prod.releaseDate).replace(/\./g, '-').slice(0, 10) : null;
         items.push({
           id: `gog-demo-${prod.id}`,
           store: 'gog',
@@ -566,6 +608,11 @@ async function fetchGogGiveawayAndFreebies() {
           thumbnail: prod.coverHorizontal || prod.coverVertical || null,
           worthOriginal: 'GOG Free Demo',
           worthInr: 0,
+          priceInr: 0,
+          reviewCount: gogRating > 0 ? 1 : 0,
+          reviewPercent: gogPercent,
+          reviewLabel: gogRating > 0 ? `GOG ${(gogRating / 10).toFixed(1)}/5` : null,
+          releaseDate: gogRelease,
           expiresAt: null,
           source: 'GOG Demo Catalog',
           steamAppId: null,

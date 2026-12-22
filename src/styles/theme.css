@@ -970,6 +970,25 @@ select {
   gap: 4px;
 }
 
+.review-meta-row {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  flex-wrap: wrap;
+  font-size: 0.76rem;
+  color: var(--ink-secondary);
+}
+
+.star-icon {
+  color: #d97706;
+  fill: #fbbf24;
+  flex-shrink: 0;
+}
+
+.review-count {
+  color: var(--ink-muted);
+}
+
 .status-row {
   display: flex;
   flex-direction: column;

@@ -1,5 +1,5 @@
 import { useMemo, useState } from 'react';
-import { ArrowUpRight, Check, CheckCircle2, Clock, Gamepad2, RotateCcw, Search } from 'lucide-react';
+import { ArrowUpRight, Check, CheckCircle2, Clock, Gamepad2, RotateCcw, Search, Star } from 'lucide-react';
 import type { GameCategory, GameDealItem, GameStore, GamesFeedPayload } from '../types/data';
 import {
   categoryLabel,
@@ -63,13 +63,25 @@ const GameThumbnail = ({ item, eager }: GameThumbnailProps) => {
 type StoreFilter = 'all' | GameStore;
 type CategoryFilter = 'all' | GameCategory;
 type StatusFilter = 'all' | 'auto_claimable' | 'manual_only' | 'claimed';
+type GameSortMode =
+  | 'recommended'
+  | 'reviews_desc'
+  | 'rating_desc'
+  | 'price_desc'
+  | 'price_asc'
+  | 'newest'
+  | 'expiring_soon'
+  | 'title_asc';
 
 const PAGE_SIZE = 24;
+
+const getGamePrice = (item: GameDealItem): number => item.priceInr || item.worthInr || 0;
 
 export const FreeGamesTab = ({ games, onMarkClaimed, onUnmarkClaimed }: FreeGamesTabProps) => {
   const [storeFilter, setStoreFilter] = useState<StoreFilter>('all');
   const [categoryFilter, setCategoryFilter] = useState<CategoryFilter>('all');
   const [statusFilter, setStatusFilter] = useState<StatusFilter>('all');
+  const [sortMode, setSortMode] = useState<GameSortMode>('recommended');
   const [query, setQuery] = useState<string>('');
   const [visibleCount, setVisibleCount] = useState<number>(PAGE_SIZE);
   const [claimingId, setClaimingId] = useState<string | null>(null);
@@ -113,11 +125,46 @@ export const FreeGamesTab = ({ games, onMarkClaimed, onUnmarkClaimed }: FreeGame
         return `${item.title} ${item.store} ${item.source} ${item.statusNote}`.toLowerCase().includes(q);
       })
       .sort((a, b) => {
+        if (sortMode === 'reviews_desc') {
+          const diff = (b.reviewCount || 0) - (a.reviewCount || 0);
+          if (diff !== 0) return diff;
+          return (b.reviewPercent || 0) - (a.reviewPercent || 0);
+        }
+        if (sortMode === 'rating_desc') {
+          const diff = (b.reviewPercent ?? -1) - (a.reviewPercent ?? -1);
+          if (diff !== 0) return diff;
+          return (b.reviewCount || 0) - (a.reviewCount || 0);
+        }
+        if (sortMode === 'price_desc') {
+          const diff = getGamePrice(b) - getGamePrice(a);
+          if (diff !== 0) return diff;
+          return (b.reviewCount || 0) - (a.reviewCount || 0);
+        }
+        if (sortMode === 'price_asc') {
+          const pa = getGamePrice(a);
+          const pb = getGamePrice(b);
+          if (pa === 0 && pb > 0) return 1;
+          if (pb === 0 && pa > 0) return -1;
+          return pa - pb;
+        }
+        if (sortMode === 'newest') {
+          const da = a.releaseDate ? Date.parse(a.releaseDate) : 0;
+          const db = b.releaseDate ? Date.parse(b.releaseDate) : 0;
+          return db - da;
+        }
+        if (sortMode === 'expiring_soon') {
+          const ea = a.expiresAt ? Date.parse(a.expiresAt) : Number.MAX_SAFE_INTEGER;
+          const eb = b.expiresAt ? Date.parse(b.expiresAt) : Number.MAX_SAFE_INTEGER;
+          return ea - eb;
+        }
+        if (sortMode === 'title_asc') {
+          return decodeHtmlEntities(a.title).localeCompare(decodeHtmlEntities(b.title));
+        }
         const sDiff = statusRank[a.claimStatus] - statusRank[b.claimStatus];
         if (sDiff !== 0) return sDiff;
         return catRank[a.category] - catRank[b.category];
       });
-  }, [games.items, storeFilter, categoryFilter, statusFilter, query]);
+  }, [games.items, storeFilter, categoryFilter, statusFilter, sortMode, query]);
 
   const displayedItems = useMemo(
     () => filteredItems.slice(0, visibleCount),
@@ -276,6 +323,27 @@ export const FreeGamesTab = ({ games, onMarkClaimed, onUnmarkClaimed }: FreeGame
               Paid Demos ({games.summary.featuredDemos})
             </button>
           </div>
+
+          <label className="sort-field">
+            <span>Sort</span>
+            <select
+              value={sortMode}
+              onChange={(e) => {
+                setSortMode(e.target.value as GameSortMode);
+                setVisibleCount(PAGE_SIZE);
+              }}
+              aria-label="Sort games and demos"
+            >
+              <option value="recommended">Recommended</option>
+              <option value="reviews_desc">Most Reviews</option>
+              <option value="rating_desc">Highest Rated (%)</option>
+              <option value="price_desc">Game Price: High &rarr; Low</option>
+              <option value="price_asc">Game Price: Low &rarr; High</option>
+              <option value="newest">Newest Released</option>
+              <option value="expiring_soon">Expiring Soonest</option>
+              <option value="title_asc">Title: A &rarr; Z</option>
+            </select>
+          </label>
         </div>
       </div>
 
@@ -322,15 +390,28 @@ export const FreeGamesTab = ({ games, onMarkClaimed, onUnmarkClaimed }: FreeGame
                   <h3 className="game-title">{decodeHtmlEntities(item.title)}</h3>
                   <div className="game-meta-row mono">
                     <span>
-                      {item.worthInr > 0
-                        ? `Worth ${formatInr(item.worthInr)}`
+                      {getGamePrice(item) > 0
+                        ? `${item.category === 'full_game' || item.category === 'dlc' ? 'Worth' : 'Game'} ${formatInr(getGamePrice(item))}`
                         : item.worthOriginal || 'Free to keep'}
                     </span>
                     <span className="dot-sep">&bull;</span>
                     <span>
-                      <Clock size={12} /> {formatCountdown(item.expiresAt)}
+                      <Clock size={12} /> {item.expiresAt ? formatCountdown(item.expiresAt) : item.releaseDate || 'Limited window'}
                     </span>
                   </div>
+
+                  {(item.reviewPercent !== null && item.reviewPercent !== undefined) || (item.reviewCount && item.reviewCount > 0) ? (
+                    <div className="review-meta-row mono">
+                      <Star size={12} className="star-icon" />
+                      {item.reviewPercent !== null && item.reviewPercent !== undefined && (
+                        <strong>{item.reviewPercent}%</strong>
+                      )}
+                      {item.reviewLabel && <span>{item.reviewLabel}</span>}
+                      {item.reviewCount && item.reviewCount > 1 && (
+                        <span className="review-count">({item.reviewCount.toLocaleString('en-IN')} reviews)</span>
+                      )}
+                    </div>
+                  ) : null}
 
                   <div className="status-row">
                     <span
