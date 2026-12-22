@@ -7,7 +7,7 @@ const DEFAULT_CONFIG = {
   dashboardUrl: 'https://anshc22.github.io/GameClaimer-AI-Deals',
   syncServerUrl: 'http://127.0.0.1:4179',
   syncToken: 'local-dev-token',
-  maxFeaturedDemosPerDay: 8,
+  maxFeaturedDemosPerDay: 20,
   autoClaimEnabled: true,
 };
 

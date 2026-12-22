@@ -28,7 +28,7 @@ jobs:
       - name: Run Steam/GOG + India AI monitors and send alerts
         env:
           STEAM_ID: ${{ secrets.STEAM_ID }}
-          MAX_FEATURED_DEMOS_PER_DAY: ${{ secrets.MAX_FEATURED_DEMOS_PER_DAY || '8' }}
+          MAX_FEATURED_DEMOS_PER_DAY: ${{ secrets.MAX_FEATURED_DEMOS_PER_DAY || '20' }}
           ALERT_EMAIL_TO: ${{ secrets.ALERT_EMAIL_TO }}
           SMTP_HOST: ${{ secrets.SMTP_HOST || 'smtp.gmail.com' }}
           SMTP_PORT: ${{ secrets.SMTP_PORT || '465' }}
