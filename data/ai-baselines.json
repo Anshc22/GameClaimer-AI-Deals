@@ -271,6 +271,47 @@
       "matchKeywords": ["grok ultra", "xai ultra"]
     },
     {
+      "id": "google-ai-plus",
+      "company": "Google",
+      "product": "Google AI",
+      "plan": "AI Plus (India + Google One)",
+      "category": "general_ai",
+      "regularPriceInr": 399,
+      "gstMode": "inclusive",
+      "billingCycle": "monthly",
+      "pricingUrl": "https://one.google.com/about/google-ai-plans/",
+      "blogUrl": "https://blog.google/rss/",
+      "matchKeywords": ["google ai plus", "gemini plus india", "google one ai", "₹199", "jio gemini"]
+    },
+    {
+      "id": "google-ai-pro",
+      "company": "Google",
+      "product": "Google AI",
+      "plan": "AI Pro (Gemini Pro + Storage)",
+      "category": "coding_ai",
+      "regularPriceInr": 1950,
+      "regularPriceUsd": 20,
+      "gstMode": "inclusive",
+      "billingCycle": "monthly",
+      "pricingUrl": "https://one.google.com/about/google-ai-plans/",
+      "blogUrl": "https://blog.google/rss/",
+      "matchKeywords": ["google ai pro", "gemini ai pro", "google one ai pro", "jio gemini", "student gemini"]
+    },
+    {
+      "id": "google-ai-ultra",
+      "company": "Google",
+      "product": "Google AI",
+      "plan": "AI Ultra (Max Limits + 30TB + YT)",
+      "category": "coding_ai",
+      "regularPriceInr": 24500,
+      "regularPriceUsd": 250,
+      "gstMode": "inclusive",
+      "billingCycle": "monthly",
+      "pricingUrl": "https://one.google.com/about/google-ai-plans/",
+      "blogUrl": "https://blog.google/rss/",
+      "matchKeywords": ["google ai ultra", "gemini ultra", "google one ai ultra"]
+    },
+    {
       "id": "windsurf-pro",
       "company": "Codeium",
       "product": "Windsurf",
@@ -293,7 +334,7 @@
     },
     {
       "name": "Reddit r/IndiaTech",
-      "url": "https://www.reddit.com/r/IndiaTech/search.rss?q=ChatGPT+OR+Claude+OR+Cursor+OR+Grok+OR+Meta+AI+offer+OR+free+OR+discount&restrict_sr=1&sort=new",
+      "url": "https://www.reddit.com/r/IndiaTech/search.rss?q=ChatGPT+OR+Claude+OR+Cursor+OR+Grok+OR+Gemini+OR+Google+AI+OR+Meta+AI+offer+OR+free+OR+discount&restrict_sr=1&sort=new",
       "region": "India"
     },
     {

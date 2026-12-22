@@ -132,6 +132,16 @@ export const AiPlatformBadge = ({ company, product }: AiPlatformBadgeProps) => {
     );
   }
 
+  if (key.includes('google') || key.includes('gemini')) {
+    return (
+      <span className="platform-badge platform-google" title={product} aria-hidden="true">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+          <path d="M12 2.5c.8 5.2 4.3 8.7 9.5 9.5-5.2.8-8.7 4.3-9.5 9.5-.8-5.2-4.3-8.7-9.5-9.5 5.2-.8 8.7-4.3 9.5-9.5Z" />
+        </svg>
+      </span>
+    );
+  }
+
   // Windsurf / Codeium & fallback
   return (
     <span className="platform-badge platform-windsurf" title={product} aria-hidden="true">

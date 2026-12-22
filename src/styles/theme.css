@@ -437,6 +437,10 @@ select {
   background: #0f172a;
 }
 
+.platform-google {
+  background: linear-gradient(135deg, #2563eb 0%, #4f46e5 55%, #06b6d4 100%);
+}
+
 /* === AI Price Filter Bar === */
 .price-filter-bar {
   display: flex;

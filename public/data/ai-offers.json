@@ -1,13 +1,13 @@
 {
-  "checkedAt": "2026-12-22T04:32:48.089Z",
+  "checkedAt": "2026-12-22T04:49:54.762Z",
   "region": "India",
   "currency": "INR",
   "summary": {
-    "totalPlans": 20,
+    "totalPlans": 23,
     "activeOffers": 3,
     "verifiedOfficial": 3,
     "communityReported": 0,
-    "officialPagesReachable": 18
+    "officialPagesReachable": 21
   },
   "feeds": [
     {
@@ -16,17 +16,17 @@
       "note": "HTTP 403"
     },
     {
-      "name": "Reddit r/ClaudeAI",
-      "ok": false,
-      "note": "HTTP 429"
-    },
-    {
-      "name": "Reddit r/IndiaTech",
+      "name": "Reddit r/ChatGPT",
       "ok": false,
       "note": "HTTP 404"
     },
     {
-      "name": "Reddit r/ChatGPT",
+      "name": "Reddit r/IndiaTech",
+      "ok": false,
+      "note": "HTTP 429"
+    },
+    {
+      "name": "Reddit r/ClaudeAI",
       "ok": false,
       "note": "HTTP 429"
     },
@@ -67,7 +67,7 @@
       "officialCheckNote": "Live checked",
       "communitySignalsCount": 0,
       "communityDeals": [],
-      "checkedAt": "2026-12-22T04:32:48.089Z"
+      "checkedAt": "2026-12-22T04:49:54.762Z"
     },
     {
       "id": "openai-chatgpt-plus",
@@ -99,7 +99,7 @@
       "officialCheckNote": "Live checked",
       "communitySignalsCount": 0,
       "communityDeals": [],
-      "checkedAt": "2026-12-22T04:32:48.089Z"
+      "checkedAt": "2026-12-22T04:49:54.762Z"
     },
     {
       "id": "openai-chatgpt-pro",
@@ -131,7 +131,7 @@
       "officialCheckNote": "Live checked",
       "communitySignalsCount": 0,
       "communityDeals": [],
-      "checkedAt": "2026-12-22T04:32:48.089Z"
+      "checkedAt": "2026-12-22T04:49:54.762Z"
     },
     {
       "id": "openai-codex",
@@ -163,7 +163,7 @@
       "officialCheckNote": "Live checked",
       "communitySignalsCount": 0,
       "communityDeals": [],
-      "checkedAt": "2026-12-22T04:32:48.089Z"
+      "checkedAt": "2026-12-22T04:49:54.762Z"
     },
     {
       "id": "anthropic-claude-pro",
@@ -195,7 +195,7 @@
       "officialCheckNote": "Live checked",
       "communitySignalsCount": 0,
       "communityDeals": [],
-      "checkedAt": "2026-12-22T04:32:48.089Z"
+      "checkedAt": "2026-12-22T04:49:54.762Z"
     },
     {
       "id": "anthropic-claude-max",
@@ -227,7 +227,7 @@
       "officialCheckNote": "Live checked",
       "communitySignalsCount": 0,
       "communityDeals": [],
-      "checkedAt": "2026-12-22T04:32:48.089Z"
+      "checkedAt": "2026-12-22T04:49:54.762Z"
     },
     {
       "id": "anthropic-claude-ultra",
@@ -259,7 +259,7 @@
       "officialCheckNote": "Live checked",
       "communitySignalsCount": 0,
       "communityDeals": [],
-      "checkedAt": "2026-12-22T04:32:48.089Z"
+      "checkedAt": "2026-12-22T04:49:54.762Z"
     },
     {
       "id": "meta-one-core",
@@ -291,7 +291,7 @@
       "officialCheckNote": "HTTP 403 (anti-bot or region wall)",
       "communitySignalsCount": 0,
       "communityDeals": [],
-      "checkedAt": "2026-12-22T04:32:48.089Z"
+      "checkedAt": "2026-12-22T04:49:54.762Z"
     },
     {
       "id": "meta-one-premium",
@@ -323,7 +323,7 @@
       "officialCheckNote": "HTTP 403 (anti-bot or region wall)",
       "communitySignalsCount": 0,
       "communityDeals": [],
-      "checkedAt": "2026-12-22T04:32:48.089Z"
+      "checkedAt": "2026-12-22T04:49:54.762Z"
     },
     {
       "id": "cursor-pro",
@@ -355,7 +355,7 @@
       "officialCheckNote": "Live checked",
       "communitySignalsCount": 0,
       "communityDeals": [],
-      "checkedAt": "2026-12-22T04:32:48.089Z"
+      "checkedAt": "2026-12-22T04:49:54.762Z"
     },
     {
       "id": "cursor-pro-plus",
@@ -387,7 +387,7 @@
       "officialCheckNote": "Live checked",
       "communitySignalsCount": 0,
       "communityDeals": [],
-      "checkedAt": "2026-12-22T04:32:48.089Z"
+      "checkedAt": "2026-12-22T04:49:54.762Z"
     },
     {
       "id": "cursor-ultra",
@@ -419,7 +419,7 @@
       "officialCheckNote": "Live checked",
       "communitySignalsCount": 0,
       "communityDeals": [],
-      "checkedAt": "2026-12-22T04:32:48.089Z"
+      "checkedAt": "2026-12-22T04:49:54.762Z"
     },
     {
       "id": "github-copilot-pro",
@@ -451,7 +451,7 @@
       "officialCheckNote": "Live checked",
       "communitySignalsCount": 0,
       "communityDeals": [],
-      "checkedAt": "2026-12-22T04:32:48.089Z"
+      "checkedAt": "2026-12-22T04:49:54.762Z"
     },
     {
       "id": "github-copilot-pro-plus",
@@ -483,7 +483,7 @@
       "officialCheckNote": "Live checked",
       "communitySignalsCount": 0,
       "communityDeals": [],
-      "checkedAt": "2026-12-22T04:32:48.089Z"
+      "checkedAt": "2026-12-22T04:49:54.762Z"
     },
     {
       "id": "github-copilot-max",
@@ -515,7 +515,7 @@
       "officialCheckNote": "Live checked",
       "communitySignalsCount": 0,
       "communityDeals": [],
-      "checkedAt": "2026-12-22T04:32:48.089Z"
+      "checkedAt": "2026-12-22T04:49:54.762Z"
     },
     {
       "id": "xai-grok-plus",
@@ -547,7 +547,7 @@
       "officialCheckNote": "Live checked",
       "communitySignalsCount": 0,
       "communityDeals": [],
-      "checkedAt": "2026-12-22T04:32:48.089Z"
+      "checkedAt": "2026-12-22T04:49:54.762Z"
     },
     {
       "id": "xai-grok-premium",
@@ -579,7 +579,7 @@
       "officialCheckNote": "Live checked",
       "communitySignalsCount": 0,
       "communityDeals": [],
-      "checkedAt": "2026-12-22T04:32:48.089Z"
+      "checkedAt": "2026-12-22T04:49:54.762Z"
     },
     {
       "id": "xai-grok-super",
@@ -611,7 +611,7 @@
       "officialCheckNote": "Live checked",
       "communitySignalsCount": 0,
       "communityDeals": [],
-      "checkedAt": "2026-12-22T04:32:48.089Z"
+      "checkedAt": "2026-12-22T04:49:54.762Z"
     },
     {
       "id": "xai-grok-ultra",
@@ -643,7 +643,103 @@
       "officialCheckNote": "Live checked",
       "communitySignalsCount": 0,
       "communityDeals": [],
-      "checkedAt": "2026-12-22T04:32:48.089Z"
+      "checkedAt": "2026-12-22T04:49:54.762Z"
+    },
+    {
+      "id": "google-ai-plus",
+      "company": "Google",
+      "product": "Google AI",
+      "plan": "AI Plus (India + Google One)",
+      "category": "general_ai",
+      "region": "India",
+      "regularPriceInr": 399,
+      "regularPriceUsd": null,
+      "annualNote": null,
+      "gstMode": "inclusive",
+      "gstRatePercent": 18,
+      "basePriceInr": 338,
+      "gstAmountInr": 61,
+      "totalPayableInr": 399,
+      "billingCycle": "monthly",
+      "pricingUrl": "https://one.google.com/about/google-ai-plans/",
+      "hasActiveOffer": false,
+      "offerType": "none",
+      "trustLevel": "none",
+      "offerHeadline": "Regular India price — no special offer detected",
+      "offerPriceInr": null,
+      "savingsPercent": null,
+      "eligibility": "Standard plan",
+      "sourceName": "Official Pricing",
+      "sourceUrl": "https://one.google.com/about/google-ai-plans/",
+      "officialCheckOk": true,
+      "officialCheckNote": "Live checked",
+      "communitySignalsCount": 0,
+      "communityDeals": [],
+      "checkedAt": "2026-12-22T04:49:54.762Z"
+    },
+    {
+      "id": "google-ai-pro",
+      "company": "Google",
+      "product": "Google AI",
+      "plan": "AI Pro (Gemini Pro + Storage)",
+      "category": "coding_ai",
+      "region": "India",
+      "regularPriceInr": 1950,
+      "regularPriceUsd": 20,
+      "annualNote": null,
+      "gstMode": "inclusive",
+      "gstRatePercent": 18,
+      "basePriceInr": 1653,
+      "gstAmountInr": 297,
+      "totalPayableInr": 1950,
+      "billingCycle": "monthly",
+      "pricingUrl": "https://one.google.com/about/google-ai-plans/",
+      "hasActiveOffer": false,
+      "offerType": "none",
+      "trustLevel": "none",
+      "offerHeadline": "Regular India price — no special offer detected",
+      "offerPriceInr": null,
+      "savingsPercent": null,
+      "eligibility": "Standard plan",
+      "sourceName": "Official Pricing",
+      "sourceUrl": "https://one.google.com/about/google-ai-plans/",
+      "officialCheckOk": true,
+      "officialCheckNote": "Live checked",
+      "communitySignalsCount": 0,
+      "communityDeals": [],
+      "checkedAt": "2026-12-22T04:49:54.762Z"
+    },
+    {
+      "id": "google-ai-ultra",
+      "company": "Google",
+      "product": "Google AI",
+      "plan": "AI Ultra (Max Limits + 30TB + YT)",
+      "category": "coding_ai",
+      "region": "India",
+      "regularPriceInr": 24500,
+      "regularPriceUsd": 250,
+      "annualNote": null,
+      "gstMode": "inclusive",
+      "gstRatePercent": 18,
+      "basePriceInr": 20763,
+      "gstAmountInr": 3737,
+      "totalPayableInr": 24500,
+      "billingCycle": "monthly",
+      "pricingUrl": "https://one.google.com/about/google-ai-plans/",
+      "hasActiveOffer": false,
+      "offerType": "none",
+      "trustLevel": "none",
+      "offerHeadline": "Regular India price — no special offer detected",
+      "offerPriceInr": null,
+      "savingsPercent": null,
+      "eligibility": "Standard plan",
+      "sourceName": "Official Pricing",
+      "sourceUrl": "https://one.google.com/about/google-ai-plans/",
+      "officialCheckOk": true,
+      "officialCheckNote": "Live checked",
+      "communitySignalsCount": 0,
+      "communityDeals": [],
+      "checkedAt": "2026-12-22T04:49:54.762Z"
     },
     {
       "id": "windsurf-pro",
@@ -675,7 +771,7 @@
       "officialCheckNote": "Live checked",
       "communitySignalsCount": 0,
       "communityDeals": [],
-      "checkedAt": "2026-12-22T04:32:48.089Z"
+      "checkedAt": "2026-12-22T04:49:54.762Z"
     }
   ]
 }

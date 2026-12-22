@@ -95,8 +95,8 @@ export const AiOffersTab = ({ aiOffers, offerHistory }: AiOffersTabProps) => {
         <div>
           <h2 className="section-heading">India AI Subscriptions &amp; Live Offers</h2>
           <p className="section-subcopy">
-            Tracking ChatGPT, Claude, Grok, Meta AI, Cursor, GitHub Copilot, Codex &amp; Windsurf in INR (with 18% GST
-            breakdown) &middot; Last checked <span className="mono">{formatRelativeTime(aiOffers.checkedAt)}</span>
+            Tracking ChatGPT, Claude, Google AI, Grok, Meta AI, Cursor, GitHub Copilot, Codex &amp; Windsurf in INR
+            (with 18% GST breakdown) &middot; Last checked <span className="mono">{formatRelativeTime(aiOffers.checkedAt)}</span>
           </p>
         </div>
 
