@@ -175,95 +175,129 @@ async function fetchSteamSpecials100Off() {
 }
 
 async function fetchSteamFeaturedPaidDemos() {
-  // Fetch trending/new demos on Steam, keep only demos linked to a paid full game
-  const url = 'https://store.steampowered.com/search/results/?query=&category1=10&sort_by=Released_DESC&cc=in&l=english&json=1&count=24';
-  try {
-    const res = await fetchWithTimeout(url, {}, 12000);
-    if (!res.ok) return { items: [], sourceOk: false, note: `HTTP ${res.status}` };
-    const data = await res.json();
-    const rawItems = Array.isArray(data?.items) ? data.items : [];
-    const items = [];
+  // Fetch BOTH newest demos AND trending/popular demos on Steam, keeping only demos linked to paid/upcoming games
+  const endpoints = [
+    {
+      label: 'Newest',
+      url: 'https://store.steampowered.com/search/results/?query=&category1=10&sort_by=Released_DESC&cc=in&l=english&json=1&count=24',
+    },
+    {
+      label: 'Trending',
+      url: 'https://store.steampowered.com/search/results/?query=&category1=10&cc=in&l=english&json=1&count=24',
+    },
+  ];
 
-    for (const raw of rawItems) {
-      if (items.length >= MAX_FEATURED_DEMOS + 4) break;
-      const name = stripHtml(String(raw.name || '')).trim();
-      const logo = raw.logo || '';
-      const appMatch = logo.match(/\/apps\/(\d+)\//i);
-      const demoAppId = appMatch ? Number(appMatch[1]) : null;
-      if (!name || !demoAppId) continue;
-      if (isWeekendOrTimedTrial(name)) continue;
+  const candidateIds = [];
+  const seenIds = new Set();
+  let anyOk = false;
 
-      let parentGameName = null;
-      let parentPriceInr = 0;
-      let isPaidParent = false;
-      let headerImage = `https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/${demoAppId}/header.jpg`;
+  for (const ep of endpoints) {
+    try {
+      const res = await fetchWithTimeout(ep.url, {}, 12000);
+      if (!res.ok) continue;
+      anyOk = true;
+      const data = await res.json();
+      const rawItems = Array.isArray(data?.items) ? data.items : [];
+      for (const raw of rawItems) {
+        const name = stripHtml(String(raw.name || '')).trim();
+        const logo = raw.logo || '';
+        const appMatch = logo.match(/\/apps\/(\d+)\//i);
+        const demoAppId = appMatch ? Number(appMatch[1]) : null;
+        if (!name || !demoAppId || seenIds.has(demoAppId)) continue;
+        if (isWeekendOrTimedTrial(name)) continue;
+        seenIds.add(demoAppId);
+        candidateIds.push({ demoAppId, name, feedLabel: ep.label });
+      }
+    } catch {
+      continue;
+    }
+  }
 
-      try {
-        const dRes = await fetchWithTimeout(
-          `https://store.steampowered.com/api/appdetails?appids=${demoAppId}&cc=in&l=english`,
-          {},
-          8000,
-        );
-        if (dRes.ok) {
-          const dJson = await dRes.json();
-          const detail = dJson?.[String(demoAppId)]?.data;
-          if (!detail || detail.type !== 'demo') continue;
-          headerImage = detail.header_image || headerImage;
-          const parentAppId = detail.fullgame?.appid ? Number(detail.fullgame.appid) : null;
-          parentGameName = detail.fullgame?.name || null;
+  if (!anyOk) {
+    return { items: [], sourceOk: false, note: 'Steam demo search endpoints unreachable' };
+  }
 
-          if (parentAppId) {
-            const pRes = await fetchWithTimeout(
-              `https://store.steampowered.com/api/appdetails?appids=${parentAppId}&cc=in&l=english`,
-              {},
-              8000,
-            );
-            if (pRes.ok) {
-              const pJson = await pRes.json();
-              const pDetail = pJson?.[String(parentAppId)]?.data;
-              if (pDetail) {
-                if (pDetail.price_overview && pDetail.price_overview.initial > 0) {
-                  isPaidParent = true;
-                  parentPriceInr = Math.round(pDetail.price_overview.initial / 100);
-                } else if (!pDetail.is_free) {
-                  // Upcoming paid game with demo available
-                  isPaidParent = true;
-                }
+  const items = [];
+  const targetLimit = MAX_FEATURED_DEMOS + 8;
+
+  for (const cand of candidateIds) {
+    if (items.length >= targetLimit) break;
+    const { demoAppId, name, feedLabel } = cand;
+
+    let parentGameName = null;
+    let parentPriceInr = 0;
+    let isPaidParent = false;
+    let headerImage = `https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/${demoAppId}/header.jpg`;
+
+    try {
+      const dRes = await fetchWithTimeout(
+        `https://store.steampowered.com/api/appdetails?appids=${demoAppId}&cc=in&l=english`,
+        {},
+        8000,
+      );
+      if (dRes.ok) {
+        const dJson = await dRes.json();
+        const detail = dJson?.[String(demoAppId)]?.data;
+        if (!detail || detail.type !== 'demo') continue;
+        headerImage = detail.header_image || headerImage;
+        const parentAppId = detail.fullgame?.appid ? Number(detail.fullgame.appid) : null;
+        parentGameName = detail.fullgame?.name ? stripHtml(detail.fullgame.name) : null;
+
+        if (parentAppId) {
+          const pRes = await fetchWithTimeout(
+            `https://store.steampowered.com/api/appdetails?appids=${parentAppId}&cc=in&l=english`,
+            {},
+            8000,
+          );
+          if (pRes.ok) {
+            const pJson = await pRes.json();
+            const pDetail = pJson?.[String(parentAppId)]?.data;
+            if (pDetail) {
+              if (pDetail.price_overview && pDetail.price_overview.initial > 0) {
+                isPaidParent = true;
+                parentPriceInr = Math.round(pDetail.price_overview.initial / 100);
+              } else if (!pDetail.is_free) {
+                isPaidParent = true;
               }
             }
           }
         }
-      } catch {
-        continue;
       }
-
-      if (!isPaidParent) continue;
-
-      items.push({
-        id: `steam-demo-${demoAppId}`,
-        store: 'steam',
-        title: name,
-        category: 'featured_demo',
-        storeUrl: `https://store.steampowered.com/app/${demoAppId}/`,
-        thumbnail: headerImage,
-        worthOriginal: parentPriceInr > 0 ? `Paid game ₹${parentPriceInr.toLocaleString('en-IN')}` : 'Paid / Upcoming Game Demo',
-        worthInr: 0,
-        expiresAt: null,
-        source: parentGameName ? `Steam Demo (${parentGameName})` : 'Steam Featured Demo',
-        steamAppId: demoAppId,
-        steamSubId: null,
-        gogSlug: null,
-        requiresBaseGame: false,
-        claimStatus: 'queued_for_laptop',
-        statusNote: 'Paid-game demo queued (within daily cap)',
-        detectedAt: new Date().toISOString(),
-      });
+    } catch {
+      continue;
     }
 
-    return { items, sourceOk: true, note: `${items.length} paid-game demos` };
-  } catch (err) {
-    return { items: [], sourceOk: false, note: err.message };
+    if (!isPaidParent) continue;
+
+    items.push({
+      id: `steam-demo-${demoAppId}`,
+      store: 'steam',
+      title: name,
+      category: 'featured_demo',
+      storeUrl: `https://store.steampowered.com/app/${demoAppId}/`,
+      thumbnail: headerImage,
+      worthOriginal: parentPriceInr > 0 ? `Paid game ₹${parentPriceInr.toLocaleString('en-IN')}` : 'Paid / Upcoming Game Demo',
+      worthInr: 0,
+      expiresAt: null,
+      source: parentGameName ? `Steam ${feedLabel} Demo (${parentGameName})` : `Steam ${feedLabel} Demo`,
+      steamAppId: demoAppId,
+      steamSubId: null,
+      gogSlug: null,
+      requiresBaseGame: false,
+      claimStatus: 'queued_for_laptop',
+      statusNote: `Paid-game ${feedLabel.toLowerCase()} demo queued (within daily cap)`,
+      detectedAt: new Date().toISOString(),
+    });
   }
+
+  return { items, sourceOk: true, note: `${items.length} newest + trending paid-game demos` };
+}
+
+function buildSteamAssetUrl(assets, fallbackAppId) {
+  if (assets?.asset_url_format && assets?.header) {
+    return `https://shared.fastly.steamstatic.com/store_item_assets/${assets.asset_url_format.replace('${FILENAME}', assets.header)}`;
+  }
+  return `https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/${fallbackAppId}/header.jpg`;
 }
 
 async function fetchSteamWishlistDemos() {
@@ -275,52 +309,86 @@ async function fetchSteamWishlistDemos() {
     const res = await fetchWithTimeout(url, {}, 12000);
     if (!res.ok) return { items: [], sourceOk: false, note: `HTTP ${res.status} (ensure Steam wishlist is Public)` };
     const data = await res.json();
-    const wishlistEntries = Array.isArray(data?.response?.items) ? data.response.items.slice(0, 25) : [];
+    const allAppIds = Array.isArray(data?.response?.items)
+      ? data.response.items.map((entry) => Number(entry.appid)).filter((id) => Number.isFinite(id) && id > 0)
+      : [];
+
+    if (allAppIds.length === 0) {
+      return { items: [], sourceOk: true, note: '0 wishlist items returned (ensure Wishlist is Public)' };
+    }
+
+    // Batch-query Steam IStoreBrowseService in chunks of 50 so 388+ wishlist games scan in seconds
     const items = [];
-
-    for (const entry of wishlistEntries) {
-      const appId = entry.appid;
-      if (!appId) continue;
+    const CHUNK_SIZE = 50;
+    for (let i = 0; i < allAppIds.length; i += CHUNK_SIZE) {
+      const chunk = allAppIds.slice(i, i + CHUNK_SIZE);
+      const inputJson = JSON.stringify({
+        ids: chunk.map((appid) => ({ appid })),
+        context: { language: 'english', country_code: 'IN' },
+        data_request: {
+          include_basic_info: true,
+          include_assets: true,
+          include_release: true,
+          include_all_purchase_options: true,
+        },
+      });
       try {
-        const dRes = await fetchWithTimeout(
-          `https://store.steampowered.com/api/appdetails?appids=${appId}&cc=in&l=english`,
+        const batchRes = await fetchWithTimeout(
+          `https://api.steampowered.com/IStoreBrowseService/GetItems/v1/?input_json=${encodeURIComponent(inputJson)}`,
           {},
-          8000,
+          15000,
         );
-        if (!dRes.ok) continue;
-        const dJson = await dRes.json();
-        const detail = dJson?.[String(appId)]?.data;
-        if (!detail || !Array.isArray(detail.demos) || detail.demos.length === 0) continue;
+        if (!batchRes.ok) continue;
+        const batchJson = await batchRes.json();
+        const storeItems = Array.isArray(batchJson?.response?.store_items) ? batchJson.response.store_items : [];
 
-        const demo = detail.demos[0];
-        const demoAppId = Number(demo.appid);
-        const parentPriceInr = detail.price_overview ? Math.round(detail.price_overview.initial / 100) : 0;
+        for (const game of storeItems) {
+          const demoIds = [
+            ...(game?.related_items?.demo_appid || []),
+            ...(game?.related_items?.standalone_demo_appid || []),
+          ]
+            .map((id) => Number(id))
+            .filter((id) => Number.isFinite(id) && id > 0);
+          if (demoIds.length === 0) continue;
 
-        items.push({
-          id: `steam-wishlist-demo-${demoAppId}`,
-          store: 'steam',
-          title: `${detail.name} — Demo`,
-          category: 'wishlist_demo',
-          storeUrl: `https://store.steampowered.com/app/${demoAppId}/`,
-          thumbnail: detail.header_image || null,
-          worthOriginal: parentPriceInr > 0 ? `Wishlist game ₹${parentPriceInr.toLocaleString('en-IN')}` : 'Wishlist Game Demo',
-          worthInr: 0,
-          expiresAt: null,
-          source: 'Steam Wishlist Demo',
-          steamAppId: demoAppId,
-          steamSubId: null,
-          gogSlug: null,
-          requiresBaseGame: false,
-          claimStatus: 'queued_for_laptop',
-          statusNote: 'Wishlist match — uncapped priority demo',
-          detectedAt: new Date().toISOString(),
-        });
+          const demoAppId = demoIds[0];
+          const gameTitle = stripHtml(String(game.name || `App ${game.appid}`)).trim();
+          const priceCents = Number(game?.best_purchase_option?.final_price_in_cents || 0);
+          const parentPriceInr = priceCents > 0 ? Math.round(priceCents / 100) : 0;
+
+          items.push({
+            id: `steam-wishlist-demo-${demoAppId}`,
+            store: 'steam',
+            title: `${gameTitle} — Demo`,
+            category: 'wishlist_demo',
+            storeUrl: `https://store.steampowered.com/app/${demoAppId}/`,
+            thumbnail: buildSteamAssetUrl(game.assets, demoAppId),
+            worthOriginal:
+              parentPriceInr > 0
+                ? `Wishlist game ₹${parentPriceInr.toLocaleString('en-IN')}`
+                : 'Wishlist Game Demo',
+            worthInr: 0,
+            expiresAt: null,
+            source: 'Steam Wishlist Demo',
+            steamAppId: demoAppId,
+            steamSubId: null,
+            gogSlug: null,
+            requiresBaseGame: false,
+            claimStatus: 'queued_for_laptop',
+            statusNote: 'Wishlist match — uncapped priority demo',
+            detectedAt: new Date().toISOString(),
+          });
+        }
       } catch {
         continue;
       }
     }
 
-    return { items, sourceOk: true, note: `${items.length} wishlist demos` };
+    return {
+      items,
+      sourceOk: true,
+      note: `${items.length} demos found across all ${allAppIds.length} wishlist games`,
+    };
   } catch (err) {
     return { items: [], sourceOk: false, note: err.message };
   }
