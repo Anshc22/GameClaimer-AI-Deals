@@ -23,8 +23,8 @@
   },
   "permissions": ["alarms", "cookies", "notifications", "storage"],
   "host_permissions": [
-    "https://store.steampowered.com/*",
-    "https://www.gog.com/*",
+    "https://*.steampowered.com/*",
+    "https://*.gog.com/*",
     "https://www.gamerpower.com/*",
     "http://127.0.0.1:4179/*",
     "http://localhost:5178/*",

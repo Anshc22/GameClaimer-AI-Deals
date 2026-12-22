@@ -214,6 +214,20 @@ export async function runAiOffersCheck() {
       sourceUrl = top.url;
     }
 
+    const gstRatePercent = Number(baselines.gstRatePercent || 18);
+    const gstMode = plan.gstMode || 'inclusive';
+    const activeStickerInr = offerPriceInr ?? plan.regularPriceInr;
+    const basePriceInr =
+      gstMode === 'inclusive'
+        ? Math.round(activeStickerInr / (1 + gstRatePercent / 100))
+        : Math.round(activeStickerInr);
+    const gstAmountInr =
+      gstMode === 'inclusive'
+        ? Math.round(activeStickerInr - basePriceInr)
+        : Math.round((activeStickerInr * gstRatePercent) / 100);
+    const totalPayableInr =
+      gstMode === 'inclusive' ? Math.round(activeStickerInr) : Math.round(basePriceInr + gstAmountInr);
+
     return {
       id: plan.id,
       company: plan.company,
@@ -223,6 +237,12 @@ export async function runAiOffersCheck() {
       region: 'India',
       regularPriceInr: plan.regularPriceInr,
       regularPriceUsd: plan.regularPriceUsd || null,
+      annualNote: plan.annualNote || null,
+      gstMode,
+      gstRatePercent,
+      basePriceInr,
+      gstAmountInr,
+      totalPayableInr,
       billingCycle: plan.billingCycle,
       pricingUrl: plan.pricingUrl,
       hasActiveOffer,

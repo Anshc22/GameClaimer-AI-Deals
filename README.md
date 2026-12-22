@@ -20,7 +20,7 @@ npm run sync-server    # Optional: start local sync endpoint at http://127.0.0.1
 1. Copy `.env.example` to `.env`.
 2. **Email (Gmail App Password):** Create an App Password at Google Account → Security → App Passwords, then fill `SMTP_USER`, `SMTP_PASS`, and `ALERT_EMAIL_TO`.
 3. **WhatsApp (CallMeBot — free, no spare SIM):**
-   - Save `+34 644 71 98 13` in your phone contacts.
+   - Save `+34 644 97 54 14` in your phone contacts.
    - Send WhatsApp message: `I allow callmebot to send me messages`
    - Paste your phone (`+91...`) and returned API key into `CALLMEBOT_PHONE` and `CALLMEBOT_APIKEY`.
 4. Test both channels:

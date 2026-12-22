@@ -433,6 +433,10 @@ select {
   background: #0d9488;
 }
 
+.platform-grok {
+  background: #0f172a;
+}
+
 /* === AI Price Filter Bar === */
 .price-filter-bar {
   display: flex;
@@ -617,6 +621,33 @@ select {
 .usd-ref {
   font-size: 0.76rem;
   color: var(--ink-muted);
+  white-space: nowrap;
+}
+
+.tax-breakdown {
+  margin-top: 6px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
+  font-size: 0.74rem;
+  color: var(--ink-secondary);
+}
+
+.tax-mode-pill {
+  padding: 1px 6px;
+  border-radius: 4px;
+  background: var(--bg-subtle);
+  color: var(--ink-primary);
+  font-weight: 600;
+  font-size: 0.7rem;
+}
+
+.annual-note {
+  margin-top: 4px;
+  font-size: 0.76rem;
+  color: var(--accent-emerald);
+  font-weight: 600;
 }
 
 .offer-callout {

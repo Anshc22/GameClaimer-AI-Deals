@@ -30,11 +30,23 @@ function renderState(config, state) {
   demoCapInput.value = String(config.maxFeaturedDemosPerDay ?? 8);
 
   steamStatusEl.textContent =
-    state.steamConnected === true ? 'Connected' : state.steamConnected === false ? 'Login Needed' : 'Not checked';
+    state.steamConnected === true
+      ? state.steamUsername
+        ? `Connected (${state.steamUsername})`
+        : 'Connected'
+      : state.steamConnected === false
+        ? 'Login Needed'
+        : 'Not checked';
   steamStatusEl.className = `val ${state.steamConnected === true ? 'ok' : state.steamConnected === false ? 'warn' : ''}`;
 
   gogStatusEl.textContent =
-    state.gogConnected === true ? 'Connected' : state.gogConnected === false ? 'Login Needed' : 'Not checked';
+    state.gogConnected === true
+      ? state.gogUsername
+        ? `Connected (${state.gogUsername})`
+        : 'Connected'
+      : state.gogConnected === false
+        ? 'Login Needed'
+        : 'Not checked';
   gogStatusEl.className = `val ${state.gogConnected === true ? 'ok' : state.gogConnected === false ? 'warn' : ''}`;
 
   aiOffersCountEl.textContent = `${state.activeAiOffersCount ?? 0} active`;

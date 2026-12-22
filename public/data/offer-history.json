@@ -1,6 +1,36 @@
 {
-  "updatedAt": "2026-12-22T02:09:57.694Z",
+  "updatedAt": "2026-12-22T04:32:48.089Z",
   "entries": [
+    {
+      "id": "github-copilot-pro-plus-1797913969407",
+      "planId": "github-copilot-pro-plus",
+      "product": "GitHub Copilot",
+      "plan": "Pro+",
+      "regularPriceInr": 3354,
+      "offerPriceInr": null,
+      "savingsPercent": 30,
+      "offerType": "price_cut",
+      "trustLevel": "verified_official",
+      "headline": "30% off Copilot Fusion usage until Dec 31.",
+      "sourceName": "GitHub Official",
+      "sourceUrl": "https://github.com/features/copilot/plans",
+      "detectedAt": "2026-12-22T04:32:48.089Z"
+    },
+    {
+      "id": "github-copilot-max-1797913969407",
+      "planId": "github-copilot-max",
+      "product": "GitHub Copilot",
+      "plan": "Max",
+      "regularPriceInr": 8600,
+      "offerPriceInr": null,
+      "savingsPercent": 30,
+      "offerType": "price_cut",
+      "trustLevel": "verified_official",
+      "headline": "30% off Copilot Fusion usage until Dec 31.",
+      "sourceName": "GitHub Official",
+      "sourceUrl": "https://github.com/features/copilot/plans",
+      "detectedAt": "2026-12-22T04:32:48.089Z"
+    },
     {
       "id": "github-copilot-pro-1797783803708",
       "planId": "github-copilot-pro",

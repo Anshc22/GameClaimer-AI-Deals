@@ -132,32 +132,15 @@ async function fetchActiveFeed(config) {
 }
 
 async function getSteamSession() {
-  const loginCookie = await chrome.cookies.get({
-    url: 'https://store.steampowered.com',
-    name: 'steamLoginSecure',
-  });
-  const sessionCookie = await chrome.cookies.get({
-    url: 'https://store.steampowered.com',
-    name: 'sessionid',
-  });
-
-  if (!loginCookie?.value) {
-    return { loggedIn: false, sessionId: null, ownedApps: new Set(), ownedPackages: new Set() };
-  }
-
-  let sessionId = sessionCookie?.value || null;
-  if (!sessionId) {
-    // Visit lightweight endpoint so Steam sets sessionid cookie
-    await fetch('https://store.steampowered.com/dynamicstore/userdata/', { credentials: 'include' });
-    const refreshed = await chrome.cookies.get({
-      url: 'https://store.steampowered.com',
-      name: 'sessionid',
-    });
-    sessionId = refreshed?.value || null;
-  }
+  const cookies = await chrome.cookies.getAll({ domain: 'steampowered.com' });
+  const loginCookie = cookies.find((c) => c.name === 'steamLoginSecure' && c.value);
+  let sessionId = cookies.find((c) => c.name === 'sessionid' && c.value)?.value || null;
+  let username = null;
+  let accountId = 0;
 
   const ownedApps = new Set();
   const ownedPackages = new Set();
+
   try {
     const res = await fetch('https://store.steampowered.com/dynamicstore/userdata/', {
       credentials: 'include',
@@ -169,10 +152,37 @@ async function getSteamSession() {
       for (const id of data.rgOwnedPackages || []) ownedPackages.add(Number(id));
     }
   } catch {
-    // Best-effort owned list
+    // Continue to storefront HTML probe
   }
 
-  return { loggedIn: Boolean(sessionId), sessionId, ownedApps, ownedPackages };
+  // Fallback & username / sessionid verification directly from Steam Store HTML
+  try {
+    const pageRes = await fetch('https://store.steampowered.com/account/', {
+      credentials: 'include',
+      cache: 'no-store',
+    });
+    if (pageRes.ok) {
+      const html = await pageRes.text();
+      const accMatch = html.match(/g_AccountID\s*=\s*(\d+)/i);
+      if (accMatch) accountId = Number(accMatch[1]);
+      if (!sessionId) {
+        const sidMatch = html.match(/g_sessionID\s*=\s*["']([^"']+)["']/i);
+        if (sidMatch) sessionId = sidMatch[1];
+      }
+      const userMatch = html.match(/id="account_pulldown"[^>]*>([^<]+)</i);
+      if (userMatch) username = userMatch[1].trim();
+    }
+  } catch {
+    // Best-effort probe
+  }
+
+  if (!sessionId) {
+    const refreshed = await chrome.cookies.getAll({ domain: 'steampowered.com', name: 'sessionid' });
+    sessionId = refreshed.find((c) => c.value)?.value || null;
+  }
+
+  const loggedIn = Boolean(loginCookie?.value || accountId > 0 || username || ownedApps.size > 0);
+  return { loggedIn, sessionId, username, ownedApps, ownedPackages };
 }
 
 async function resolveSteamFreeSubId(item) {
@@ -272,18 +282,53 @@ async function claimSteamItem(item, steam) {
 }
 
 async function getGogSession() {
+  const ownedProducts = new Set();
+  let loggedIn = false;
+  let username = null;
+
   try {
     const res = await fetch('https://www.gog.com/userData.json', {
       credentials: 'include',
       cache: 'no-store',
     });
-    if (!res.ok) return { loggedIn: false, ownedProducts: new Set() };
-    const data = await res.json();
-    const ownedProducts = new Set((data.ownedGames || []).map((id) => String(id)));
-    return { loggedIn: Boolean(data.isLoggedIn), ownedProducts };
+    if (res.ok) {
+      const data = await res.json();
+      for (const id of data.ownedGames || []) ownedProducts.add(String(id));
+      if (data.username) username = String(data.username);
+      if (data.isLoggedIn === true || (data.userId && String(data.userId).trim() !== '') || username) {
+        loggedIn = true;
+      }
+    }
   } catch {
-    return { loggedIn: false, ownedProducts: new Set() };
+    // Try secondary GOG account endpoint
   }
+
+  if (!loggedIn) {
+    try {
+      const res = await fetch('https://menu.gog.com/v1/account/basic', {
+        credentials: 'include',
+        cache: 'no-store',
+      });
+      if (res.ok) {
+        const data = await res.json();
+        if (data.username) username = String(data.username);
+        if (data.isLoggedIn === true || data.userId || username) {
+          loggedIn = true;
+        }
+      }
+    } catch {
+      // Fallback to cookie check
+    }
+  }
+
+  if (!loggedIn) {
+    const cookies = await chrome.cookies.getAll({ domain: 'gog.com' });
+    if (cookies.some((c) => c.name === 'gog-al' && c.value)) {
+      loggedIn = true;
+    }
+  }
+
+  return { loggedIn, username, ownedProducts };
 }
 
 async function claimGogItem(item, gog) {
@@ -370,7 +415,9 @@ export async function runAutoClaimCycle({ manual = false } = {}) {
   ]);
 
   state.steamConnected = steam.loggedIn;
+  state.steamUsername = steam.username || null;
   state.gogConnected = gog.loggedIn;
+  state.gogUsername = gog.username || null;
   state.activeAiOffersCount = aiOffersCount;
   state.lastRunAt = new Date().toISOString();
 

@@ -80,6 +80,12 @@ export interface AiPlanOffer {
   region: string;
   regularPriceInr: number;
   regularPriceUsd: number | null;
+  annualNote?: string | null;
+  gstMode?: 'inclusive' | 'exclusive';
+  gstRatePercent?: number;
+  basePriceInr?: number;
+  gstAmountInr?: number;
+  totalPayableInr?: number;
   billingCycle: string;
   pricingUrl: string;
   hasActiveOffer: boolean;

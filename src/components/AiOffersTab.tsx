@@ -13,7 +13,8 @@ type AiFilter = 'all' | 'active_offers' | 'coding_ai' | 'bundles';
 type PriceTier = 'any' | 'under_1000' | '1000_to_2500' | 'over_2500';
 type SortMode = 'offers_first' | 'price_asc' | 'price_desc';
 
-const getEffectivePrice = (plan: AiPlanOffer): number => plan.offerPriceInr ?? plan.regularPriceInr;
+const getEffectivePrice = (plan: AiPlanOffer): number =>
+  plan.totalPayableInr ?? plan.offerPriceInr ?? plan.regularPriceInr;
 
 export const AiOffersTab = ({ aiOffers, offerHistory }: AiOffersTabProps) => {
   const [filter, setFilter] = useState<AiFilter>('all');
@@ -94,8 +95,8 @@ export const AiOffersTab = ({ aiOffers, offerHistory }: AiOffersTabProps) => {
         <div>
           <h2 className="section-heading">India AI Subscriptions &amp; Live Offers</h2>
           <p className="section-subcopy">
-            Tracking ChatGPT, Claude &amp; Claude Code, Meta AI, Cursor, GitHub Copilot, Codex &amp; Windsurf in INR
-            &middot; Last checked <span className="mono">{formatRelativeTime(aiOffers.checkedAt)}</span>
+            Tracking ChatGPT, Claude, Grok, Meta AI, Cursor, GitHub Copilot, Codex &amp; Windsurf in INR (with 18% GST
+            breakdown) &middot; Last checked <span className="mono">{formatRelativeTime(aiOffers.checkedAt)}</span>
           </p>
         </div>
 
@@ -270,11 +271,15 @@ export const AiOffersTab = ({ aiOffers, offerHistory }: AiOffersTabProps) => {
               <div className="price-band">
                 <div className="price-primary">
                   <span className="price-label">
-                    {plan.hasActiveOffer && plan.offerPriceInr ? 'Offer Price' : 'India Baseline'}
+                    {plan.hasActiveOffer && plan.offerPriceInr
+                      ? 'Offer Total (incl. GST)'
+                      : plan.gstMode === 'exclusive'
+                        ? 'Est. Total (incl. 18% GST)'
+                        : 'India Total (GST incl.)'}
                   </span>
                   <div className="price-figure-row mono">
                     <span className="price-big">
-                      {formatInr(plan.offerPriceInr ?? plan.regularPriceInr)}
+                      {formatInr(plan.totalPayableInr ?? plan.offerPriceInr ?? plan.regularPriceInr)}
                     </span>
                     <span className="price-unit">/mo</span>
                     {plan.offerPriceInr !== null && (
@@ -284,6 +289,19 @@ export const AiOffersTab = ({ aiOffers, offerHistory }: AiOffersTabProps) => {
                       <span className="savings-chip">Save {plan.savingsPercent}%</span>
                     )}
                   </div>
+                  {plan.basePriceInr !== undefined && plan.gstAmountInr !== undefined && (
+                    <div className="tax-breakdown mono">
+                      <span>Base {formatInr(plan.basePriceInr)}</span>
+                      <span className="dot-sep">+</span>
+                      <span>
+                        GST ({plan.gstRatePercent ?? 18}%): {formatInr(plan.gstAmountInr)}
+                      </span>
+                      <span className="tax-mode-pill">
+                        {plan.gstMode === 'exclusive' ? '+GST at checkout' : 'GST included'}
+                      </span>
+                    </div>
+                  )}
+                  {plan.annualNote && <div className="annual-note">{plan.annualNote}</div>}
                 </div>
 
                 {plan.regularPriceUsd && (
