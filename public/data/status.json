@@ -1,12 +1,12 @@
 {
-  "lastMonitorRunAt": "2026-12-23T11:29:55.545Z",
+  "lastMonitorRunAt": "2026-12-23T19:00:38.711Z",
   "lastClaimerSyncAt": null,
   "gamesSummary": {
-    "totalActive": 635,
+    "totalActive": 646,
     "fullGames": 6,
     "dlcs": 26,
     "wishlistDemos": 74,
-    "featuredDemos": 529,
+    "featuredDemos": 540,
     "claimedCount": 0
   },
   "aiSummary": {
